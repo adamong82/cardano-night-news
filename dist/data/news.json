@@ -1,10 +1,34 @@
 {
   "meta": {
-    "updated_at": "2026-11-29 01:14 UTC",
+    "updated_at": "2026-11-29 13:23 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
   "items": [
+    {
+      "id": "69d77f22135e",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-11-29",
+      "source": "Google News · Cardano",
+      "title_en": "Cardano (ADA) price drops 3.34% to $0.1415 in 2... - Pluang",
+      "title_zh": "Cardano (ADA) price drops 3.34% to $0.1415 in 2... - Pluang",
+      "summary_en": "Cardano (ADA) price drops 3.34% to $0.1415 in 2... &nbsp;&nbsp; Pluang",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcnItTVRNTjJ5aGRsSXI2N0YxcWZtakR4YVlkRXdNd1hIcnlnYzNPSWVyU3VLUV9qTGZGeGFaaE9Hc2hJVHY2ZnNENEJPSmJ4cW9sR1MwQnhNY2QxSGZSdnZtajBFckhRZHhmbHNwMkdpNDBjckU3OUJtNDlGZHZXUVZzYXFDZ0VIaXpwY016RzVKdC0xSHR5N1NVTmZWY0dUQU1jZlIzTEM?oc=5"
+    },
+    {
+      "id": "a8568322b6f6",
+      "topic": "midnight",
+      "type": "media",
+      "date": "2026-11-29",
+      "source": "Google News · Midnight",
+      "title_en": "Midnight (NIGHT) token drops 4.67% in one hour despite 24-hour gain - Pluang",
+      "title_zh": "Midnight (NIGHT) token drops 4.67% in one hour despite 24-hour gain - Pluang",
+      "summary_en": "Midnight (NIGHT) token drops 4.67% in one hour despite 24-hour gain &nbsp;&nbsp; Pluang",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZVBNZ3o4ZXNFeGtwT19aUWhWdy1TTWdkaWJBNzA3STJfSGU0Wm9nUndrQnB6cVExMnFRTTJwQ0F3SjJQemdFNzZKWmV5NjVJWHhpTHJsdXZjSkt4QlRBRDExTU1ESFRJQVpyQ1RtRGRqTERkaHZmcENDdUFLNkp3dWZnWkEyZw?oc=5"
+    },
     {
       "id": "11db111ef3d6",
       "topic": "cardano",
@@ -700,30 +724,6 @@
       "summary_en": "Will Cardano (ADA) Recover in 2027? &nbsp;&nbsp; 24/7 Wall St.",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZHVkUFFYdXQxWlloSWtmYjhSZXczOHBvaUszU1d5TlhrUTFaWHFTUFlWN1BIVXlZWi1OLXNiMVF3RjNaZ0pyX2FiZVpqTXJ0UXRvcmNlWmJlalRwdmFvcGFWWWVqaS1JOEZuMktZbENLemVtUVFEZk9aYzNYNEZlRzV4anl3V05Eek1vMXJScVZqdVNlRGc?oc=5"
-    },
-    {
-      "id": "4388b6380ab8",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-17",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano Foundation seeks 25M ADA for 2027 events despite $1.2M funding gap - Crypto News",
-      "title_zh": "Cardano Foundation seeks 25M ADA for 2027 events despite $1.2M funding gap - Crypto News",
-      "summary_en": "Cardano Foundation seeks 25M ADA for 2027 events despite $1.2M funding gap &nbsp;&nbsp; Crypto News",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUEdKMnZaekVITC05bWJobW5HRUdkQXRaQ3VpWmVKVFdLUHRsLXljRWlRRnlCaWltcG0ybGxMZXVuWjBFUURFRlY2MWdQNTktd0JIUEZkT1VaaGpBT0ZSbUhzZmU4OVV3ZHVmR3JMMUlxRkdFMXZWTFYxSXRfeEdWTXdBV0twTDdxVDhkdUYzOWMyZW1iM0tpcnRR?oc=5"
-    },
-    {
-      "id": "9fa63836ccef",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-16",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano Voters Reject $5M Copper Plan by More Than 140 to 1 - Bitcoin Foundation",
-      "title_zh": "Cardano Voters Reject $5M Copper Plan by More Than 140 to 1 - Bitcoin Foundation",
-      "summary_en": "Cardano Voters Reject $5M Copper Plan by More Than 140 to 1 &nbsp;&nbsp; Bitcoin Foundation",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPejVxQ2M5OC1rOU1tQURvT3RTWFc2VGtONUNIWmlyb19SZ29yVkF5SkZLRXRMQ2NPcm9ZMWUxN243TGdDZkwtTlNadUp6UG1tUUxkcTVjM3kwdGtwV3RxYmdhbGlaRktoQ0I3NnEtcG5oRzFOYXNfTFRGQ3R4T25aS3ItTFZHNVRYYmpGMWVoRFVFeTh1WGxQYTN0ZmVYT2JjSDBBVjd3?oc=5"
     }
   ]
 }

@@ -1,10 +1,46 @@
 {
   "meta": {
-    "updated_at": "2026-11-29 22:40 UTC",
+    "updated_at": "2026-11-30 08:20 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
   "items": [
+    {
+      "id": "3ba899cfb812",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-11-30",
+      "source": "Google News · Cardano",
+      "title_en": "Cardano founder accuses Trump of crypto corruption - Traders Union",
+      "title_zh": "Cardano founder accuses Trump of crypto corruption - Traders Union",
+      "summary_en": "Cardano founder accuses Trump of crypto corruption &nbsp;&nbsp; Traders Union",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMGhwRXNFZTU5NHMwSnFKbGxVbjJDQzQ1bmVYYkRIWUNISmtwUS1aQkJmb2FzRDg2UUd3cTk3Q3FJZzdyaFFtZFNFZjlTcEVJNnhyU1h1NXRDclk0UHlmdEtGQjZSZW1KLUk3eGk3QmhRVWE4SEc1OG9vanpKWDNBalFsTlVQdXVCSjlZZ0wxNXlnMFpoWnVQaQ?oc=5"
+    },
+    {
+      "id": "0a25c37fa7ab",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-11-30",
+      "source": "Google News · Cardano",
+      "title_en": "Cardano Founder Calls for Crypto Industry Cleanup Ahead of Potential Democratic Probes in 2027 - CoinGape",
+      "title_zh": "Cardano Founder Calls for Crypto Industry Cleanup Ahead of Potential Democratic Probes in 2027 - CoinGape",
+      "summary_en": "Cardano Founder Calls for Crypto Industry Cleanup Ahead of Potential Democratic Probes in 2027 &nbsp;&nbsp; CoinGape",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUVJYTkhCNi1DdkFCU1FVdkJjS3pnSkh1RDFKaGo0UEl0MTgtVzZyS19UZWtLVkpTblZjdS1wR0poeVVfM0N1YXNidnkzY0dzS0N1UEdWdVFfWENVbTBQbUMxbUxUX1dHUmNBOE1pNGxRVkVJTi14TXAxUjJESVo5aUZEbUg0R0lQdWlHZ3pMcERaME5F?oc=5"
+    },
+    {
+      "id": "3e79139093de",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-11-30",
+      "source": "Google News · Cardano",
+      "title_en": "Cardano founder accuses Trump administration of crypto corruption, warns of sweeping investigations in 2027 - Crypto News",
+      "title_zh": "Cardano founder accuses Trump administration of crypto corruption, warns of sweeping investigations in 2027 - Crypto News",
+      "summary_en": "Cardano founder accuses Trump administration of crypto corruption, warns of sweeping investigations in 2027 &nbsp;&nbsp; Crypto News",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZX3gyTDNvSW5Tb1huSmZKVFhBZzA0X09GVjRrY1JPVEZfdDlFd3dQakJ0dzIzcDRPSFBWRVB4Zll2UTZ1aTlNRWphY0RMNE1jOEdzR2ozSExHbFFoWVFNM3FmMU10cXRvOGpCNG9JQQ?oc=5"
+    },
     {
       "id": "69d77f22135e",
       "topic": "cardano",
@@ -76,6 +112,18 @@
       "summary_en": "Midnight (NIGHT) Surges 4.7% on Japan Payments MOU &nbsp;&nbsp; CoinMarketCap",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SdUVtWks2VG1iM3ZfU2g5eFdHMkQ0RkhYaThLQkMyLWQ1MURzR2tBa3JUQloza0xCbHZMQ3V2RmtoeEhNUlNnOHhfdTVlNXRwRUVWVUk5czYzZ2xNYlZ4d2NMZWZfeHVqVHNmNmtXQVY?oc=5"
+    },
+    {
+      "id": "7a1de1ae5160",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-11-29",
+      "source": "Google News · Cardano",
+      "title_en": "Where Will Bitcoin and Cardano Be in 3 Years? - Yahoo Finance",
+      "title_zh": "Where Will Bitcoin and Cardano Be in 3 Years? - Yahoo Finance",
+      "summary_en": "Where Will Bitcoin and Cardano Be in 3 Years? &nbsp;&nbsp; Yahoo Finance",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd3ZFTDhDeTI0VDF3NFN3dlY0V1FBRFowS1ItNFRnNjJLdllBTmJIaWpoSlNqS2ZvYXA3VW1yVGlUR0VVR19lb3ZnbFdEU0E5QUtBbHVsQ19tUzJ2VUpJaVh1ZWRhLXl0b0RYUFE5SG9lUERJalFhelZ5N3dTZG9DWG9LbHNubVBPVEFBNWpLMTJHQmZ6UjdHaEdB?oc=5"
     },
     {
       "id": "11db111ef3d6",
@@ -676,54 +724,6 @@
       "summary_en": "Important Cardano News and ADA Price Update: November 19 &nbsp;&nbsp; CryptoPotato",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNy1BVmNDWERxY1o1ZjVqRzc2SnVYSEktT0pKU3IwYUlHek5wU1hqOWxxLW1QbzdxYnpyX0I5TEhwVmdCUXk1U3ZBTDBqSXhueGVIYVBuZnZWMVJTSDZqbXJrS2M3LUVDQUVPWmk4dFdIZ1QzaGFfM3BwSXdPRG1pMHBONThfWEZ6?oc=5"
-    },
-    {
-      "id": "ec6a2351335f",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-19",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano’s (ADA) 5-Year Outlook: Is It Worth Buying After This Crash? - 24/7 Wall St.",
-      "title_zh": "Cardano’s (ADA) 5-Year Outlook: Is It Worth Buying After This Crash? - 24/7 Wall St.",
-      "summary_en": "Cardano’s (ADA) 5-Year Outlook: Is It Worth Buying After This Crash? &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRjV2cmxJRlNjQzl1bzBYOGJBV1Zva3Rkdl8xSGE1ZGluWWlWNUYxdHdBU19JYWI0OEFKZjQ0QnBhVXI1UV9iSTViM0IxOTN3cUNqRWZjYndnblc5N1ZFZlVwbzNCX29lcjduMENuclJ0aWxkclFZaDBQUXhXc0ZmQXBRd2JFbThiZWprWXdiUmkxbUR1TmtqOWd5SloyUXlrRE5uWDR3cnFuX1dadjVkTnlVblF2N0xMZ3l0Vm9yaw?oc=5"
-    },
-    {
-      "id": "f468b532445e",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-19",
-      "source": "Google News · Cardano",
-      "title_en": "How Much Cardano (ADA) Do You Need to Be a Millionaire by 2030? - 24/7 Wall St.",
-      "title_zh": "How Much Cardano (ADA) Do You Need to Be a Millionaire by 2030? - 24/7 Wall St.",
-      "summary_en": "How Much Cardano (ADA) Do You Need to Be a Millionaire by 2030? &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcnRzVlFjbFAyR3ktQUtzbzhLS0NfYUFqLUxDSERuOXN6NzVEbDdJd084TklCUG5NRWRuSzFDNnQ0RFlBRkgtRVg1LUUzTjlyNWpuZm95bWVheVFBaUNGWVR2am9fV09yY3FrVWRpS1FTZjlBQy1QVFJFOGpxc0tFSzVZazgzVHFhZUpyVWQyYjBXOWZIUWY1R1V2RXhWVWUxNXNncDc0YTQ4WmNuaUo2ZWpub1puZXcwOGFr?oc=5"
-    },
-    {
-      "id": "1510520d2f05",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-18",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano to Hold AMA on X on November 19th - TradingView",
-      "title_zh": "Cardano to Hold AMA on X on November 19th - TradingView",
-      "summary_en": "Cardano to Hold AMA on X on November 19th &nbsp;&nbsp; TradingView",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVWstdTJVXzNVTzFHZkRPZ1dIdTlXUXFXZGVsOUoxeVM5OFJnMk9Gdjl2V3ctQm1TMl9pTVNncE16UWREOUl0c3pMaURLdG5HOS10TGtNZTFFSE1uemllbmdRVFJ5cllnY0xtalBaRUdNcGdsR3JOdmRyRmo3eUEwemJsX255OUR4QnYxampuaWstcnkzTGl1YUZ1YzBDWnVC?oc=5"
-    },
-    {
-      "id": "75bd4c6d1a19",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-18",
-      "source": "Google News · Cardano",
-      "title_en": "3 Reasons to Buy Cardano (ADA) Before 2027 and 2 Reasons to Wait - 24/7 Wall St.",
-      "title_zh": "3 Reasons to Buy Cardano (ADA) Before 2027 and 2 Reasons to Wait - 24/7 Wall St.",
-      "summary_en": "3 Reasons to Buy Cardano (ADA) Before 2027 and 2 Reasons to Wait &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcnY0MjhUbDA2UERDMDBDNFJLOFR6bHFBMnY2VThZUS1QcG4ydjVIUHlud2p0bFRqeDhmV1p1WHozeGw4MEQ0a3RmamlmZmZzekRXYnVnTWFaSHQxUWR4ZmJEc0dsWDhRSWJtM0xYQTRMLU1XVG01dmxqTmcwbHVaS2t5MTBVVXZNeHlNME04bXQwQWJzMnk0U0Rub0FrZHo5NG81ZXp0Y29CZUZWRVItVmE5aGRrNGJmZU5WQUlR?oc=5"
     }
   ]
 }

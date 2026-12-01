@@ -1,10 +1,22 @@
 {
   "meta": {
-    "updated_at": "2026-12-01 02:01 UTC",
+    "updated_at": "2026-12-01 22:38 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
   "items": [
+    {
+      "id": "25f9cef5db8b",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-01",
+      "source": "Google News · Cardano",
+      "title_en": "The Cardano and Stellar Prices That Would Signal the Sell-Off Is Over - 24/7 Wall St.",
+      "title_zh": "The Cardano and Stellar Prices That Would Signal the Sell-Off Is Over - 24/7 Wall St.",
+      "summary_en": "The Cardano and Stellar Prices That Would Signal the Sell-Off Is Over &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMDh5LWRZVGxaR1lXSE1SeDJhRFdmX3pQUWpZY0dIQ2lMbk1oUndjOWdDeDhYaTQtNkYzWFNfZ2lhUzlZQzJnaXhpREVWVVo3SmlNNll1NXR0S3Rwc2F4SUV5OXY1c3B5Y3h1UjlkSFNyQWxoUHk3VUZuZXVZU05ZRXJoaWUwWkhOcTlDZ1RxY25raUdoaTBnWDhLcDI5cWpUbDhvNGhlekdFc3RpN0FVby1CM1ZXTHNvQVlfVDUzLWY3ZGNwQUhz?oc=5"
+    },
     {
       "id": "3ba899cfb812",
       "topic": "cardano",
@@ -712,18 +724,6 @@
       "summary_en": "Cardano (ADA): Live price, chart, key figures and analysis &nbsp;&nbsp; extraETF",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2ZGtQeW0xbXdSTzQ1UVN4bzdEdHJmOGh3bnJEZUx3Smp5Y1VQTUVqb1RaYkZsa3lyQ0hvRmpVX1Q4endMOHg4RWo1VkJfbmRqUXRKM1NZS0FXQQ?oc=5"
-    },
-    {
-      "id": "a684e667b76d",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-20",
-      "source": "Google News · Cardano",
-      "title_en": "Which Crypto Under $1 Has the Best Path to $1 by 2030? - 24/7 Wall St.",
-      "title_zh": "Which Crypto Under $1 Has the Best Path to $1 by 2030? - 24/7 Wall St.",
-      "summary_en": "Which Crypto Under $1 Has the Best Path to $1 by 2030? &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbVEzZWZ3dktCRXNJUWc3dS0wQmpBdk5La0xUSktYbl81b2NCczFWSURjNFdpNkIzWWptb1pjdDFBZzR1eDJlNGRoWXhrRDZVakFwUjNaVmY4cFctNUllQkl2TjBmUS1oSTUwNTEzSVI4bWZwbk9VS0hjQ3FOdU9HSUFLRHAzT3p4TExzQWc4UGJsTmd5QUZ5TVpsanRTcGlJQXJvbGNacHRNQnNfYV9z?oc=5"
     }
   ]
 }

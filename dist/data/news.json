@@ -1,10 +1,70 @@
 {
   "meta": {
-    "updated_at": "2026-12-01 22:38 UTC",
+    "updated_at": "2026-12-02 21:37 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
   "items": [
+    {
+      "id": "8738a76f0f2e",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-02",
+      "source": "Google News · Cardano",
+      "title_en": "What Cardano Could Lose as Blockfrost Shuts Down Its Mainnet API - 24/7 Wall St.",
+      "title_zh": "What Cardano Could Lose as Blockfrost Shuts Down Its Mainnet API - 24/7 Wall St.",
+      "summary_en": "What Cardano Could Lose as Blockfrost Shuts Down Its Mainnet API &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcEZiSzhlQ3VjajJrUi1VUzJrYktqcTRpR0JXRFpubEo5cXJHYnkzaS1WaHY4clFrVmI0S2JfUF9FMGZPYnR3Q1EwdnJCa2hOZ3FQN3BYVlRWZ3FaNmFOVTBaMlhMMDVxNVBEVGJUbnAyb2xrQkpYb1RXMThpSEFUVGdpVDRycnZldnNVTmJxcHFZNGhrOVQ4bE15VUJ0YjZqRTI2MHRibnVsOG1nUDM1QWdSY1FZWG5wMGQ1RDNFLUg?oc=5"
+    },
+    {
+      "id": "27066846ee0d",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-02",
+      "source": "Google News · Cardano",
+      "title_en": "Cardano Partners with A.D. Labs - TradingView",
+      "title_zh": "Cardano Partners with A.D. Labs - TradingView",
+      "summary_en": "Cardano Partners with A.D. Labs &nbsp;&nbsp; TradingView",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNk81N0FsRDlld2RLYVdOWkRQWkxZWmN4eDJHa08teThhaElSVkNqM2o5OTlNWm9fVUtra2xfNGZlMWtoTWxwOE5uOHJEVTE5Q2ZBekRPdXZoRFAwZFpMeHBscnRjcWU1cEY2MDVINncyRjczTW1TQ1JpRzZKMGtXelY0WmlzUlI2akdEeWNvMWVOZw?oc=5"
+    },
+    {
+      "id": "e31b8689ea78",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-02",
+      "source": "Google News · Cardano",
+      "title_en": "Meta AI Cardano Prediction: ADA to $2.20 in 2028? - Cryptonews",
+      "title_zh": "Meta AI Cardano Prediction: ADA to $2.20 in 2028? - Cryptonews",
+      "summary_en": "Meta AI Cardano Prediction: ADA to $2.20 in 2028? &nbsp;&nbsp; Cryptonews",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrdFJWdkRyem93MFgzaTBsOUk1ZFpZcGgzYU9NVFU5S3o2Z0RiQ0RFSm9HNXE4STItY0F5cEVqczVCXzdBNW1VYnNtTFB1TTJkalB5UktfUHI0c19iR1ZIXzRYc0VQMmE0R2g5UTN4ejgtcXVKYlpZV1k0MA?oc=5"
+    },
+    {
+      "id": "374a10fb121f",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-02",
+      "source": "Google News · Cardano",
+      "title_en": "Cardano (ADA) Long-Term Price Prediction for 2030 and 2035 - 24/7 Wall St.",
+      "title_zh": "Cardano (ADA) Long-Term Price Prediction for 2030 and 2035 - 24/7 Wall St.",
+      "summary_en": "Cardano (ADA) Long-Term Price Prediction for 2030 and 2035 &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWjRobkpWcnZiUHNyV25MSmNOYmhxR0lwYlY5dVdiNjFRZ0VlWXBKWFd6ZmhNNy1yeXFPU1BUVU11ZHdWcGNieFZGaUExUmFwRjZqejQtLUlyd2pWNnBDS2YtUlNOa1JHZVdwTVlFeFhHX1g0ZFRvcWE2SXVPazZBbGdPQzJxTzVPSWZ2QWxxZy1hRlpPVXZWMHVKOWhZUEdtRzBHd0lMZTB3NlBLUnIybVpJSF9MUQ?oc=5"
+    },
+    {
+      "id": "180ac6d8243e",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-02",
+      "source": "Google News · Cardano",
+      "title_en": "Cardano Foundation adds AD Labs as integration partner to strengthen wallet and multichain infrastructure - Crypto News",
+      "title_zh": "Cardano Foundation adds AD Labs as integration partner to strengthen wallet and multichain infrastructure - Crypto News",
+      "summary_en": "Cardano Foundation adds AD Labs as integration partner to strengthen wallet and multichain infrastructure &nbsp;&nbsp; Crypto News",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45UVhOWkpRQ1FFNkpfZzhZSVM4R0lVSDZyZGxoREJwSklnZVdTcVBld21KUnhzNmVGbElJeWlfSGlkQnMxLTJsZGdjY0ZGQmFzZkxPNkZRRmlmTE44NGxYSHlR?oc=5"
+    },
     {
       "id": "25f9cef5db8b",
       "topic": "cardano",
@@ -16,6 +76,18 @@
       "summary_en": "The Cardano and Stellar Prices That Would Signal the Sell-Off Is Over &nbsp;&nbsp; 24/7 Wall St.",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMDh5LWRZVGxaR1lXSE1SeDJhRFdmX3pQUWpZY0dIQ2lMbk1oUndjOWdDeDhYaTQtNkYzWFNfZ2lhUzlZQzJnaXhpREVWVVo3SmlNNll1NXR0S3Rwc2F4SUV5OXY1c3B5Y3h1UjlkSFNyQWxoUHk3VUZuZXVZU05ZRXJoaWUwWkhOcTlDZ1RxY25raUdoaTBnWDhLcDI5cWpUbDhvNGhlekdFc3RpN0FVby1CM1ZXTHNvQVlfVDUzLWY3ZGNwQUhz?oc=5"
+    },
+    {
+      "id": "297fe68368f1",
+      "topic": "midnight",
+      "type": "media",
+      "date": "2026-12-01",
+      "source": "Google News · Midnight",
+      "title_en": "Cardano’s Founder Launches New Privacy-focused Midnight Blockchain - Bitcoin Foundation",
+      "title_zh": "Cardano’s Founder Launches New Privacy-focused Midnight Blockchain - Bitcoin Foundation",
+      "summary_en": "Cardano’s Founder Launches New Privacy-focused Midnight Blockchain &nbsp;&nbsp; Bitcoin Foundation",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOEswSkZ3SFVGcXQzWmYwZ1dDeEhNM1FVY0JCUHVmOFQ0OEJxNlV5eDZMSklDaDNWUFFIS0pJM1pKaEdJbjlSMHVlVzJweHRleHZhMG1zWjhKdXRVUzJkSElwaUtoQ2V3R3pHd2xJNUZhTndLMnl0YkFDUll5cUZZUHBCZjNRQQ?oc=5"
     },
     {
       "id": "3ba899cfb812",
@@ -652,78 +724,6 @@
       "summary_en": "Cardano vs Solana: Analysts and ADA Holders Clash Over Adoption &nbsp;&nbsp; Cryptonews.net",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tYmtvMU1vVVhUWG9DV3JHNEx5MktFbGZFVnJJN3FWa2w2WjMxMU9YV1ZFZ3ZFQV9EbllfcDZDN1MyMUtmTzQyRnVfejhkQ25QS2MyVU5sZlN3dw?oc=5"
-    },
-    {
-      "id": "534ad363f795",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-21",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano vs Solana: Analysts and ADA Holders Clash Over Adoption - CryptoRank",
-      "title_zh": "Cardano vs Solana: Analysts and ADA Holders Clash Over Adoption - CryptoRank",
-      "summary_en": "Cardano vs Solana: Analysts and ADA Holders Clash Over Adoption &nbsp;&nbsp; CryptoRank",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY29vVldxR2ZDdnNtbEJUNjV4TWxxZlJqZVY1MTFPUV85S1pWTHowYW90cEQ3dU9Sb1ZXcGtwTTJJbXhsTjNDVnlQRGdrTzg1Q3ptbzZpZ1NyaUJhdEZYLVI3WnRvaHBCUlAzRUZPdWQzd0R1ck5DZ05rOTdCcl83SEVqR21CYmh4cFBhUGNqcjFmdWtmU2x1MHNCU3oySElHSnc?oc=5"
-    },
-    {
-      "id": "343bfc2cd641",
-      "topic": "midnight",
-      "type": "media",
-      "date": "2026-11-21",
-      "source": "Google News · Midnight",
-      "title_en": "Midnight (NIGHT) Drops 4.44% Amid Broad Crypto Selloff - CoinMarketCap",
-      "title_zh": "Midnight (NIGHT) Drops 4.44% Amid Broad Crypto Selloff - CoinMarketCap",
-      "summary_en": "Midnight (NIGHT) Drops 4.44% Amid Broad Crypto Selloff &nbsp;&nbsp; CoinMarketCap",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TdFBObEVBUjdJZ1V0bnlCTFZMSU0wMVV0dnM1ZDR5aE9mVnBGQmdQYko4UE8weExXY0xfRzdFVUxqZExEVXpaSVJNM2lYTU9UdVh1NGF6ekVJNUlLLUV5ZlJrTzkyUlJYeWFoOHFFSmQ?oc=5"
-    },
-    {
-      "id": "13e4b4d7c442",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-21",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano (ADA) Drops 3.65% Amid Broad Crypto Selloff - CoinMarketCap",
-      "title_zh": "Cardano (ADA) Drops 3.65% Amid Broad Crypto Selloff - CoinMarketCap",
-      "summary_en": "Cardano (ADA) Drops 3.65% Amid Broad Crypto Selloff &nbsp;&nbsp; CoinMarketCap",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84aEVfWDViNDhBdVRHeTFYdS1IcVpSZmd4YkRhQmNoRTVHeFRsQzZJeFFDUTlXUjQ1Tk9UVXJHRzRNX0RTRHU5MDhDYzJpeUgzNGdtQ3NSczE2bnJvQ05jcFNnWkNsazZ0TDk3YUJrdTE?oc=5"
-    },
-    {
-      "id": "a452f34d9abf",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-20",
-      "source": "Google News · Cardano",
-      "title_en": "GSR Becomes Market Maker for Cardano (ADA) and Micro ADA Futures on CME - Cryptonews.net",
-      "title_zh": "GSR Becomes Market Maker for Cardano (ADA) and Micro ADA Futures on CME - Cryptonews.net",
-      "summary_en": "GSR Becomes Market Maker for Cardano (ADA) and Micro ADA Futures on CME &nbsp;&nbsp; Cryptonews.net",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hVXpIazZCN18taloyV2hsNEhOMGlXUzduTE9jQ0hsT0NlTVR4RWZiV3VUc2t6cjllR2lsb1VnLWZiam9zRUFnLWFYaEJzMFpiMjM4X2llVQ?oc=5"
-    },
-    {
-      "id": "1cbf1d411e73",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-20",
-      "source": "Google News · Cardano",
-      "title_en": "Is Cardano (ADA) Dead or Could It Come Back by 2028? - 24/7 Wall St.",
-      "title_zh": "Is Cardano (ADA) Dead or Could It Come Back by 2028? - 24/7 Wall St.",
-      "summary_en": "Is Cardano (ADA) Dead or Could It Come Back by 2028? &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmRIcU9UcnJKZXB5VF9xVzdlTVpfMFM4RlR4NVFxRkw3SC1EdFU1RmRud2dZc29hYWVMX2d6MC03NVJGRHNZWWh5RVE5X2N3NDRBM3BUdU9kLU9VanJSQy1UM2d1a3paLWtmY29HdGFIdkdNalJSeVo4UE9vaGkzLVpubGh4cjlSUU0yVFprbUNldUxuLUxPZzFmTEF2QmxPUV9TU0c4Z3l0YWEy?oc=5"
-    },
-    {
-      "id": "03ba592f5295",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-20",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano (ADA): Live price, chart, key figures and analysis - extraETF",
-      "title_zh": "Cardano (ADA): Live price, chart, key figures and analysis - extraETF",
-      "summary_en": "Cardano (ADA): Live price, chart, key figures and analysis &nbsp;&nbsp; extraETF",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2ZGtQeW0xbXdSTzQ1UVN4bzdEdHJmOGh3bnJEZUx3Smp5Y1VQTUVqb1RaYkZsa3lyQ0hvRmpVX1Q4endMOHg4RWo1VkJfbmRqUXRKM1NZS0FXQQ?oc=5"
     }
   ]
 }

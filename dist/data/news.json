@@ -1,10 +1,58 @@
 {
   "meta": {
-    "updated_at": "2026-12-02 21:37 UTC",
+    "updated_at": "2026-12-04 01:04 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
   "items": [
+    {
+      "id": "a930cdef4361",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-03",
+      "source": "Google News · Cardano",
+      "title_en": "What Could 10,000 Cardano Be Worth by 2031? - 24/7 Wall St.",
+      "title_zh": "What Could 10,000 Cardano Be Worth by 2031? - 24/7 Wall St.",
+      "summary_en": "What Could 10,000 Cardano Be Worth by 2031? &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRmlmNnEtV21udUhfN1pTN05tNXFoOVdpOEpPWXJLZUJiNFhLa0RmWC1oWnlqaVRyRkp0YlltaDY5ci0tTlk3Q1VsQU1TY1JsN01sTlR2MHVkc3QzaDhLLTJ2YlhzNmxtRFFxa1V4TVprUDlTM1lJSjUxc0gzaFhGcWEzaHZ5V1M4UmMtQmU5ZklwTG5iVGRsSnNqSWN4MWFWSlE?oc=5"
+    },
+    {
+      "id": "432dc917276f",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-03",
+      "source": "Google News · Cardano",
+      "title_en": "Claude AI Predicts When Cardano Could Get Back to $1 - 24/7 Wall St.",
+      "title_zh": "Claude AI Predicts When Cardano Could Get Back to $1 - 24/7 Wall St.",
+      "summary_en": "Claude AI Predicts When Cardano Could Get Back to $1 &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX1BxMnl2Y1lJeVhjQnVRQmhfSFF5QllhQzQyb1ZtMW1XY0N1OUFHYWU3cC1iazdWa0g5YWRtZFBEd01lamF6Z0VnSm5TSlh0QVRNRGswYUZRcTFYOWREeG96eXFiTnFuUVEtcHItUTBXSHF4OHpSVGdLUHNTMkhEdzRrOE1FQWxvRHJoUXQzMWFFU2Z3bFI0T0JHT2x5RGMyRXFZLVY1RmpHTy1VbmZZ?oc=5"
+    },
+    {
+      "id": "26971c9dc685",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-03",
+      "source": "Google News · Cardano",
+      "title_en": "What Cardano Would Be Worth at Solana’s Market Cap - 24/7 Wall St.",
+      "title_zh": "What Cardano Would Be Worth at Solana’s Market Cap - 24/7 Wall St.",
+      "summary_en": "What Cardano Would Be Worth at Solana’s Market Cap &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ081clNnaDR5Y2tYQWNYd0RuekRna0RkVHl0Y3dfLVotMGV3TXFYZGI3V2J0bDdKNUVsZFpBQXJnSEZOaGVXQmdTdUhkNkx3WkI3YUY0UzAxNURwakp5aHQtS1hZZXQ2OHNWX2NiWXNidmkxeVB1WmlDX1JpTjlrblJvdHBrVEhZS0I5RXAzaDMyUGIwUHFKUW1oMVZ5ZW5iTDNiZVdTX044RmZY?oc=5"
+    },
+    {
+      "id": "cc0a8e2ab605",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-03",
+      "source": "Google News · Cardano",
+      "title_en": "What Could $250 Each in XRP, Cardano and Stellar Be Worth by 2028? - 24/7 Wall St.",
+      "title_zh": "What Could $250 Each in XRP, Cardano and Stellar Be Worth by 2028? - 24/7 Wall St.",
+      "summary_en": "What Could $250 Each in XRP, Cardano and Stellar Be Worth by 2028? &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa2V6Q3pITzdnaDFuX3dQeTZwN1dNS0FlUDlwc1YyaVlBMjdWLWxJWGhnaXhHX3pQcWJSdk9ONHpJMlY5ejVCY1hPOWhodzQ3dFAwVVA4cHJOV0Q4eHFYYk1ZTl9EU2JRdmFOdHVXZVdvLVA2NTRkenA2eHJSLTRKOEtxRnNwQy1qNS1LWkVQX05ibkh6Q3NRZGFKSTlvd3RJQ3BZV2hoc19YSmVOMEdTbjhJNWg1c3VNdERKVlJkUQ?oc=5"
+    },
     {
       "id": "8738a76f0f2e",
       "topic": "cardano",
@@ -66,6 +114,18 @@
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45UVhOWkpRQ1FFNkpfZzhZSVM4R0lVSDZyZGxoREJwSklnZVdTcVBld21KUnhzNmVGbElJeWlfSGlkQnMxLTJsZGdjY0ZGQmFzZkxPNkZRRmlmTE44NGxYSHlR?oc=5"
     },
     {
+      "id": "2adc039b2d43",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-02",
+      "source": "Google News · Cardano",
+      "title_en": "What Buying Every 20% Cardano Dip Would Have Returned - 24/7 Wall St.",
+      "title_zh": "What Buying Every 20% Cardano Dip Would Have Returned - 24/7 Wall St.",
+      "summary_en": "What Buying Every 20% Cardano Dip Would Have Returned &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNGdIVmRqYzJLYjJHbVZHbDBnQlFUcU9ETFBEU2k5Vl9tTVFfSDhqa2pBOXItWTV3U09aNHJRZWhvcV85S0NJS3dUaVF0N3U5UWtIT293aEh5ZVdoMk50ZnhkRjluS0EybjB0VTFOMURCdkpUYWlXNDd3czBaNTdJRlU1R2hmR1JSTXF0NkxGczMzVWFLcGNnY3dDVGpRNmxaT2k2VHVRbFJxOUI0RnJQMg?oc=5"
+    },
+    {
       "id": "25f9cef5db8b",
       "topic": "cardano",
       "type": "media",
@@ -88,6 +148,30 @@
       "summary_en": "Cardano’s Founder Launches New Privacy-focused Midnight Blockchain &nbsp;&nbsp; Bitcoin Foundation",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOEswSkZ3SFVGcXQzWmYwZ1dDeEhNM1FVY0JCUHVmOFQ0OEJxNlV5eDZMSklDaDNWUFFIS0pJM1pKaEdJbjlSMHVlVzJweHRleHZhMG1zWjhKdXRVUzJkSElwaUtoQ2V3R3pHd2xJNUZhTndLMnl0YkFDUll5cUZZUHBCZjNRQQ?oc=5"
+    },
+    {
+      "id": "d4c88657a83e",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-01",
+      "source": "Google News · Cardano",
+      "title_en": "Cardano ADA (ADA-USD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
+      "title_zh": "Cardano ADA (ADA-USD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
+      "summary_en": "Cardano ADA (ADA-USD) Live Price, News, Chart and Price History &nbsp;&nbsp; Yahoo Finance Singapore",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoTWNmZk9zblJSNjA0WF9FWWZKRmhhWWk3R01PcTNRTzk2TnltaF9TdUFiRFNZdmdVZE92Mi13TnpIQVlxc1d4S3AtZU5HdjR5bHQ0LUh3?oc=5"
+    },
+    {
+      "id": "f2f1158a1f48",
+      "topic": "midnight",
+      "type": "media",
+      "date": "2026-12-01",
+      "source": "Google News · Midnight",
+      "title_en": "Midnight Price, NIGHT Price, Live Charts, and Marketcap: night token price, midnight token price, night token - Coinbase",
+      "title_zh": "Midnight Price, NIGHT Price, Live Charts, and Marketcap: night token price, midnight token price, night token - Coinbase",
+      "summary_en": "Midnight Price, NIGHT Price, Live Charts, and Marketcap: night token price, midnight token price, night token &nbsp;&nbsp; Coinbase",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13MlJjZGdvVXlUN096LVl6YXRPQUtRSVpHSE9IVXF3dFkxQzdQOHota1lwNU9fRnBLQVBwTjNTajRKVFU2YnBZTXAwZmFQeXR6ajFNSlRTY1FpSms?oc=5"
     },
     {
       "id": "3ba899cfb812",
@@ -160,6 +244,18 @@
       "summary_en": "Cardano’s Hoskinson Predicts a 2027 Investigation Into Trump’s Crypto Ventures &nbsp;&nbsp; 24/7 Wall St.",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONXpxY2JzbHFSejFlUExxVlRUOHpWSFBodGppMGVKMFdLa1NBbmEtMzJ6M2FLc2dUWERsdjBzZkFQT3JodVN3elM4U2xhMXlIZElzRGdlYzlDZnRZa29GZGFzNzV4eEEzd0oxYlVxb21mczhDSTFzQU5hQUlpN1VlYVE3M3kwSEhXeXNuazNqQWY4eFl6S1c5cmJvTWszYWVqa1N1MUgyclcwQUEzTEFzSEJ0ZzRCMmxuZ050dnZXZ0NmOHVlNENmVzR5TjJBUDct?oc=5"
+    },
+    {
+      "id": "d40fb84861d6",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-11-30",
+      "source": "Google News · Cardano",
+      "title_en": "Charles Hoskinson Declares Cardano a Success, Says ADA Is Ready to Outgrow His Original Vision - CryptoRank",
+      "title_zh": "Charles Hoskinson Declares Cardano a Success, Says ADA Is Ready to Outgrow His Original Vision - CryptoRank",
+      "summary_en": "Charles Hoskinson Declares Cardano a Success, Says ADA Is Ready to Outgrow His Original Vision &nbsp;&nbsp; CryptoRank",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR21jOTFHMWNMQkpFbDZHRjd5VXppOHo2M25GWmVpeEJkOE1SYmdUZWc1eGFsbDV4ZlFCcmZtdGx2X01GampvbnY2RXVYalp5b09GX3lleEtBcWhhcy1OWFZnMmlpOXpRdUxNdjliNTRuY3c1TjFMT0VRZHY5SDRqVmQzZ2tval9WY3FiOWtxTzB5ZXFTREhaS3JNTkppR3BFVGdTblFxQVNhMlIwZmtxNG9OZDRuNFBNUHR1bmZtZW9FYUllNnhxT0dTYw?oc=5"
     },
     {
       "id": "69d77f22135e",
@@ -438,18 +534,6 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZQmJjWlZFbENLRF9SbmVXdHFSOHRRRlp3Smx4NDJ0Z0JjWHdyZmhaREdqdnNrQkxwLVBYVDZWdTNzNWI0UC04WExJd2JZMzUwb3ZRekE1RXoyZw?oc=5"
     },
     {
-      "id": "d4c88657a83e",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-25",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano ADA (ADA-USD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
-      "title_zh": "Cardano ADA (ADA-USD) Live Price, News, Chart and Price History - Yahoo Finance Singapore",
-      "summary_en": "Cardano ADA (ADA-USD) Live Price, News, Chart and Price History &nbsp;&nbsp; Yahoo Finance Singapore",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoTWNmZk9zblJSNjA0WF9FWWZKRmhhWWk3R01PcTNRTzk2TnltaF9TdUFiRFNZdmdVZE92Mi13TnpIQVlxc1d4S3AtZU5HdjR5bHQ0LUh3?oc=5"
-    },
-    {
       "id": "eb6d1c0611f9",
       "topic": "cardano",
       "type": "media",
@@ -640,90 +724,6 @@
       "summary_en": "Midnight price today, NIGHT to USD live price, marketcap and chart &nbsp;&nbsp; CoinMarketCap",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYZ2VEWkwwcTBDQjRFQ1ptVWZfZmJSa3ozbG9QVUNza3BTUjRCVzZuRFFfa0J1TFctZngtRnY0OVB0d1hfcnpVV2lsZmxRMnJPeWp0MW1yWHR5ZUJ3aVlEQWtPRnY?oc=5"
-    },
-    {
-      "id": "2e784f6fb707",
-      "topic": "midnight",
-      "type": "media",
-      "date": "2026-11-22",
-      "source": "Google News · Midnight",
-      "title_en": "Midnight (NIGHT) Surges 8.9% on Multi-Factor Momentum - CoinMarketCap",
-      "title_zh": "Midnight (NIGHT) Surges 8.9% on Multi-Factor Momentum - CoinMarketCap",
-      "summary_en": "Midnight (NIGHT) Surges 8.9% on Multi-Factor Momentum &nbsp;&nbsp; CoinMarketCap",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JUkhWTjZISFFmenFrRlhzcmlZZFQyMW03V1pkYmQ2NEM5ODdyZ09uYnRJQXN2TzhFTDBJLWF1eVJoNzhZV3NqQlZ3OW04c1pyOTRpTXRxZzJGS2w1VnZ6Znk5WFlwY0RfcXVjUV9yTjk?oc=5"
-    },
-    {
-      "id": "0eb0e97dfe0e",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-22",
-      "source": "Google News · Cardano",
-      "title_en": "$500 in XRP or $500 in Cardano: Which Could Be Worth More in 5 Years? - 24/7 Wall St.",
-      "title_zh": "$500 in XRP or $500 in Cardano: Which Could Be Worth More in 5 Years? - 24/7 Wall St.",
-      "summary_en": "$500 in XRP or $500 in Cardano: Which Could Be Worth More in 5 Years? &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcWRCMmZDVTl0LWlPOG9FU2F2bGxRb0FINnpsaTBDMlBqbF94T3ZWTWRHQWRZVE04SE1iV2NJWXI3RVB5UDc0OXgxSzFDUldiU2x0YkFXRnFpS2pkc2VULTl5ZW9hTl9GQVU2bDlYcVMyR0ZvM3h1S2k2eUd2VE11WmZRbmlBV1k3RUlIUk9RbWdzYUUtTlZyS3dDT0lpZmNuUUZmNGNhT1I4ajlWVUs2Mko4NUxCRkkyNEEtTFBmak83QQ?oc=5"
-    },
-    {
-      "id": "d9a5b9155e3f",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-21",
-      "source": "Google News · Cardano",
-      "title_en": "Lark Davis Calls Cardano a “Largely Failed Blockchain,” Cites Massive Adoption Gap With Solana - Cryptonews.net",
-      "title_zh": "Lark Davis Calls Cardano a “Largely Failed Blockchain,” Cites Massive Adoption Gap With Solana - Cryptonews.net",
-      "summary_en": "Lark Davis Calls Cardano a “Largely Failed Blockchain,” Cites Massive Adoption Gap With Solana &nbsp;&nbsp; Cryptonews.net",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpcFJ1MTA0cEJERGk5bWhScFVoX0pZN3NldVhBYVhSbXdkRG10STNiemR1bHFNUnlxUDk4RFZUcWFLZjhrWkVnWWZvcW9hZVEzak1yd3BpS1paUQ?oc=5"
-    },
-    {
-      "id": "f1c9b705719a",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-21",
-      "source": "Google News · Cardano",
-      "title_en": "Mark Zuckerberg’s Meta AI Predicts the Flippening: How Does ADA Flip XRP? - Cryptonews.net",
-      "title_zh": "Mark Zuckerberg’s Meta AI Predicts the Flippening: How Does ADA Flip XRP? - Cryptonews.net",
-      "summary_en": "Mark Zuckerberg’s Meta AI Predicts the Flippening: How Does ADA Flip XRP? &nbsp;&nbsp; Cryptonews.net",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OV1VkRlVHR1ZyWEpFRVVrVjV0bmVMOHVJY3ZKZE9IelRUWWZjSm1Kc1hnSkYzd2tzXzlGVzFWb0diRkNFT1U4Ylh1cnNmVWE1dEpmX3kzT3FwSkU?oc=5"
-    },
-    {
-      "id": "dde719f1ef04",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-21",
-      "source": "Google News · Cardano",
-      "title_en": "What Could $100 a Month in Cardano (ADA) Be Worth by 2030? - 24/7 Wall St.",
-      "title_zh": "What Could $100 a Month in Cardano (ADA) Be Worth by 2030? - 24/7 Wall St.",
-      "summary_en": "What Could $100 a Month in Cardano (ADA) Be Worth by 2030? &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZnNCZzRBeDU1Y1owOG95akhjMVlmeWVtTUZqczdmU1FkRDFzcXZXUW1FUDJLRGxTLUs0TjJMdWpJU0lFOGdmMkx4R1NKRmNheUVYZmdyWjRST2hyM1FJMkR4LXZybFpGZF9PYWtpanR0YlNVLXFtekFVYmM2Z2piY3NjVXVMRlFKX0xYQXRhS0hKSUdXZDlMOVYxSWR4T2hwY2pBN2F6RU5FdC1ZOVJhdURqWQ?oc=5"
-    },
-    {
-      "id": "c3c2544a0526",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-21",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano's 9.6 Million ADA Treasury Proposal Fails to Secure Approval - Kriptofoni",
-      "title_zh": "Cardano's 9.6 Million ADA Treasury Proposal Fails to Secure Approval - Kriptofoni",
-      "summary_en": "Cardano's 9.6 Million ADA Treasury Proposal Fails to Secure Approval &nbsp;&nbsp; Kriptofoni",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5nTVFKVEdHZnoteHZXSHc3blF6UWdhcjFOZklia0pPMllUOWpKRkdiSzVseWVhLWpfcHNHdENFcjU1S212eWNpbExtQ2I5aUREZTBsQVEzUUZEMlZpT3hYSmM4ci14dW1HRTUwa1J0X0RvTWgySjdkbUFLcHQ?oc=5"
-    },
-    {
-      "id": "1e2d8eef0e1a",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-21",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano vs Solana: Analysts and ADA Holders Clash Over Adoption - Cryptonews.net",
-      "title_zh": "Cardano vs Solana: Analysts and ADA Holders Clash Over Adoption - Cryptonews.net",
-      "summary_en": "Cardano vs Solana: Analysts and ADA Holders Clash Over Adoption &nbsp;&nbsp; Cryptonews.net",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tYmtvMU1vVVhUWG9DV3JHNEx5MktFbGZFVnJJN3FWa2w2WjMxMU9YV1ZFZ3ZFQV9EbllfcDZDN1MyMUtmTzQyRnVfejhkQ25QS2MyVU5sZlN3dw?oc=5"
     }
   ]
 }

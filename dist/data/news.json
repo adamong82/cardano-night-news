@@ -1,10 +1,22 @@
 {
   "meta": {
-    "updated_at": "2026-12-05 07:44 UTC",
+    "updated_at": "2026-12-05 17:13 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
   "items": [
+    {
+      "id": "98cdb063d776",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-05",
+      "source": "Google News · Cardano",
+      "title_en": "Cardano Price Prediction: ADA Drops 14%, Eyes $0.10 - Bitcoin Foundation",
+      "title_zh": "Cardano Price Prediction: ADA Drops 14%, Eyes $0.10 - Bitcoin Foundation",
+      "summary_en": "Cardano Price Prediction: ADA Drops 14%, Eyes $0.10 &nbsp;&nbsp; Bitcoin Foundation",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMDZkZ24wQWd2eG8yeklLNzM4Vk1jdk5DWmQ1V093LXJYZjl4MTdjbzJZNmo4U2d2MWgzTFg0M3RrVGEzbTFncW15c2V5Y0N2ME5fWkhlUWpZa0l1MFNqR2N4UVVaMTZoR19ZaUpmQUxtYTl2b01BeHBJSGRocGtTbGo1ZFNIZHdBbGFJM3RsMmlWS0NfaTNUZDVaUmo?oc=5"
+    },
     {
       "id": "c8bb85313d03",
       "topic": "cardano",
@@ -232,6 +244,18 @@
       "summary_en": "Cardano vs Ethereum: Will ADA ever overtake ETH? &nbsp;&nbsp; CoinDCX",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3NkxjZnZpODlXWTJVMktMR2Y0MDdfckRMcnkyN1JVT2NIOXRyb0VXWjM5TlF1R0hrMnpzbk1hMWJJSnllNjdjYzlTdDNaaXBpOV9vc1hJbHgwZlFPWmdVTmFiX3o5Qi1OSlln?oc=5"
+    },
+    {
+      "id": "28c4f4932d96",
+      "topic": "midnight",
+      "type": "media",
+      "date": "2026-12-01",
+      "source": "Google News · Midnight",
+      "title_en": "Midnight Price, NIGHT Price, Live Charts, and Marketcap: midnight chart, night chart, night current chart - Coinbase India - Coinbase",
+      "title_zh": "Midnight Price, NIGHT Price, Live Charts, and Marketcap: midnight chart, night chart, night current chart - Coinbase India - Coinbase",
+      "summary_en": "Midnight Price, NIGHT Price, Live Charts, and Marketcap: midnight chart, night chart, night current chart - Coinbase India &nbsp;&nbsp; Coinbase",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSQ1p4Z3gtLXpST09BTlBOdy1WQ3hpdHRZal8zOWxvV1l4Vy12M2Y3NVA5VXpmUkpvY0JUV2JEeGJYLXpzdDd0SGJxZ3ZuaTF5UGtlLTJfME9OaUl0S09XYmc2SQ?oc=5"
     },
     {
       "id": "3ba899cfb812",
@@ -700,30 +724,6 @@
       "summary_en": "Cardano Reaches New Milestone as Five Node Implementations Produce Mainnet Blocks &nbsp;&nbsp; Kriptofoni",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LWXlhc2ZxU2ZwVTZSdG0wVjRKZW1pelFYaDRwRTdjRHBQOGp5QmJ1TTUtLTJ1VnBlZFdxTVA2SVVvY2ZZRjJjUEQ4XzhKR3pjcEw1NGRUXzZqUkZ3dWdVR0RaYlN0Snhy?oc=5"
-    },
-    {
-      "id": "9fc6f967cbda",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-23",
-      "source": "Google News · Cardano",
-      "title_en": "ADA news: Cardano holders are turning down a $4 million request for running its flagship event - CoinDesk",
-      "title_zh": "ADA news: Cardano holders are turning down a $4 million request for running its flagship event - CoinDesk",
-      "summary_en": "ADA news: Cardano holders are turning down a $4 million request for running its flagship event &nbsp;&nbsp; CoinDesk",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdG9lLVI4Rl9FOXJpa1lhcmhodXBld0otWHdjUDV3WHRwWnpWSmZuVExHLWlYcHFGUVkwNVQ5S2hpSmJkdjFGQXNGdEJMa3F1RUsxLXI4ZVRhc0xWOER3eTh6UmFoc3l1bE1ZRDhIY0tNRjY5UU51SG40MHhvcmRUcW80V2l4dEYwV3E3ZUI1QmxBVHpSdUhud0NXV2xUNVpvcXRaS2lUVlN2YjhrTWw1c1dXSW52Ym9oUnMxY1V4VnhTQXE2M1RmYm9B?oc=5"
-    },
-    {
-      "id": "09d25d82f98c",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-23",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano’s $5M event budget faces 5 times more opposition - Crypto News",
-      "title_zh": "Cardano’s $5M event budget faces 5 times more opposition - Crypto News",
-      "summary_en": "Cardano’s $5M event budget faces 5 times more opposition &nbsp;&nbsp; Crypto News",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCeEk3RXhwSjZvaWJTYXZ4dGUtZF9wZ21obVdLdGhzUVJXQ0dkY1huWlkzWWF3b25fd0VwbldFbl9UV3FfblhMMnNfa2ItSTlmaEFmYjBBQVdkcDVydmN5a1ZQX3JRVGJhekpaTmVCZ0t4emdMczRfc1ZSbw?oc=5"
     }
   ]
 }

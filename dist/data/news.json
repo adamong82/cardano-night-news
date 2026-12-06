@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-05 17:13 UTC",
+    "updated_at": "2026-12-06 01:40 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
@@ -16,6 +16,42 @@
       "summary_en": "Cardano Price Prediction: ADA Drops 14%, Eyes $0.10 &nbsp;&nbsp; Bitcoin Foundation",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMDZkZ24wQWd2eG8yeklLNzM4Vk1jdk5DWmQ1V093LXJYZjl4MTdjbzJZNmo4U2d2MWgzTFg0M3RrVGEzbTFncW15c2V5Y0N2ME5fWkhlUWpZa0l1MFNqR2N4UVVaMTZoR19ZaUpmQUxtYTl2b01BeHBJSGRocGtTbGo1ZFNIZHdBbGFJM3RsMmlWS0NfaTNUZDVaUmo?oc=5"
+    },
+    {
+      "id": "579c6d2fb494",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-05",
+      "source": "Google News · Cardano",
+      "title_en": "What Could 5,000, 10,000 and 25,000 Cardano Be Worth by 2028? - 24/7 Wall St.",
+      "title_zh": "What Could 5,000, 10,000 and 25,000 Cardano Be Worth by 2028? - 24/7 Wall St.",
+      "summary_en": "What Could 5,000, 10,000 and 25,000 Cardano Be Worth by 2028? &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUGlRNmVqT21oc25Db0x3Yk05VXhOdzZTejZ2dW9IbzJ1RWlpYzhHM0Frc2otVHZ5WVR6RElxRXMwYWhXREtzTnpDeVZiRC1wazhURFlwcGFDYVBJbnJNNkdib3FyaEFmd1ZRVVBuZFVkc0d1V3FCeEVaSk0wRDNmVDJmemdxck5hWm05cDUyV3BwZklsalUxZldGZHVfamVyN21xVGxIMW1uX1BwQ3hmYzdzQlB2UQ?oc=5"
+    },
+    {
+      "id": "1cbb15e8bd67",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-05",
+      "source": "Google News · Cardano",
+      "title_en": "Cardano (ADA) Hit With 3474% Liquidation Imbalance Amid Longs Unwinding - Cryptonews.net",
+      "title_zh": "Cardano (ADA) Hit With 3474% Liquidation Imbalance Amid Longs Unwinding - Cryptonews.net",
+      "summary_en": "Cardano (ADA) Hit With 3474% Liquidation Imbalance Amid Longs Unwinding &nbsp;&nbsp; Cryptonews.net",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XSk5mMUNvR0hwSWRXNWhobGk1SFN2bV9maHlKQW1Lck1qMk9XUENwcEFNMkpxa1ZiNjd2b3JPN3JTSlV1V3RrSXdCX05LZlpGczBSNHFxRE9Wdw?oc=5"
+    },
+    {
+      "id": "2f1e352dbe16",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-05",
+      "source": "Google News · Cardano",
+      "title_en": "AI Price Prediction: Grok Predicts What Cardano and Stellar Could Be Worth by 2028 - 24/7 Wall St.",
+      "title_zh": "AI Price Prediction: Grok Predicts What Cardano and Stellar Could Be Worth by 2028 - 24/7 Wall St.",
+      "summary_en": "AI Price Prediction: Grok Predicts What Cardano and Stellar Could Be Worth by 2028 &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMEZMLXJFSms0aVc2OU45U2hNcmM5NEoybHFxeXhsZTluZTY4RVo4eTcwclBXSFZaUUNXOTdxOTRuTXFaV2xpT0lIZ3lvVmdPaVZYWmYteXR0RVJvR285a1JKU3N4SjUzMWRWOGhGZjE0TzlFVl9uMVZuWHBsZHBJdnUwVWRMS0VXWUpmUGt2WFNEallEVTN5V28yZ1JXYkRMSmRvaUJkMzA1WW9iNmpXdjlWSFJpU0FTOWNiME1aOGRlV3hsX0VpNDlUZlQ2ODNZeTlBaHlsWQ?oc=5"
     },
     {
       "id": "c8bb85313d03",
@@ -688,42 +724,6 @@
       "summary_en": "Cardano Reports 97 Completed Milestones as Leios Testnet Achieves Sixfold Capacity &nbsp;&nbsp; Kriptofoni",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMmRaQVpOeWp3em41dUpJREp0Y2E4bnFiNy1BSTUwbWhJYzBzRTVnYjM2WG55ZUt0M0xkS21PdndiSHRjcFpRX3RzX0NjV3V4LVBybWIwTzU4SHZkRGhBVjZKcjF0WWlmeDZ5NGJmbUw5Z2dMeGhwZDh3WUFUTHAySA?oc=5"
-    },
-    {
-      "id": "29bf75144e3a",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-24",
-      "source": "Google News · Cardano",
-      "title_en": "Brale brings custom USD stablecoin issuance to Cardano - Crypto News",
-      "title_zh": "Brale brings custom USD stablecoin issuance to Cardano - Crypto News",
-      "summary_en": "Brale brings custom USD stablecoin issuance to Cardano &nbsp;&nbsp; Crypto News",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPaVlnb2hfOVhibzZBRlZoVUF3cFExd000VXVWTlhFYXAtV2Y1TzEzVkRsc3puZDk5Z0N3UUhqVW1ZUTZKNmI4bTVpTHYxckF1WklWYjAtaGYxN1BRSXpuVEJlQU54S3RW?oc=5"
-    },
-    {
-      "id": "37209c629ac9",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-23",
-      "source": "Google News · Cardano",
-      "title_en": "Analyst says Cardano is largely a failed blockchain - 디지털투데이",
-      "title_zh": "Analyst says Cardano is largely a failed blockchain - 디지털투데이",
-      "summary_en": "Analyst says Cardano is largely a failed blockchain &nbsp;&nbsp; 디지털투데이",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUEJhM0dfWkhXVlk2U2NoX0dZRzA0U2VsOHBfUlJmMm9HMXJHd05DUExwdmMzc0FnaTVtdGJlSFE4T1BIQ29FSVhGcEdJTlBXYXFDQXVpeEpEMzZER3Bac3pTeVVuWUdTVlpqMENJZV85LUZJMEFMaFF4NXFMY1JmZG1rUEJWemNMdmlERzkzaGVqSC1iV3FoZzl2Z0ZOdw?oc=5"
-    },
-    {
-      "id": "7b06239fc016",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-23",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano Reaches New Milestone as Five Node Implementations Produce Mainnet Blocks - Kriptofoni",
-      "title_zh": "Cardano Reaches New Milestone as Five Node Implementations Produce Mainnet Blocks - Kriptofoni",
-      "summary_en": "Cardano Reaches New Milestone as Five Node Implementations Produce Mainnet Blocks &nbsp;&nbsp; Kriptofoni",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LWXlhc2ZxU2ZwVTZSdG0wVjRKZW1pelFYaDRwRTdjRHBQOGp5QmJ1TTUtLTJ1VnBlZFdxTVA2SVVvY2ZZRjJjUEQ4XzhKR3pjcEw1NGRUXzZqUkZ3dWdVR0RaYlN0Snhy?oc=5"
     }
   ]
 }

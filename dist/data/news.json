@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-06 01:40 UTC",
+    "updated_at": "2026-12-06 13:29 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
@@ -100,6 +100,18 @@
       "summary_en": "Cardano Released Cf-Token-Metadata-Registry v2.0.2 &nbsp;&nbsp; TradingView",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTExuYmFYMjdQUTZpbGM5Rk83SHBEOUJsTV9QaWVkb3lEMUZUQlcyVC1SSmZ6aUYxb1dWQlNUbk04REUzaHBMbnZPY2c0b0N6dEVCVlowbFplTzhOWmNwdTdTTlB6ZEtfMzl5aTdWRXQ0MDg5b294MmkwSF9RU0JhUHlMX0dPUE0yR3AxOGk0bVVlNHB2bmFubkllZ19yUllvN2Z6VzJJa2YwRWRS?oc=5"
+    },
+    {
+      "id": "0f65231f8fde",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-04",
+      "source": "Google News · Cardano",
+      "title_en": "What Cardano Would Be Worth at Solana's Market Cap - Webull",
+      "title_zh": "What Cardano Would Be Worth at Solana's Market Cap - Webull",
+      "summary_en": "What Cardano Would Be Worth at Solana's Market Cap &nbsp;&nbsp; Webull",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HZGpMWExXeWN6ZGNEdXJKUW5jckdpX0hfbzUzWmV2WjRORDNnN2xCMHJZS0NvRnlxVWxORTk3RkJvTTlWWUE5dXhOTk1sNVdZV2drbm5ScFA?oc=5"
     },
     {
       "id": "a930cdef4361",
@@ -712,18 +724,6 @@
       "summary_en": "Cardano Founder Says Midnight Helped Get ADA Listed on Sony-Backed Exchange in Japan &nbsp;&nbsp; CryptoRank",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQX0hsb1hzemJvXzNWdkIyTV91UzY5Qlh1Rl9TYjJxdG9VQ3dQcFBpWDU1enNGX1FXUW9JUFdTLTZfX2psbExzTmFNUjRHTm15S0Yxc1BzMmxWRWVWX29DWF93R29NeVE1d2Z2OVpaNGxKbUJjSnBFZjZHTnlUWUtrZFV0M095b3VmMTdob1MwNWJtRDNWMlJ0UmozNWJTZ3JoVlY1OWljaFJzS2FLeUZWQkphRklHUXUyWDczMjlBOA?oc=5"
-    },
-    {
-      "id": "b4f1560420e4",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-24",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano Reports 97 Completed Milestones as Leios Testnet Achieves Sixfold Capacity - Kriptofoni",
-      "title_zh": "Cardano Reports 97 Completed Milestones as Leios Testnet Achieves Sixfold Capacity - Kriptofoni",
-      "summary_en": "Cardano Reports 97 Completed Milestones as Leios Testnet Achieves Sixfold Capacity &nbsp;&nbsp; Kriptofoni",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMmRaQVpOeWp3em41dUpJREp0Y2E4bnFiNy1BSTUwbWhJYzBzRTVnYjM2WG55ZUt0M0xkS21PdndiSHRjcFpRX3RzX0NjV3V4LVBybWIwTzU4SHZkRGhBVjZKcjF0WWlmeDZ5NGJmbUw5Z2dMeGhwZDh3WUFUTHAySA?oc=5"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-06 13:29 UTC",
+    "updated_at": "2026-12-06 22:46 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
@@ -162,6 +162,18 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa2V6Q3pITzdnaDFuX3dQeTZwN1dNS0FlUDlwc1YyaVlBMjdWLWxJWGhnaXhHX3pQcWJSdk9ONHpJMlY5ejVCY1hPOWhodzQ3dFAwVVA4cHJOV0Q4eHFYYk1ZTl9EU2JRdmFOdHVXZVdvLVA2NTRkenA2eHJSLTRKOEtxRnNwQy1qNS1LWkVQX05ibkh6Q3NRZGFKSTlvd3RJQ3BZV2hoc19YSmVOMEdTbjhJNWg1c3VNdERKVlJkUQ?oc=5"
     },
     {
+      "id": "86439ebd1b3b",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-03",
+      "source": "Google News · Cardano",
+      "title_en": "What Could 10,000 Cardano Be Worth by 2031? - 24/7 Wall St.",
+      "title_zh": "What Could 10,000 Cardano Be Worth by 2031? - 24/7 Wall St.",
+      "summary_en": "What Could 10,000 Cardano Be Worth by 2031? &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbzVzaDFNV3VGbllJODBfYVBSSHg3dGRaamgwek11TVFqaHhNLUY4dEp1R2h5MHk5XzgwTGdBSW1zeVZYSE1MTHdQUEdTVDRpbF81Z0ZIa3hRY2hnYk5kaUdCcWlQaUtvWFVrUktMVjNQT2JZWjlPbzNXXzNwQnZlZ1Z1ald6QjlGZTBMZ2EyX2pIVXA5ck9OOUpkeHY1UHBZOWxQOVB1eHlmWEVSUXlxLS1QRkZ3TWRiYjZaeFBVcjRvVGVGc2pyMjkxdkhjajND?oc=5"
+    },
+    {
       "id": "8738a76f0f2e",
       "topic": "cardano",
       "type": "media",
@@ -304,6 +316,18 @@
       "summary_en": "Midnight Price, NIGHT Price, Live Charts, and Marketcap: midnight chart, night chart, night current chart - Coinbase India &nbsp;&nbsp; Coinbase",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSQ1p4Z3gtLXpST09BTlBOdy1WQ3hpdHRZal8zOWxvV1l4Vy12M2Y3NVA5VXpmUkpvY0JUV2JEeGJYLXpzdDd0SGJxZ3ZuaTF5UGtlLTJfME9OaUl0S09XYmc2SQ?oc=5"
+    },
+    {
+      "id": "52d1e48b217b",
+      "topic": "midnight",
+      "type": "media",
+      "date": "2026-12-01",
+      "source": "Google News · Midnight",
+      "title_en": "Midnight Price, NIGHT Price, Live Charts, and Marketcap: midnight-network price, Midnight price, NIGHT price - Coinbase Germany - Coinbase",
+      "title_zh": "Midnight Price, NIGHT Price, Live Charts, and Marketcap: midnight-network price, Midnight price, NIGHT price - Coinbase Germany - Coinbase",
+      "summary_en": "Midnight Price, NIGHT Price, Live Charts, and Marketcap: midnight-network price, Midnight price, NIGHT price - Coinbase Germany &nbsp;&nbsp; Coinbase",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rdGFjZ1puMUk0d3N5b245MENQREZRM0pNLS1GaVNTTXFHMHF5bDhDQWdPMWZfVGdLVGczMnRpUlpjbVFYN0Jha2hwMHB1QWhmM2NQMnhmM3Utd3owcktaaXdDOA?oc=5"
     },
     {
       "id": "3ba899cfb812",
@@ -700,30 +724,6 @@
       "summary_en": "Solada Co-Founder Says Cardano Haters Will Cry When ADA Reaches $5 &nbsp;&nbsp; Cryptonews.net",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rdDYtUUVqZEtySzJ0OGRZUGUyejlybG04SGJtOFU1UXJvaUlXYU1oZ3VwNzlBUC1qMXRxLU5qeTdUX255WHJpY0VyZGpyWEwyaTYxOHpuSkgyZw?oc=5"
-    },
-    {
-      "id": "10499e2626d1",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-24",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano introduces on-chain surveys that anyone can independently verify - Crypto News",
-      "title_zh": "Cardano introduces on-chain surveys that anyone can independently verify - Crypto News",
-      "summary_en": "Cardano introduces on-chain surveys that anyone can independently verify &nbsp;&nbsp; Crypto News",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xVDdxSUc5NEprYk9QcXZrTUJaSnBMeV9DMWtQdDFya1ZrQlNSM2dFbHB2S2Zxd29zWUNRaERlLU1tSkRHQVhiU1lTbFNXU1hibVY4bW50S2cteHE1UFJyMzhXYWNrbF9UOW5OLUFuZnhEQQ?oc=5"
-    },
-    {
-      "id": "c0a6f7f5388c",
-      "topic": "midnight",
-      "type": "media",
-      "date": "2026-11-24",
-      "source": "Google News · Midnight",
-      "title_en": "Cardano Founder Says Midnight Helped Get ADA Listed on Sony-Backed Exchange in Japan - CryptoRank",
-      "title_zh": "Cardano Founder Says Midnight Helped Get ADA Listed on Sony-Backed Exchange in Japan - CryptoRank",
-      "summary_en": "Cardano Founder Says Midnight Helped Get ADA Listed on Sony-Backed Exchange in Japan &nbsp;&nbsp; CryptoRank",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQX0hsb1hzemJvXzNWdkIyTV91UzY5Qlh1Rl9TYjJxdG9VQ3dQcFBpWDU1enNGX1FXUW9JUFdTLTZfX2psbExzTmFNUjRHTm15S0Yxc1BzMmxWRWVWX29DWF93R29NeVE1d2Z2OVpaNGxKbUJjSnBFZjZHTnlUWUtrZFV0M095b3VmMTdob1MwNWJtRDNWMlJ0UmozNWJTZ3JoVlY1OWljaFJzS2FLeUZWQkphRklHUXUyWDczMjlBOA?oc=5"
     }
   ]
 }

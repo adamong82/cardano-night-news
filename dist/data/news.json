@@ -1,10 +1,22 @@
 {
   "meta": {
-    "updated_at": "2026-12-06 22:46 UTC",
+    "updated_at": "2026-12-07 08:09 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
   "items": [
+    {
+      "id": "a45e2dbf69ed",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-06",
+      "source": "Google News · Cardano",
+      "title_en": "Could Cardano Still Reach $3 by 2030 After Losing 96% of Its Value? - 24/7 Wall St.",
+      "title_zh": "Could Cardano Still Reach $3 by 2030 After Losing 96% of Its Value? - 24/7 Wall St.",
+      "summary_en": "Could Cardano Still Reach $3 by 2030 After Losing 96% of Its Value? &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR2ZlLWlfbDdIRE9ZckZ4azA2RWV1LVJjTU1BVkQzWWFfQ3MzWFhaQlRRSHVlcC1uQ3BpWFVWRWdzZ0dwQmduN01hYThNNTRqY253SWRraTQ1NExsY3Z2c25NM0hEVjgzSWRDYU5rY2pZbjZxb1JtcVVIZzlZSGE1YktWZkhRR0dvZFp2bHNkX2FqbUhqY3dwNWpaTXlwYlZRQ2xoRWlSMnlLNmljUGp3Y0ZJZGpBSVZQWkFwZkxFUno?oc=5"
+    },
     {
       "id": "98cdb063d776",
       "topic": "cardano",
@@ -712,18 +724,6 @@
       "summary_en": "Cardano to Close 2026 Developer Survey on November 30th &nbsp;&nbsp; TradingView",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc1VHSXFZMmxwUlJRcDMwWlVMYWdPdEd6YTNyemx2aFFMRkVFa1FlZEQyd2hhdGhHWTZUalViU0k2WDlXUG1UZGE4UXlibTFRckxWc3hzY0JTRFVtbjl3aEpRbTU4R0trOVBiTXRmci11ZHNBSHVqLWVjcHFBLUNkNFRKa3dEdUNoVC1wOWw5MmdwY19UUDZTNFpVVDlFRW43VnY5NkI4RE9CbER0d3U5OVdwUQ?oc=5"
-    },
-    {
-      "id": "7914fc66f0b0",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-24",
-      "source": "Google News · Cardano",
-      "title_en": "Solada Co-Founder Says Cardano Haters Will Cry When ADA Reaches $5 - Cryptonews.net",
-      "title_zh": "Solada Co-Founder Says Cardano Haters Will Cry When ADA Reaches $5 - Cryptonews.net",
-      "summary_en": "Solada Co-Founder Says Cardano Haters Will Cry When ADA Reaches $5 &nbsp;&nbsp; Cryptonews.net",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rdDYtUUVqZEtySzJ0OGRZUGUyejlybG04SGJtOFU1UXJvaUlXYU1oZ3VwNzlBUC1qMXRxLU5qeTdUX255WHJpY0VyZGpyWEwyaTYxOHpuSkgyZw?oc=5"
     }
   ]
 }

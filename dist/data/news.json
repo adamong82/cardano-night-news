@@ -1,10 +1,34 @@
 {
   "meta": {
-    "updated_at": "2026-12-07 08:09 UTC",
+    "updated_at": "2026-12-07 21:53 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
   "items": [
+    {
+      "id": "b44d294b69d5",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-07",
+      "source": "Google News · Cardano",
+      "title_en": "Charles Hoskinson Promised a New Era for Cardano. What Could It Mean for ADA? - 24/7 Wall St.",
+      "title_zh": "Charles Hoskinson Promised a New Era for Cardano. What Could It Mean for ADA? - 24/7 Wall St.",
+      "summary_en": "Charles Hoskinson Promised a New Era for Cardano. What Could It Mean for ADA? &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNY3ZxWkVtclNuTm5CTS1tR3cxSGNfQ3VETTBDTUJpcktHbW1POE5qaTlfVG1abVNHeFJfSFdNSXRsbHZBVXhBbkZNUkdGWUdDWkZJa3VUSU8wV2hUTXRaeHlCS282TzFUVjJDR2V0cDA1azdkaEdDaHN5enRhOUtoZ3JDN010aUw3OWlwX1RFOVk2RktKSGtjQ2RucG9WdFFRdUtnV21yOTB3YlpXM0pwX1B1SERpZXRiMGk0WHFIdjNJaHFuS2hBcFpHc3B0M1E?oc=5"
+    },
+    {
+      "id": "0809063bceb9",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-07",
+      "source": "Google News · Cardano",
+      "title_en": "Alpha Treader(@Square-Creator-d5cfc5b723232)'s insights - Binance",
+      "title_zh": "Alpha Treader(@Square-Creator-d5cfc5b723232)'s insights - Binance",
+      "summary_en": "Alpha Treader(@Square-Creator-d5cfc5b723232)'s insights &nbsp;&nbsp; Binance",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42VTNHUTkxOGpnUmNnVWZacVJHcFZVZzNaY3o1SUVvYkZvMGxzZjlyeXJpVUV1dlNoNWtkY0RNdmxUTWoyd1F5T3l3TjdBSkQtNkZNamJSM2JaVUgxZGZFOGZ1eDY?oc=5"
+    },
     {
       "id": "a45e2dbf69ed",
       "topic": "cardano",
@@ -184,6 +208,18 @@
       "summary_en": "What Could 10,000 Cardano Be Worth by 2031? &nbsp;&nbsp; 24/7 Wall St.",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbzVzaDFNV3VGbllJODBfYVBSSHg3dGRaamgwek11TVFqaHhNLUY4dEp1R2h5MHk5XzgwTGdBSW1zeVZYSE1MTHdQUEdTVDRpbF81Z0ZIa3hRY2hnYk5kaUdCcWlQaUtvWFVrUktMVjNQT2JZWjlPbzNXXzNwQnZlZ1Z1ald6QjlGZTBMZ2EyX2pIVXA5ck9OOUpkeHY1UHBZOWxQOVB1eHlmWEVSUXlxLS1QRkZ3TWRiYjZaeFBVcjRvVGVGc2pyMjkxdkhjajND?oc=5"
+    },
+    {
+      "id": "e35c022f48d8",
+      "topic": "midnight",
+      "type": "media",
+      "date": "2026-12-03",
+      "source": "Google News · Midnight",
+      "title_en": "Midnight Price Today | Live NIGHT Price, Chart & Market Data - Binance",
+      "title_zh": "Midnight Price Today | Live NIGHT Price, Chart & Market Data - Binance",
+      "summary_en": "Midnight Price Today | Live NIGHT Price, Chart & Market Data &nbsp;&nbsp; Binance",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQT0pmWkpMQ3djWm4xbXowWmxwUjdBSklRRXoxV0pWVi1LWDNqaVVKX2U2LU92bHNkNkRKTEJYT2wtd0dPNk44YUVPajdza3Ywa2R0UExhbUxpV0xlcVMyQ3RB?oc=5"
     },
     {
       "id": "8738a76f0f2e",
@@ -688,42 +724,6 @@
       "summary_en": "AI Cardano Price Prediction: Claude AI Predicts ADA’s Price for 2027 &nbsp;&nbsp; 24/7 Wall St.",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZVR6ZE5wbkxUYTJjWnVlaTBxcmJpRmNvRTZVaHNLSkhrNG03MDA2NjBqZC1QUU5nc3F1S09kbmVSdFBpSVlsUHJ5SVY5M1BQQktSdHhaa0dGREVvb0l2LTl3RGppLTRVRlBMOEx4TG93ZldicDZRWEVubmFld1Y3bjlwd2Rwc05ZOVpLWm56NnJIYmlPUEhfbnVpZy1jd1o5bWQ1Qnd4RWJqNDlBMjlud1QzX0Z5aEh0c0p1ckMxSlNjRGs?oc=5"
-    },
-    {
-      "id": "e0e77e197638",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-25",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano Among Four Cryptos Selected by €676B German Banking Group - Cryptonews.net",
-      "title_zh": "Cardano Among Four Cryptos Selected by €676B German Banking Group - Cryptonews.net",
-      "summary_en": "Cardano Among Four Cryptos Selected by €676B German Banking Group &nbsp;&nbsp; Cryptonews.net",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZQmJjWlZFbENLRF9SbmVXdHFSOHRRRlp3Smx4NDJ0Z0JjWHdyZmhaREdqdnNrQkxwLVBYVDZWdTNzNWI0UC04WExJd2JZMzUwb3ZRekE1RXoyZw?oc=5"
-    },
-    {
-      "id": "eb6d1c0611f9",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-24",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano Founder on ADA weak price: Technology Does Not Always Translate to Market Returns - CryptoRank",
-      "title_zh": "Cardano Founder on ADA weak price: Technology Does Not Always Translate to Market Returns - CryptoRank",
-      "summary_en": "Cardano Founder on ADA weak price: Technology Does Not Always Translate to Market Returns &nbsp;&nbsp; CryptoRank",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaVc1NVRuc3g2b0l3LURxT0ZPanM4ZHI0WnhxOVpXMzlzU1dCMnFKc3E4OHcySm05NVM5U2JBUTNLTnlpZ3NDYlpUdDlTZHVOOFAzY2xhcndJd1lINFFJTWtnMDZpYlBVVENGVXZqLTdxYTJzd2Q2OVlzZFV3YnhpaUtZOWVTMVExM0txWUNEUWtDb3o3UEJfelEwbEt0YW1VTGFYMjV1SHJWaEtpeTMtUVJtRDd1UElMVExxYlBRZjU3bkRM?oc=5"
-    },
-    {
-      "id": "c3621c68a998",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-24",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano to Close 2026 Developer Survey on November 30th - TradingView",
-      "title_zh": "Cardano to Close 2026 Developer Survey on November 30th - TradingView",
-      "summary_en": "Cardano to Close 2026 Developer Survey on November 30th &nbsp;&nbsp; TradingView",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc1VHSXFZMmxwUlJRcDMwWlVMYWdPdEd6YTNyemx2aFFMRkVFa1FlZEQyd2hhdGhHWTZUalViU0k2WDlXUG1UZGE4UXlibTFRckxWc3hzY0JTRFVtbjl3aEpRbTU4R0trOVBiTXRmci11ZHNBSHVqLWVjcHFBLUNkNFRKa3dEdUNoVC1wOWw5MmdwY19UUDZTNFpVVDlFRW43VnY5NkI4RE9CbER0d3U5OVdwUQ?oc=5"
     }
   ]
 }

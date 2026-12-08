@@ -1,10 +1,58 @@
 {
   "meta": {
-    "updated_at": "2026-12-08 10:55 UTC",
+    "updated_at": "2026-12-08 23:32 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
   "items": [
+    {
+      "id": "9cf053175680",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-08",
+      "source": "Google News · Cardano",
+      "title_en": "Cardano vs Dogecoin: Which Has the Stronger Case for 2027? - 24/7 Wall St.",
+      "title_zh": "Cardano vs Dogecoin: Which Has the Stronger Case for 2027? - 24/7 Wall St.",
+      "summary_en": "Cardano vs Dogecoin: Which Has the Stronger Case for 2027? &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMHltMU1ib2IxZlVtYjVWLWJEbm5fUTQwbHZZY040TkZEUXhkZHYzajhMYWd2MEl4QW5pZ0twcTVsaG45YjRUYkF3TTZJY3EweUJDYTJtek9WeTZrR1FTYksyc0x6eVNhXzR2Q1psZkhWLWxKWHF4LVV3SXBjZWZWMm5PQlpCVk54TEotR0FIV0pGZlczVEdDbGZQTDhxemVkVXVINXl0LTVpMXBIckhmTmxabGVkQQ?oc=5"
+    },
+    {
+      "id": "6ba4b22bd68e",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-08",
+      "source": "Google News · Cardano",
+      "title_en": "DeepSeek AI Predicts Cardano ADA Price: $0.30 Target? - Cryptonews",
+      "title_zh": "DeepSeek AI Predicts Cardano ADA Price: $0.30 Target? - Cryptonews",
+      "summary_en": "DeepSeek AI Predicts Cardano ADA Price: $0.30 Target? &nbsp;&nbsp; Cryptonews",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCVFc4U0c4aTJ3NmxNWk1MRU5oSHMzM0tNbm5STzdhZzRFZ0VOVXlFYkNEaWVfd0xVVEVGaTJ0RHB1V3lWMGZ4MVFNNjlMdWlER3VqeE10RGNjTXJKTnpEMHNpUXBvTl9BTlZXT19uRHo0RURfM2hGMFozZmIyTDQ?oc=5"
+    },
+    {
+      "id": "5f2c72b94559",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-08",
+      "source": "Google News · Cardano",
+      "title_en": "Cardano’s ADA Slides to $0.11, Its Lowest Since Late 2020, as Analysts Weigh a Rebound - PrimeXBT",
+      "title_zh": "Cardano’s ADA Slides to $0.11, Its Lowest Since Late 2020, as Analysts Weigh a Rebound - PrimeXBT",
+      "summary_en": "Cardano’s ADA Slides to $0.11, Its Lowest Since Late 2020, as Analysts Weigh a Rebound &nbsp;&nbsp; PrimeXBT",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMlB6NnJrUXV4YnJyZ1h3MjdEay1PcFItcEEzdGhjQzBtOU4tUWtYcC1Qd2V3LUNlaU5RYW1RaVFjS29TN2tYeUhidGhRa2lLYU9vVUJRTTRKbnpMQkZFMVNKTVZPaWd6cThDc0hZVV9uTG5SSkNyUFpfdU90djB4UkZtc3IwWjMxMU5acE9vOEdWemUzN19uT1V5R3g5Si1FUGROTTlwN0pSc00?oc=5"
+    },
+    {
+      "id": "923dbf07f381",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-08",
+      "source": "Google News · Cardano",
+      "title_en": "Cardano Price Forecast: ADA touches $0.13 amid post-quantum update from co-founder Hoskinson - www.tmgm.com",
+      "title_zh": "Cardano Price Forecast: ADA touches $0.13 amid post-quantum update from co-founder Hoskinson - www.tmgm.com",
+      "summary_en": "Cardano Price Forecast: ADA touches $0.13 amid post-quantum update from co-founder Hoskinson &nbsp;&nbsp; www.tmgm.com",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObHlZTzRFdk1XN2Y0eFE2aUxQZU54UnlINERpb0R2Vjc5bE1MaHYxbVlCd1Z6TFA4dXBEOFdiWU82c2lRWjU2YTRLaXJCQWN3RjlkTG9mVVQ4amJtZGZFNldVVlRNaEpSNVE1X2NjaWRScjM1SmhCV25UVnBKMlFyRmVBd0Z2VWt3RHZnTEFwLVRwekQxOXQyWnh6d1dOVHp1TkthSDA5a2lNS0tUNkRHUjhpNGJUcTRJdGo0YWE3T1hZdlg2Z0xGempLMHBIOGFMblV6UHpSdHJnazg2aFJjcmk3MV96NGdHNWVB?oc=5"
+    },
     {
       "id": "b44d294b69d5",
       "topic": "cardano",
@@ -676,54 +724,6 @@
       "summary_en": "Cardano Price Prediction: Where Could ADA Be by the End of 2027? &nbsp;&nbsp; 24/7 Wall St.",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT3gxc3h3REhnWEY3OUxBQkZRNlZyM1BPVW5jWlhZNUhheFJBRGo5ZXpCMllUZjBMbVgwVUVzYW5TS3hPLUZ1eDFyYnNQX0F3eEtKM0xjWlB1Nm54YVNmcU5RYnBkUWh5Z0pta3dmM2gzUV9mQ1NFc1c5OXNlNGNnTV9CRHJzMjk3czlJeFVBd3hpbU1YQmpPME1MNExiS0VRUjRuOEtMYlgzeERCQTRtTXBWdEJHUmwteDR2UW5n?oc=5"
-    },
-    {
-      "id": "fb69b5c03924",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-26",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano to Participate in Blockchain Life 2026 in Dubai on December 2nd - TradingView",
-      "title_zh": "Cardano to Participate in Blockchain Life 2026 in Dubai on December 2nd - TradingView",
-      "summary_en": "Cardano to Participate in Blockchain Life 2026 in Dubai on December 2nd &nbsp;&nbsp; TradingView",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON25FcEU0b1l3SUdQaHVsbWg4cllMVTF3dm95ZWFqbmxOYkRHUFVTSUpZcVZacnd5dzlVb0hOV2cySW81TUFfRG5sZkpWcUlnSU92WFhGNEhuT3pTWEdaZmt4VzJBU2Fpd2Z6UzJ0Nmx3bnJoNzNleGp4eTYzZm1TTW14aEpUdWNZcXp4VGNETms5RWF3Y3BISUx6V1l6V0tBOUV1SVZCcnlSelRrclFQZmN1VGFsb0MyMHNmM3NFSzRMZmNIeDUzVA?oc=5"
-    },
-    {
-      "id": "f5a788fa8b8b",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-26",
-      "source": "Google News · Cardano",
-      "title_en": "XRP, Cardano or Stellar: Which Could Double First in 2027? - 24/7 Wall St.",
-      "title_zh": "XRP, Cardano or Stellar: Which Could Double First in 2027? - 24/7 Wall St.",
-      "summary_en": "XRP, Cardano or Stellar: Which Could Double First in 2027? &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS1ZyN3JzOENfdHZTYUc3anNFYWZGZVZnVjlBRHZ3MmpKZkRrTV9ra21IbVVaS0V1V2VQN3pBYV9acDFVU0t3VUsyeWZpOVY5anQySDFrQy1zRXEzZF84dzJVcGJ4b1VNRk9waUZuSmpoamlmUnFtUmJUMXlDa2UtVkRkZDZjUFNTdkxkZTB6YmxOY3F4Q0t6ZjM2ekVBbHNvT3U1WnFQeVoybTBtTVQ2OUd1dkg?oc=5"
-    },
-    {
-      "id": "4803251098f6",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-26",
-      "source": "Google News · Cardano",
-      "title_en": "Which Crypto Under 50 Cents Has the Best Path to $1? - 24/7 Wall St.",
-      "title_zh": "Which Crypto Under 50 Cents Has the Best Path to $1? - 24/7 Wall St.",
-      "summary_en": "Which Crypto Under 50 Cents Has the Best Path to $1? &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc2JPcGNRN3A3VE15Y1JwV0hiUURPek40TG9aWnF4R0VOdnNmTWYwMEVmeUdxbUJPcUIzSFg5ZjNjQlBZYUpHbEVPdldDc3NlcVdLV0JRMkc0RkhGTTNwVHZiUG9odW9rY0NuSjliUmtza2U1UV9VMElPUU91OFRYdXJWTmVydHVZRDFxWHlMelhiRUtqMHlfUjB2d1dsZklhS1pZQU1WUUE5d0NlM2c?oc=5"
-    },
-    {
-      "id": "4e77207d7756",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-26",
-      "source": "Google News · Cardano",
-      "title_en": "XRP, Cardano or Stellar: Which Could Double First in 2027? - Yahoo Finance",
-      "title_zh": "XRP, Cardano or Stellar: Which Could Double First in 2027? - Yahoo Finance",
-      "summary_en": "XRP, Cardano or Stellar: Which Could Double First in 2027? &nbsp;&nbsp; Yahoo Finance",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQkxMeXpZU3ZjYUttbVZpZ00wZk8xYUJHTXVVWUFKSDhfQXV3RUNkbUQwUElIRVFUM0tXeUNWN0NLbVdLdHR3bWIybmNCZHVFVVMtQkRVRWRwNW44QTM2eDVPZm1qa2NkZ0wxMEVXMEdra1hBT3c1T2h2czFQaVY4bl9ENmtLdXc4Q09EbWZPS1hSbEp6Z0RYYzE3WUhBZw?oc=5"
     }
   ]
 }

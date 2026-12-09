@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-08 23:32 UTC",
+    "updated_at": "2026-12-09 11:20 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
@@ -52,6 +52,18 @@
       "summary_en": "Cardano Price Forecast: ADA touches $0.13 amid post-quantum update from co-founder Hoskinson &nbsp;&nbsp; www.tmgm.com",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObHlZTzRFdk1XN2Y0eFE2aUxQZU54UnlINERpb0R2Vjc5bE1MaHYxbVlCd1Z6TFA4dXBEOFdiWU82c2lRWjU2YTRLaXJCQWN3RjlkTG9mVVQ4amJtZGZFNldVVlRNaEpSNVE1X2NjaWRScjM1SmhCV25UVnBKMlFyRmVBd0Z2VWt3RHZnTEFwLVRwekQxOXQyWnh6d1dOVHp1TkthSDA5a2lNS0tUNkRHUjhpNGJUcTRJdGo0YWE3T1hZdlg2Z0xGempLMHBIOGFMblV6UHpSdHJnazg2aFJjcmk3MV96NGdHNWVB?oc=5"
+    },
+    {
+      "id": "a5ce94619c7d",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-08",
+      "source": "Google News · Cardano",
+      "title_en": "4 Altcoins Worth Watching After the Crypto Market Crash - 24/7 Wall St.",
+      "title_zh": "4 Altcoins Worth Watching After the Crypto Market Crash - 24/7 Wall St.",
+      "summary_en": "4 Altcoins Worth Watching After the Crypto Market Crash &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMC1fYzBFWFFOYXNIZnhvZG1MYjVKaEI3NDBLMWhyZzhmUG1wd2k5REd6aGpURjhmVGpiTE5yQlVkNjR6NjNJbDRkaUhPb3daOGVlQUo4eGlJMmo2bVF1UHNKYXVPQjRNYkVVUVNxUE9YSmx0eFRFOVliQ09CcndDQ25jT2U5Ym1xTEJibmRnZW9Ic1V3RzVLTWZUVk9NMEtZQVMtTHlYRnFOMElFSkc5S2o5bUM?oc=5"
     },
     {
       "id": "b44d294b69d5",
@@ -712,18 +724,6 @@
       "summary_en": "Binance Launches 5 Million NIGHT Token Rewards Campaign Featuring XRP and Midnight &nbsp;&nbsp; Kriptofoni",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LZTBTbkFiSG1nUVNweFhibWFxMllTejhZMDBDc0Q3RGx6Ti1jeVp2cTNFMVprcUtNeEZHQi1SNGJXaDZpYXdzekFzakxrcHEwaFVNS1lHa3V2R3hiYnAzM0F4OGI0c1l2N3l0TXRPbTBwSTVCY053ZkZ3Sl9ndjA?oc=5"
-    },
-    {
-      "id": "1b7e57bc39d7",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-26",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano Price Prediction: Where Could ADA Be by the End of 2027? - 24/7 Wall St.",
-      "title_zh": "Cardano Price Prediction: Where Could ADA Be by the End of 2027? - 24/7 Wall St.",
-      "summary_en": "Cardano Price Prediction: Where Could ADA Be by the End of 2027? &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT3gxc3h3REhnWEY3OUxBQkZRNlZyM1BPVW5jWlhZNUhheFJBRGo5ZXpCMllUZjBMbVgwVUVzYW5TS3hPLUZ1eDFyYnNQX0F3eEtKM0xjWlB1Nm54YVNmcU5RYnBkUWh5Z0pta3dmM2gzUV9mQ1NFc1c5OXNlNGNnTV9CRHJzMjk3czlJeFVBd3hpbU1YQmpPME1MNExiS0VRUjRuOEtMYlgzeERCQTRtTXBWdEJHUmwteDR2UW5n?oc=5"
     }
   ]
 }

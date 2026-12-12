@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-11 10:14 UTC",
+    "updated_at": "2026-12-12 05:52 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
@@ -16,6 +16,54 @@
       "summary_en": "Cardano to Close 2027 Net Change Limit Vote on January 9 &nbsp;&nbsp; TradingView",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVUVWNEZCRVdsSk1CUmplMU1ZLWd4NTVDQlp2WnBZcU9TTjFuZm5hV3F5OWt2enFKam5uYzlHMllBQXNESXJMTHVkSEZlTXBOZUZ5X2FpbGVoU1NMMzY1b2NBckdMOS1lWTdnRWJZSGc1MGd0NXplQ2JsVjE0X0FpTDBPMHdiaTBrMDVyLTVkdVJkUWpjN2tSc2xFaWRCNU5sczNaRUdKZG5PLW1wUnhGc3IzNEI?oc=5"
+    },
+    {
+      "id": "94ea0e445c52",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-11",
+      "source": "Google News · Cardano",
+      "title_en": "Could Releasing 520 Million ADA From Cardano’s Treasury Hurt Its Price? - 24/7 Wall St.",
+      "title_zh": "Could Releasing 520 Million ADA From Cardano’s Treasury Hurt Its Price? - 24/7 Wall St.",
+      "summary_en": "Could Releasing 520 Million ADA From Cardano’s Treasury Hurt Its Price? &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNekRhNHVGUGhCQXRWNk41N2V3dTNPdHVKdC1iUmNmOEhPTEhqOFpYanZTWHZLRjc4M0Y3S0xRQ0JjR2RYTzVoWkUwaE1WQ05DMVg2N29jSlpuQXRpakotZGpzY2FoR3pYOXdLMHdUNWpZQ2xDMkF3elVuSWo5NmFBQ2kwQkhIc2ZaSVEyVk13UFI1eG16LVpuMURBcFN0NFN3ZWEzRVFuZi01QjJSZnJwTUhiXy1KSS1Xem0xalFDMU1xRjI4ZThV?oc=5"
+    },
+    {
+      "id": "11cad22d41dd",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-11",
+      "source": "Google News · Cardano",
+      "title_en": "Cardano’s ADA Gets Futures Listings on Robinhood and Revolut X - PrimeXBT",
+      "title_zh": "Cardano’s ADA Gets Futures Listings on Robinhood and Revolut X - PrimeXBT",
+      "summary_en": "Cardano’s ADA Gets Futures Listings on Robinhood and Revolut X &nbsp;&nbsp; PrimeXBT",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX0xvcGtTQjdMN1Q5NUJMM0ZLOHl6RTNReHNkcC1jMlR2YklhM2RfYndkeEgxSGtKZ192VjRRUUs1X0RDcnpyckJFSEhEbi15UDhFNV9iZ1NqWDh1ZG1fQkx1U1dyYk9Ob2h6X0RtQXR2ZGZjTmM3X1Q3RHgySFg5Z3kxakhIU0RZWTNZeENYQmZ5Zw?oc=5"
+    },
+    {
+      "id": "b1fe2e57a0a4",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-11",
+      "source": "Google News · Cardano",
+      "title_en": "Cardano’s ADA Perpetual Futures Go Live on Robinhood and Revolut X | Cardano Feed - Howl.Link",
+      "title_zh": "Cardano’s ADA Perpetual Futures Go Live on Robinhood and Revolut X | Cardano Feed - Howl.Link",
+      "summary_en": "Cardano’s ADA Perpetual Futures Go Live on Robinhood and Revolut X | Cardano Feed &nbsp;&nbsp; Howl.Link",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Ua0EyRUhkTjI5Qi1rcGFub0w3TnJrWlZNUlZQeDdZUmk2X2lHbkNHelNXaGYwb1I0Zm44?oc=5"
+    },
+    {
+      "id": "a188c4288060",
+      "topic": "midnight",
+      "type": "media",
+      "date": "2026-12-11",
+      "source": "Google News · Midnight",
+      "title_en": "Crypto Blockchain Midnight's Secret Post-Quantum Tech Is Being Fast-Tracked | Cardano Feed - Howl.Link",
+      "title_zh": "Crypto Blockchain Midnight's Secret Post-Quantum Tech Is Being Fast-Tracked | Cardano Feed - Howl.Link",
+      "summary_en": "Crypto Blockchain Midnight's Secret Post-Quantum Tech Is Being Fast-Tracked | Cardano Feed &nbsp;&nbsp; Howl.Link",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5nTUs2MGtfNm9tbXF0eEJRS2N1NUhaeE8xLU8wZWY2a3ZoeHlZOEg1amdSUlVXQTlyd3lV?oc=5"
     },
     {
       "id": "6240a73b222b",
@@ -76,6 +124,18 @@
       "summary_en": "XRP Once Lost More Than 95% of Its Value. Could Cardano Recover Like XRP Did? &nbsp;&nbsp; 24/7 Wall St.",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRGJuQmsxQWVxOFZwaXh2N2dMWThGTC1kc3JRQlI2aFhUbk5SelQyNVFOMkd5MGVvWGxfNktYOG1aa1B5QmJHQ0ZBRVFyaTRaTDJWWVJEeExZVzZITTA3aUtIUzExVTJyOUtickxDcTh4cndaX1ktUkVBMS1NNjZLRjREVUxrZ1NMaVBTSk90Rm1XaFhUcW1IT2J0dTV3Z0N5b1luSjNIMTljeGM4R25wcHlZUEIzbzN5ZmNkT2lxWG5mYkg3MDdFUkd1ZXNzQQ?oc=5"
+    },
+    {
+      "id": "9a79f25cab7e",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-09",
+      "source": "Google News · Cardano",
+      "title_en": "Cardano's New Standard Lets Issuers Freeze and Seize Tokens: Is Your ADA Safe? - BeInCrypto",
+      "title_zh": "Cardano's New Standard Lets Issuers Freeze and Seize Tokens: Is Your ADA Safe? - BeInCrypto",
+      "summary_en": "Cardano's New Standard Lets Issuers Freeze and Seize Tokens: Is Your ADA Safe? &nbsp;&nbsp; BeInCrypto",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ma0hkdGlfcmE5SmNBYm9BZEVpbTVfNHI1WU95VHNvRndCcktHQXBXUXl6b1YxUXdWNVhsUXRFN1BkREdSMVFoY2hXbzlIcEZfYzVqeVJ6ZjFFZEQ3UFFqbE9fRGNXdGhrVTlMcU5HTkZqa2pZ?oc=5"
     },
     {
       "id": "9cf053175680",
@@ -664,66 +724,6 @@
       "summary_en": "Cardano at 15 Cents or XRP Under $1: Which Is the Better Buy Right Now? &nbsp;&nbsp; 24/7 Wall St.",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb0VMQUM5ZXItWXFTRTZhUUJtM05qUFZfN0g2OEQ3bExIWGhIa3VEVV9NdFFCWTQ4WkZNeTRXZ3FEZVNNYUNzb2xKemhldzl0Y3lQU1ZhdU12WEtVaGdselpnY3hvU3BhMW1aOVB6YkgwVnhNT0I1MXUtZko5MEQ3MklVRmk5T3daUFhsZzZCdTVBUDJZSkZuWm0tOVdQSV8wc25keFN4UkZBUXVVbHlqcHg3d0wyVjFwZlBvVjAtSVlGc2dDU3c?oc=5"
-    },
-    {
-      "id": "e9ccbb92e4e9",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-29",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano highlights trustless subscription payments as VIA Labs connects network to over 150 blockchains - Crypto News",
-      "title_zh": "Cardano highlights trustless subscription payments as VIA Labs connects network to over 150 blockchains - Crypto News",
-      "summary_en": "Cardano highlights trustless subscription payments as VIA Labs connects network to over 150 blockchains &nbsp;&nbsp; Crypto News",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaRlJVZUx3TzA0VmhxTExmcGlNZ1F4SnBIdzdIa0FwZ1lnOWkzV0pGVFRScnp2YzR1V1c2d3I4cmxEeWo1VXdlZzJGTlQwb1d2LTJxdnR3aGoyUUtDMDZWV2NPcFhhM0IyYmV2MHlsekFJTHZNY0o1Ng?oc=5"
-    },
-    {
-      "id": "70cec68b2c06",
-      "topic": "midnight",
-      "type": "media",
-      "date": "2026-11-29",
-      "source": "Google News · Midnight",
-      "title_en": "Midnight Crypto Could SURGE on its MASSIVE 9th December! | Cardano Feed - Howl.Link",
-      "title_zh": "Midnight Crypto Could SURGE on its MASSIVE 9th December! | Cardano Feed - Howl.Link",
-      "summary_en": "Midnight Crypto Could SURGE on its MASSIVE 9th December! | Cardano Feed &nbsp;&nbsp; Howl.Link",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBOVWE5SFhJakFVelJfMTE0TDJpQ1NPV2E2S0FHclVRNkI3dXhqTFk0QnVVQ1VXQkFkdjBz?oc=5"
-    },
-    {
-      "id": "398ca1ff14bb",
-      "topic": "midnight",
-      "type": "media",
-      "date": "2026-11-29",
-      "source": "Google News · Midnight",
-      "title_en": "Midnight (NIGHT) Surges 4.7% on Japan Payments MOU - CoinMarketCap",
-      "title_zh": "Midnight (NIGHT) Surges 4.7% on Japan Payments MOU - CoinMarketCap",
-      "summary_en": "Midnight (NIGHT) Surges 4.7% on Japan Payments MOU &nbsp;&nbsp; CoinMarketCap",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SdUVtWks2VG1iM3ZfU2g5eFdHMkQ0RkhYaThLQkMyLWQ1MURzR2tBa3JUQloza0xCbHZMQ3V2RmtoeEhNUlNnOHhfdTVlNXRwRUVWVUk5czYzZ2xNYlZ4d2NMZWZfeHVqVHNmNmtXQVY?oc=5"
-    },
-    {
-      "id": "7a1de1ae5160",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-29",
-      "source": "Google News · Cardano",
-      "title_en": "Where Will Bitcoin and Cardano Be in 3 Years? - Yahoo Finance",
-      "title_zh": "Where Will Bitcoin and Cardano Be in 3 Years? - Yahoo Finance",
-      "summary_en": "Where Will Bitcoin and Cardano Be in 3 Years? &nbsp;&nbsp; Yahoo Finance",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd3ZFTDhDeTI0VDF3NFN3dlY0V1FBRFowS1ItNFRnNjJLdllBTmJIaWpoSlNqS2ZvYXA3VW1yVGlUR0VVR19lb3ZnbFdEU0E5QUtBbHVsQ19tUzJ2VUpJaVh1ZWRhLXl0b0RYUFE5SG9lUERJalFhelZ5N3dTZG9DWG9LbHNubVBPVEFBNWpLMTJHQmZ6UjdHaEdB?oc=5"
-    },
-    {
-      "id": "2f935e03c4cf",
-      "topic": "midnight",
-      "type": "media",
-      "date": "2026-11-29",
-      "source": "Google News · Midnight",
-      "title_en": "Midnight (NIGHT) token jumps 7.24% in four hours to $0.05616 on Binance trading. - Pluang",
-      "title_zh": "Midnight (NIGHT) token jumps 7.24% in four hours to $0.05616 on Binance trading. - Pluang",
-      "summary_en": "Midnight (NIGHT) token jumps 7.24% in four hours to $0.05616 on Binance trading. &nbsp;&nbsp; Pluang",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZjZKUjlUR3huSFR1RjFCRWZHdXR5YnU4ZXVLMlkzdU9VUnVXak5LZG02V0gyaW45aEN5ZTNPV2huTW9UTHRUTklXMnlaZ0hPZDIyR19uTGxpNlcxMWpkSnJqdkVRU1dnYWNMY3VHaFl6MGFuOU1qSE1QdkZCQ2hTakgwakdvdw?oc=5"
     }
   ]
 }

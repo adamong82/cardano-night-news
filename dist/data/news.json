@@ -1,10 +1,34 @@
 {
   "meta": {
-    "updated_at": "2026-12-14 06:26 UTC",
+    "updated_at": "2026-12-15 05:06 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
   "items": [
+    {
+      "id": "ea11f58531ba",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-14",
+      "source": "Google News · Cardano",
+      "title_en": "Can This Cryptocurrency Hit a Price of $1 in 2027? The Answer Might Shock You. - The Motley Fool",
+      "title_zh": "Can This Cryptocurrency Hit a Price of $1 in 2027? The Answer Might Shock You. - The Motley Fool",
+      "summary_en": "Can This Cryptocurrency Hit a Price of $1 in 2027? The Answer Might Shock You. &nbsp;&nbsp; The Motley Fool",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeUFqVkttdV9QV2I4Q2xSNHVQMVFyWXJVazhaXy1vSnlWWVFSTm5GVXpQUXBJWHBPMVNKRkwyVXQzRGxrWHVIY2lzWTROVGM3aG51OS1YZ216Z05idE9RV0ItM3pVNy1UeklTRlBBdEljbi1XaTFBSlpFSng3a3JTQWVKVjF6QWVncGVTSjBmNzRmcGVVekQ2UWJXOGZrYmdfdUNCNTM5bXB4c25MUkZuNmpYM0lpRkFmVXdqZThR?oc=5"
+    },
+    {
+      "id": "72cdf3917984",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-14",
+      "source": "Google News · Cardano",
+      "title_en": "Can This Cryptocurrency Hit a Price of $1 in 2027? The Answer Might Shock You. - The Globe and Mail",
+      "title_zh": "Can This Cryptocurrency Hit a Price of $1 in 2027? The Answer Might Shock You. - The Globe and Mail",
+      "summary_en": "Can This Cryptocurrency Hit a Price of $1 in 2027? The Answer Might Shock You. &nbsp;&nbsp; The Globe and Mail",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQb0pkYzEtZEdLN1otamRBUlFCNDlKWVRiX2dXamR5UTJfSEttakpob3BVMHB3aWl3bUV2aUgtWVdDcUhOcDg4WWE2eGdyYTU1Wk4xRXp0MmJEblgzak5idlotZEE2ZmNNOHplMUhxc0lKdVp4OW1yWnB1RjJvbVNkUGU3aGRpbFdrWWRVYXcwS2NveHhQb3dqNnZfSUlQR0x0N2llSEF6SEpJUmZYN2dvTXh5Wm9sbzFXbjNxem5pY3hWeXFjTGc3ZDJ6NGxIODJzWlN0ZW5HU0Jzbnd0cTVsRWZ2ZFZCczBod0twT0p1YWc4UQ?oc=5"
+    },
     {
       "id": "44cc30873249",
       "topic": "cardano",
@@ -700,30 +724,6 @@
       "summary_en": "Cardano (ADA) Price Prediction for December 2026 &nbsp;&nbsp; 24/7 Wall St.",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc3YtN056aE1CVk1HN2RVVkNUQXRINWV4dUdyNFhVUWVOZVJGenA2Z0JIMGc1b0oyeTgwdy1SRTJqYkJ1WS1mTkVvdFhRTHoyTnBHdlJhaWlUejU1TWl2bHdnd3pZLTBxVVpnRTVIaXVMWW9XSnpUMTM1MXBleG15a29RVWwwdEFua2tQRUxzQWRueTZmV3FOODEteXEyUEVHV2lHZG9RcGo?oc=5"
-    },
-    {
-      "id": "8cfd6ff1999d",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-30",
-      "source": "Google News · Cardano",
-      "title_en": "Important Cardano News and ADA Price Update: November 30 - CryptoPotato",
-      "title_zh": "Important Cardano News and ADA Price Update: November 30 - CryptoPotato",
-      "summary_en": "Important Cardano News and ADA Price Update: November 30 &nbsp;&nbsp; CryptoPotato",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYjVmeXkxMVBiaWx6RmdWZ2ZCbk9wclFhZlNCNm5ud2p3dFFhYnJvUGVnU2NJZ2ZhVW1YQzdWSExUNDNWdGdJMHF2dzZUd01RUW5pQlIwbUw5bUhxVkMxQmhfNWYwaFA3N2hPQVE4OFdNZEdLbmQycGowdzdlVTgyVVRKRDYzT3Vr?oc=5"
-    },
-    {
-      "id": "7e966d72d4f5",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-30",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano’s Hoskinson Predicts a 2027 Investigation Into Trump’s Crypto Ventures - 24/7 Wall St.",
-      "title_zh": "Cardano’s Hoskinson Predicts a 2027 Investigation Into Trump’s Crypto Ventures - 24/7 Wall St.",
-      "summary_en": "Cardano’s Hoskinson Predicts a 2027 Investigation Into Trump’s Crypto Ventures &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONXpxY2JzbHFSejFlUExxVlRUOHpWSFBodGppMGVKMFdLa1NBbmEtMzJ6M2FLc2dUWERsdjBzZkFQT3JodVN3elM4U2xhMXlIZElzRGdlYzlDZnRZa29GZGFzNzV4eEEzd0oxYlVxb21mczhDSTFzQU5hQUlpN1VlYVE3M3kwSEhXeXNuazNqQWY4eFl6S1c5cmJvTWszYWVqa1N1MUgyclcwQUEzTEFzSEJ0ZzRCMmxuZ050dnZXZ0NmOHVlNENmVzR5TjJBUDct?oc=5"
     }
   ]
 }

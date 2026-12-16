@@ -1,10 +1,34 @@
 {
   "meta": {
-    "updated_at": "2026-12-15 05:06 UTC",
+    "updated_at": "2026-12-16 03:43 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
   "items": [
+    {
+      "id": "51c5bb9148b7",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-15",
+      "source": "Google News · Cardano",
+      "title_en": "Could Cardano Staking Rewards Make Up for ADA’s 2026 Losses? - 24/7 Wall St.",
+      "title_zh": "Could Cardano Staking Rewards Make Up for ADA’s 2026 Losses? - 24/7 Wall St.",
+      "summary_en": "Could Cardano Staking Rewards Make Up for ADA’s 2026 Losses? &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbUx5TGJqSXJGcWl3a2xqQ251bnRjU1AwOFpkeS12U0dubkFqYnhkaU9neDJ5ejdJY3Jkdm5YYjRvYXRUSUo5Q2Z6QUxuUUpqUER4bDFIY0NJMzV0SFc2aVpCcmlaajdXOEhwSE53NkVELUE5al8wdmFsUUoybDZqNnZWcWRkb3BudndabTk5eEU5blg5S3M3bU1qcTJLS2F5NnA0TXFPZi1TbWY2RkxvOU1PX2ZuWnNF?oc=5"
+    },
+    {
+      "id": "4d0f15aae07d",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-15",
+      "source": "Google News · Cardano",
+      "title_en": "Trezor Makes a New Move for Cardano (ADA): Staking Infrastructure Is Being Revamped - Kriptofoni",
+      "title_zh": "Trezor Makes a New Move for Cardano (ADA): Staking Infrastructure Is Being Revamped - Kriptofoni",
+      "summary_en": "Trezor Makes a New Move for Cardano (ADA): Staking Infrastructure Is Being Revamped &nbsp;&nbsp; Kriptofoni",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kSDBFSS1tYm80U2VudkZObXcyOWw4SkRPeGktMnFOMS1ocEt1UzFTcDhVNFJaOUlFTW1scGZseVBQS0liR3R0NkpwVGE0ajlMZ2pQTXhhTFNiNW00OE1ZUzJMS0tWY3pDb3RvUERZVWFxTUg4cHdKRVJmdUg?oc=5"
+    },
     {
       "id": "ea11f58531ba",
       "topic": "cardano",
@@ -28,6 +52,18 @@
       "summary_en": "Can This Cryptocurrency Hit a Price of $1 in 2027? The Answer Might Shock You. &nbsp;&nbsp; The Globe and Mail",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQb0pkYzEtZEdLN1otamRBUlFCNDlKWVRiX2dXamR5UTJfSEttakpob3BVMHB3aWl3bUV2aUgtWVdDcUhOcDg4WWE2eGdyYTU1Wk4xRXp0MmJEblgzak5idlotZEE2ZmNNOHplMUhxc0lKdVp4OW1yWnB1RjJvbVNkUGU3aGRpbFdrWWRVYXcwS2NveHhQb3dqNnZfSUlQR0x0N2llSEF6SEpJUmZYN2dvTXh5Wm9sbzFXbjNxem5pY3hWeXFjTGc3ZDJ6NGxIODJzWlN0ZW5HU0Jzbnd0cTVsRWZ2ZFZCczBod0twT0p1YWc4UQ?oc=5"
+    },
+    {
+      "id": "9561a2f3162f",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-14",
+      "source": "Google News · Cardano",
+      "title_en": "Can This Cryptocurrency Hit a Price of $1 in 2027? The Answer Might Shock You. - The Globe and Mail",
+      "title_zh": "Can This Cryptocurrency Hit a Price of $1 in 2027? The Answer Might Shock You. - The Globe and Mail",
+      "summary_en": "Can This Cryptocurrency Hit a Price of $1 in 2027? The Answer Might Shock You. &nbsp;&nbsp; The Globe and Mail",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPNk0yVVoxMkVzU0xMNjZ6RVR3blppWExOQ2xpRzkxb3FybEtaamJfNFBwN2xNQ0F2MkFMZnhGR1ZrMWVCS3VsSnVZbHB2SncyMXRsTVYwem50TFVEX0VJbVU5ckNibXJ3SER3QUpuaWNkRHhtYVQyUTcxT3BfckpVenRNZ3g5dWtZcHl3bkpESHBPY194OUFQVnJRa2tLSzhVMFJ2djRtTXpfRnZDcXNINWpGeTVOekV0WGdGQnU0ZG9uUllrZTktWUlyTkJzQ2IwS25zWnpobHFLQmRtUzlLYjVWR0ZzY2ZPTU95OFNsREtYVXFq?oc=5"
     },
     {
       "id": "44cc30873249",
@@ -558,18 +594,6 @@
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrdFJWdkRyem93MFgzaTBsOUk1ZFpZcGgzYU9NVFU5S3o2Z0RiQ0RFSm9HNXE4STItY0F5cEVqczVCXzdBNW1VYnNtTFB1TTJkalB5UktfUHI0c19iR1ZIXzRYc0VQMmE0R2g5UTN4ejgtcXVKYlpZV1k0MA?oc=5"
     },
     {
-      "id": "374a10fb121f",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-02",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano (ADA) Long-Term Price Prediction for 2030 and 2035 - 24/7 Wall St.",
-      "title_zh": "Cardano (ADA) Long-Term Price Prediction for 2030 and 2035 - 24/7 Wall St.",
-      "summary_en": "Cardano (ADA) Long-Term Price Prediction for 2030 and 2035 &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWjRobkpWcnZiUHNyV25MSmNOYmhxR0lwYlY5dVdiNjFRZ0VlWXBKWFd6ZmhNNy1yeXFPU1BUVU11ZHdWcGNieFZGaUExUmFwRjZqejQtLUlyd2pWNnBDS2YtUlNOa1JHZVdwTVlFeFhHX1g0ZFRvcWE2SXVPazZBbGdPQzJxTzVPSWZ2QWxxZy1hRlpPVXZWMHVKOWhZUEdtRzBHd0lMZTB3NlBLUnIybVpJSF9MUQ?oc=5"
-    },
-    {
       "id": "180ac6d8243e",
       "topic": "cardano",
       "type": "media",
@@ -592,6 +616,18 @@
       "summary_en": "What Buying Every 20% Cardano Dip Would Have Returned &nbsp;&nbsp; 24/7 Wall St.",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNGdIVmRqYzJLYjJHbVZHbDBnQlFUcU9ETFBEU2k5Vl9tTVFfSDhqa2pBOXItWTV3U09aNHJRZWhvcV85S0NJS3dUaVF0N3U5UWtIT293aEh5ZVdoMk50ZnhkRjluS0EybjB0VTFOMURCdkpUYWlXNDd3czBaNTdJRlU1R2hmR1JSTXF0NkxGczMzVWFLcGNnY3dDVGpRNmxaT2k2VHVRbFJxOUI0RnJQMg?oc=5"
+    },
+    {
+      "id": "374a10fb121f",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-01",
+      "source": "Google News · Cardano",
+      "title_en": "Cardano (ADA) Long-Term Price Prediction for 2030 and 2035 - 24/7 Wall St.",
+      "title_zh": "Cardano (ADA) Long-Term Price Prediction for 2030 and 2035 - 24/7 Wall St.",
+      "summary_en": "Cardano (ADA) Long-Term Price Prediction for 2030 and 2035 &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWjRobkpWcnZiUHNyV25MSmNOYmhxR0lwYlY5dVdiNjFRZ0VlWXBKWFd6ZmhNNy1yeXFPU1BUVU11ZHdWcGNieFZGaUExUmFwRjZqejQtLUlyd2pWNnBDS2YtUlNOa1JHZVdwTVlFeFhHX1g0ZFRvcWE2SXVPazZBbGdPQzJxTzVPSWZ2QWxxZy1hRlpPVXZWMHVKOWhZUEdtRzBHd0lMZTB3NlBLUnIybVpJSF9MUQ?oc=5"
     },
     {
       "id": "25f9cef5db8b",
@@ -688,42 +724,6 @@
       "summary_en": "Cardano founder accuses Trump of crypto corruption &nbsp;&nbsp; Traders Union",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMGhwRXNFZTU5NHMwSnFKbGxVbjJDQzQ1bmVYYkRIWUNISmtwUS1aQkJmb2FzRDg2UUd3cTk3Q3FJZzdyaFFtZFNFZjlTcEVJNnhyU1h1NXRDclk0UHlmdEtGQjZSZW1KLUk3eGk3QmhRVWE4SEc1OG9vanpKWDNBalFsTlVQdXVCSjlZZ0wxNXlnMFpoWnVQaQ?oc=5"
-    },
-    {
-      "id": "0a25c37fa7ab",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-30",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano Founder Calls for Crypto Industry Cleanup Ahead of Potential Democratic Probes in 2027 - CoinGape",
-      "title_zh": "Cardano Founder Calls for Crypto Industry Cleanup Ahead of Potential Democratic Probes in 2027 - CoinGape",
-      "summary_en": "Cardano Founder Calls for Crypto Industry Cleanup Ahead of Potential Democratic Probes in 2027 &nbsp;&nbsp; CoinGape",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUVJYTkhCNi1DdkFCU1FVdkJjS3pnSkh1RDFKaGo0UEl0MTgtVzZyS19UZWtLVkpTblZjdS1wR0poeVVfM0N1YXNidnkzY0dzS0N1UEdWdVFfWENVbTBQbUMxbUxUX1dHUmNBOE1pNGxRVkVJTi14TXAxUjJESVo5aUZEbUg0R0lQdWlHZ3pMcERaME5F?oc=5"
-    },
-    {
-      "id": "3e79139093de",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-30",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano founder accuses Trump administration of crypto corruption, warns of sweeping investigations in 2027 - Crypto News",
-      "title_zh": "Cardano founder accuses Trump administration of crypto corruption, warns of sweeping investigations in 2027 - Crypto News",
-      "summary_en": "Cardano founder accuses Trump administration of crypto corruption, warns of sweeping investigations in 2027 &nbsp;&nbsp; Crypto News",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZX3gyTDNvSW5Tb1huSmZKVFhBZzA0X09GVjRrY1JPVEZfdDlFd3dQakJ0dzIzcDRPSFBWRVB4Zll2UTZ1aTlNRWphY0RMNE1jOEdzR2ozSExHbFFoWVFNM3FmMU10cXRvOGpCNG9JQQ?oc=5"
-    },
-    {
-      "id": "5af174e35d1b",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-30",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano (ADA) Price Prediction for December 2026 - 24/7 Wall St.",
-      "title_zh": "Cardano (ADA) Price Prediction for December 2026 - 24/7 Wall St.",
-      "summary_en": "Cardano (ADA) Price Prediction for December 2026 &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc3YtN056aE1CVk1HN2RVVkNUQXRINWV4dUdyNFhVUWVOZVJGenA2Z0JIMGc1b0oyeTgwdy1SRTJqYkJ1WS1mTkVvdFhRTHoyTnBHdlJhaWlUejU1TWl2bHdnd3pZLTBxVVpnRTVIaXVMWW9XSnpUMTM1MXBleG15a29RVWwwdEFua2tQRUxzQWRueTZmV3FOODEteXEyUEVHV2lHZG9RcGo?oc=5"
     }
   ]
 }

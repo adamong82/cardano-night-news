@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-16 03:43 UTC",
+    "updated_at": "2026-12-16 15:23 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
@@ -88,6 +88,30 @@
       "summary_en": "Where Could XRP, Solana, Cardano and Stellar End 2026? &nbsp;&nbsp; 24/7 Wall St.",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQjd1M1Izbk11dkxTY0lnQXVzTHNIYkg5YUNXdXc3RXBkTksxbUhZU2FzbUkwdURvUlFLcHpLV0F3bnFyaWs3dDJTaE5PS2NmM19oOGo5N0owemY3MV81a1VjV0pBMkJ5UmNHSU5uMUZaMHdCbUJzRUZkLTB0R2JoX1hvVXNtT0dzVDhmdUM0S1d6T2RnbWFYT1VCTTN2Wk5SdFJpU2FZWWpydjM1WEE0?oc=5"
+    },
+    {
+      "id": "462a93407343",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-13",
+      "source": "Google News · Cardano",
+      "title_en": "Why Is Cardano Worth Billions With Just $37 Million in DeFi? - The Globe and Mail",
+      "title_zh": "Why Is Cardano Worth Billions With Just $37 Million in DeFi? - The Globe and Mail",
+      "summary_en": "Why Is Cardano Worth Billions With Just $37 Million in DeFi? &nbsp;&nbsp; The Globe and Mail",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUF8xbXVNRW1kclRaQzFyQjlldURTX0VhZEZHcWdVbTJPMTBkWjR6eEVBc1VQRnB2ZGdLQkZuM0ZucXgzNTVMVXBfQ1pmN0kxSUhLOENZNHAyUnNGeTM4SjE4TDFwWFZHNmF5c3VPNUlETk50djctb2N0OW1kYkZ1OEFRd1hlRDRORXB0ZGpSeUxOSjE2U1ZYZ2NjSmt1RndSLUFBVzZWREp1QU9hYUdGNGdkR2d6OHJQLVRfZXE3RUQtS2puVnozZzRxUkF4d1R2RHJSZGVuTHJoVVk?oc=5"
+    },
+    {
+      "id": "1910da6e43a3",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-13",
+      "source": "Google News · Cardano",
+      "title_en": "Why Is Cardano Worth Billions With Just $37 Million in DeFi? - 24/7 Wall St.",
+      "title_zh": "Why Is Cardano Worth Billions With Just $37 Million in DeFi? - 24/7 Wall St.",
+      "summary_en": "Why Is Cardano Worth Billions With Just $37 Million in DeFi? &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQd0c0cFJHSGtqVUxXd1Jic2NHbERNanRfQ2MybGJibGZ5RmRhc1lBVzZZR2x0YzQxanNhOXZvY1pVUUQxLVRaLVBGS1NCU3dWMmJkb0E1YVBsUHctbmtrRTBHSzFhekJKRVJlM2JlYVJuREpqdHUwR1NZNE5fdmx6MWVnZE5SelhTeUFFWEhDcDlFOXZsbWpwTElvVTBnRU1QbXNTMzFvZEJISGR5VFVtYmFkWG5Ha2R6akRzX3RjLVNnZWZhRTdJZVNLbmE5Y29NejFETmNDRUVJb1kzYTIyZmdTUHZ5dkU?oc=5"
     },
     {
       "id": "4c0d79df5f86",
@@ -700,30 +724,6 @@
       "summary_en": "Midnight Price, NIGHT Price, Live Charts, and Marketcap: midnight chart, night chart, night current chart - Coinbase India &nbsp;&nbsp; Coinbase",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSQ1p4Z3gtLXpST09BTlBOdy1WQ3hpdHRZal8zOWxvV1l4Vy12M2Y3NVA5VXpmUkpvY0JUV2JEeGJYLXpzdDd0SGJxZ3ZuaTF5UGtlLTJfME9OaUl0S09XYmc2SQ?oc=5"
-    },
-    {
-      "id": "52d1e48b217b",
-      "topic": "midnight",
-      "type": "media",
-      "date": "2026-12-01",
-      "source": "Google News · Midnight",
-      "title_en": "Midnight Price, NIGHT Price, Live Charts, and Marketcap: midnight-network price, Midnight price, NIGHT price - Coinbase Germany - Coinbase",
-      "title_zh": "Midnight Price, NIGHT Price, Live Charts, and Marketcap: midnight-network price, Midnight price, NIGHT price - Coinbase Germany - Coinbase",
-      "summary_en": "Midnight Price, NIGHT Price, Live Charts, and Marketcap: midnight-network price, Midnight price, NIGHT price - Coinbase Germany &nbsp;&nbsp; Coinbase",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rdGFjZ1puMUk0d3N5b245MENQREZRM0pNLS1GaVNTTXFHMHF5bDhDQWdPMWZfVGdLVGczMnRpUlpjbVFYN0Jha2hwMHB1QWhmM2NQMnhmM3Utd3owcktaaXdDOA?oc=5"
-    },
-    {
-      "id": "3ba899cfb812",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-11-30",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano founder accuses Trump of crypto corruption - Traders Union",
-      "title_zh": "Cardano founder accuses Trump of crypto corruption - Traders Union",
-      "summary_en": "Cardano founder accuses Trump of crypto corruption &nbsp;&nbsp; Traders Union",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMGhwRXNFZTU5NHMwSnFKbGxVbjJDQzQ1bmVYYkRIWUNISmtwUS1aQkJmb2FzRDg2UUd3cTk3Q3FJZzdyaFFtZFNFZjlTcEVJNnhyU1h1NXRDclk0UHlmdEtGQjZSZW1KLUk3eGk3QmhRVWE4SEc1OG9vanpKWDNBalFsTlVQdXVCSjlZZ0wxNXlnMFpoWnVQaQ?oc=5"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-17 05:51 UTC",
+    "updated_at": "2026-12-17 15:04 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
@@ -40,6 +40,30 @@
       "summary_en": "Can You Use Cardano or Stellar Without Owning ADA or XLM? &nbsp;&nbsp; 24/7 Wall St.",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQlNLQ3pPM2IzYjhtNDF4c1h6cUdtMmx4QmJiR1l3TXZVQjE4RW9FT3FSajU5SXBkekY1Z29xZUxmY3dnZGVaclNNaTRFR25vQjU0Mk1jLWYtS3U2NVk0YTV1WFNSdGlOZFFWVGRHbXFRQ1Bvd1VFdkZyS3A5Z2haREJvX2RYUzY0YzA2MENDTGhCRXgzQ05UbmNpTE5SUU01MkxCV29DRXBJZ2JGSmt2NHVvR19aZw?oc=5"
+    },
+    {
+      "id": "09e96a52d980",
+      "topic": "midnight",
+      "type": "media",
+      "date": "2026-12-17",
+      "source": "Google News · Midnight",
+      "title_en": "Midnight (NIGHT) Price Sinks 24% in a Week, Now 72% Below Its Peak - Cryptonews.net",
+      "title_zh": "Midnight (NIGHT) Price Sinks 24% in a Week, Now 72% Below Its Peak - Cryptonews.net",
+      "summary_en": "Midnight (NIGHT) Price Sinks 24% in a Week, Now 72% Below Its Peak &nbsp;&nbsp; Cryptonews.net",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ockxSSVRFX1VlYnNEc01YRkwzcjRvbThhOG91c2pLeU1oWURSSWhOOG1pSGM0MzVETEFIWlFzTzFjMGNmRWMtRzAwQW9Cd09CYXh3eHNkeGdjQQ?oc=5"
+    },
+    {
+      "id": "4af98879c25e",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-16",
+      "source": "Google News · Cardano",
+      "title_en": "Why Binance Hackers Couldn’t Steal Cardano’s ADA: Charles Hoskinson Weighs In After $6.3 Billion Exploit - CryptoRank",
+      "title_zh": "Why Binance Hackers Couldn’t Steal Cardano’s ADA: Charles Hoskinson Weighs In After $6.3 Billion Exploit - CryptoRank",
+      "summary_en": "Why Binance Hackers Couldn’t Steal Cardano’s ADA: Charles Hoskinson Weighs In After $6.3 Billion Exploit &nbsp;&nbsp; CryptoRank",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTFNrbWtJVzNRblFSOV92dWdnWWE3TDdZekRENUV5cUVyWThEQ09zd1VqTVJlekVLbEZXdFo3LTZzVG0zdjI4MExMbzdGcF8wX0xnYjFwSnFqbmhxbmpybndneXg3ZVFUMUhZRnZqdFVQZ0VHWTcwa0ZSd01VNmtoUXBnSVZiYWpwR2lsX2VNOG9SSVF6RFhJ?oc=5"
     },
     {
       "id": "51c5bb9148b7",
@@ -700,30 +724,6 @@
       "summary_en": "Cardano (ADA) Long-Term Price Prediction for 2030 and 2035 &nbsp;&nbsp; 24/7 Wall St.",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWjRobkpWcnZiUHNyV25MSmNOYmhxR0lwYlY5dVdiNjFRZ0VlWXBKWFd6ZmhNNy1yeXFPU1BUVU11ZHdWcGNieFZGaUExUmFwRjZqejQtLUlyd2pWNnBDS2YtUlNOa1JHZVdwTVlFeFhHX1g0ZFRvcWE2SXVPazZBbGdPQzJxTzVPSWZ2QWxxZy1hRlpPVXZWMHVKOWhZUEdtRzBHd0lMZTB3NlBLUnIybVpJSF9MUQ?oc=5"
-    },
-    {
-      "id": "25f9cef5db8b",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-01",
-      "source": "Google News · Cardano",
-      "title_en": "The Cardano and Stellar Prices That Would Signal the Sell-Off Is Over - 24/7 Wall St.",
-      "title_zh": "The Cardano and Stellar Prices That Would Signal the Sell-Off Is Over - 24/7 Wall St.",
-      "summary_en": "The Cardano and Stellar Prices That Would Signal the Sell-Off Is Over &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMDh5LWRZVGxaR1lXSE1SeDJhRFdmX3pQUWpZY0dIQ2lMbk1oUndjOWdDeDhYaTQtNkYzWFNfZ2lhUzlZQzJnaXhpREVWVVo3SmlNNll1NXR0S3Rwc2F4SUV5OXY1c3B5Y3h1UjlkSFNyQWxoUHk3VUZuZXVZU05ZRXJoaWUwWkhOcTlDZ1RxY25raUdoaTBnWDhLcDI5cWpUbDhvNGhlekdFc3RpN0FVby1CM1ZXTHNvQVlfVDUzLWY3ZGNwQUhz?oc=5"
-    },
-    {
-      "id": "297fe68368f1",
-      "topic": "midnight",
-      "type": "media",
-      "date": "2026-12-01",
-      "source": "Google News · Midnight",
-      "title_en": "Cardano’s Founder Launches New Privacy-focused Midnight Blockchain - Bitcoin Foundation",
-      "title_zh": "Cardano’s Founder Launches New Privacy-focused Midnight Blockchain - Bitcoin Foundation",
-      "summary_en": "Cardano’s Founder Launches New Privacy-focused Midnight Blockchain &nbsp;&nbsp; Bitcoin Foundation",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOEswSkZ3SFVGcXQzWmYwZ1dDeEhNM1FVY0JCUHVmOFQ0OEJxNlV5eDZMSklDaDNWUFFIS0pJM1pKaEdJbjlSMHVlVzJweHRleHZhMG1zWjhKdXRVUzJkSElwaUtoQ2V3R3pHd2xJNUZhTndLMnl0YkFDUll5cUZZUHBCZjNRQQ?oc=5"
     }
   ]
 }

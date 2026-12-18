@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-17 20:34 UTC",
+    "updated_at": "2026-12-18 05:22 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
@@ -76,6 +76,30 @@
       "summary_en": "How Much of Your Retirement Savings Should Be Tied Up in XRP, Cardano and Stellar? &nbsp;&nbsp; 24/7 Wall St.",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZHZnU2J0YUhycGRPNlhRNDVBcXF4VTlZQWotNTY3OFR2RUhENW4ydGJCaThVcl9ra3RoX1VTSllxNThsczF0am5ES1lKVFVlYjhiNWR1dHJ4Y3NvN1dpMTB1WDRBYndrLWFTeGRKcTZBWnlLcWh2UFR6UjVRZmVDSm4ySVFzVkYyWElzZThCbkRhSEwyY2hZMXppWEZRXzNLa0RCdEs3UUFnTG9fYVRkSnlMdTFmbmxBNjlvZDRFR0dvOTZXZXpUblJuYXBzUEh3dWxSZ3V3?oc=5"
+    },
+    {
+      "id": "a0d62d4dc0a6",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-17",
+      "source": "Google News · Cardano",
+      "title_en": "Shiba Inu, Cardano, and Avalanche Are Down 96%. Can They Ever Recover? - 24/7 Wall St.",
+      "title_zh": "Shiba Inu, Cardano, and Avalanche Are Down 96%. Can They Ever Recover? - 24/7 Wall St.",
+      "summary_en": "Shiba Inu, Cardano, and Avalanche Are Down 96%. Can They Ever Recover? &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVWVvRkVCX2J0bTFBcFRfVlpYak1tbVdJX1lQLXo3Q0lxMXdVNWVVLWZaY3pNbzNtR3lFX3hxUWRFWmhfTU1wengzcTJKaF9zMlNubmxIWGFDaTN2OGZHdlhjaW1HekhBR1ZHZ2h1aDAtT1R5VElpdjA4TUtVM1Z3dEVUZXB4c1lwVUwxcEZHdlh4enZNNkVSY1ZxM1JsRnAwT1dIOEwxbEkweW9VRWJjVUg5bEF5TlJjMlYxeVRDdzNodw?oc=5"
+    },
+    {
+      "id": "afc618996115",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-17",
+      "source": "Google News · Cardano",
+      "title_en": "10 ADA to USDT - Cardano to Tether Live Exchange Rate - Bleap",
+      "title_zh": "10 ADA to USDT - Cardano to Tether Live Exchange Rate - Bleap",
+      "summary_en": "10 ADA to USDT - Cardano to Tether Live Exchange Rate &nbsp;&nbsp; Bleap",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05V0xZR0FzaTFkOXFZaHVPVGdKT0VJaXY3eWpncmdzYTlvcUh5a29yZGYySkV2c2hhamFPRVA2S1gzRUVnU2Jha3gxVUJWakFqVzZSb2NoQmlsMTB3ZWhqdURNRkR0LUhq?oc=5"
     },
     {
       "id": "4af98879c25e",
@@ -700,30 +724,6 @@
       "summary_en": "Cardano Partners with A.D. Labs &nbsp;&nbsp; TradingView",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNk81N0FsRDlld2RLYVdOWkRQWkxZWmN4eDJHa08teThhaElSVkNqM2o5OTlNWm9fVUtra2xfNGZlMWtoTWxwOE5uOHJEVTE5Q2ZBekRPdXZoRFAwZFpMeHBscnRjcWU1cEY2MDVINncyRjczTW1TQ1JpRzZKMGtXelY0WmlzUlI2akdEeWNvMWVOZw?oc=5"
-    },
-    {
-      "id": "e31b8689ea78",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-02",
-      "source": "Google News · Cardano",
-      "title_en": "Meta AI Cardano Prediction: ADA to $2.20 in 2028? - Cryptonews",
-      "title_zh": "Meta AI Cardano Prediction: ADA to $2.20 in 2028? - Cryptonews",
-      "summary_en": "Meta AI Cardano Prediction: ADA to $2.20 in 2028? &nbsp;&nbsp; Cryptonews",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrdFJWdkRyem93MFgzaTBsOUk1ZFpZcGgzYU9NVFU5S3o2Z0RiQ0RFSm9HNXE4STItY0F5cEVqczVCXzdBNW1VYnNtTFB1TTJkalB5UktfUHI0c19iR1ZIXzRYc0VQMmE0R2g5UTN4ejgtcXVKYlpZV1k0MA?oc=5"
-    },
-    {
-      "id": "180ac6d8243e",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-02",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano Foundation adds AD Labs as integration partner to strengthen wallet and multichain infrastructure - Crypto News",
-      "title_zh": "Cardano Foundation adds AD Labs as integration partner to strengthen wallet and multichain infrastructure - Crypto News",
-      "summary_en": "Cardano Foundation adds AD Labs as integration partner to strengthen wallet and multichain infrastructure &nbsp;&nbsp; Crypto News",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45UVhOWkpRQ1FFNkpfZzhZSVM4R0lVSDZyZGxoREJwSklnZVdTcVBld21KUnhzNmVGbElJeWlfSGlkQnMxLTJsZGdjY0ZGQmFzZkxPNkZRRmlmTE44NGxYSHlR?oc=5"
     }
   ]
 }

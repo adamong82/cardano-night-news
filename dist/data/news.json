@@ -1,10 +1,22 @@
 {
   "meta": {
-    "updated_at": "2026-12-18 15:00 UTC",
+    "updated_at": "2026-12-18 20:31 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
   "items": [
+    {
+      "id": "0d3e2cfec7d6",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-18",
+      "source": "Google News · Cardano",
+      "title_en": "Gemini Predicts Solana, Cardano and Stellar Prices if Bitcoin Hits Its 2022 Low - 24/7 Wall St.",
+      "title_zh": "Gemini Predicts Solana, Cardano and Stellar Prices if Bitcoin Hits Its 2022 Low - 24/7 Wall St.",
+      "summary_en": "Gemini Predicts Solana, Cardano and Stellar Prices if Bitcoin Hits Its 2022 Low &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOT2NyVTFDVTExdzVxeG9Cdm81UkdJQTNCdG53OV9TdXZzQnVISEtZamFyZllKdElWUnNPbm51R0gteTRSa1A1c2hQbnlBOTVLbVpOVGRaSnZlUEU2RkVTM2JjTmxzVGVzaXBzS2NDX284Y1lTVHhlQ1I3b2d0OS1IRHFtd2NraDk5WDllNDlIZHJkWWVRbkIydGpOTUREN2wxb0tzdkNjMUh5WDRlRjZ4UHQzam1SdU1fNnVBQVF0RkF1N2tKQjRHNTRyUHZibm5WWWJj?oc=5"
+    },
     {
       "id": "4a080e9c9370",
       "topic": "cardano",
@@ -712,18 +724,6 @@
       "summary_en": "What Cardano Could Lose as Blockfrost Shuts Down Its Mainnet API &nbsp;&nbsp; 24/7 Wall St.",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcEZiSzhlQ3VjajJrUi1VUzJrYktqcTRpR0JXRFpubEo5cXJHYnkzaS1WaHY4clFrVmI0S2JfUF9FMGZPYnR3Q1EwdnJCa2hOZ3FQN3BYVlRWZ3FaNmFOVTBaMlhMMDVxNVBEVGJUbnAyb2xrQkpYb1RXMThpSEFUVGdpVDRycnZldnNVTmJxcHFZNGhrOVQ4bE15VUJ0YjZqRTI2MHRibnVsOG1nUDM1QWdSY1FZWG5wMGQ1RDNFLUg?oc=5"
-    },
-    {
-      "id": "27066846ee0d",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-02",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano Partners with A.D. Labs - TradingView",
-      "title_zh": "Cardano Partners with A.D. Labs - TradingView",
-      "summary_en": "Cardano Partners with A.D. Labs &nbsp;&nbsp; TradingView",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNk81N0FsRDlld2RLYVdOWkRQWkxZWmN4eDJHa08teThhaElSVkNqM2o5OTlNWm9fVUtra2xfNGZlMWtoTWxwOE5uOHJEVTE5Q2ZBekRPdXZoRFAwZFpMeHBscnRjcWU1cEY2MDVINncyRjczTW1TQ1JpRzZKMGtXelY0WmlzUlI2akdEeWNvMWVOZw?oc=5"
     }
   ]
 }

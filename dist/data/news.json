@@ -1,10 +1,34 @@
 {
   "meta": {
-    "updated_at": "2026-12-18 20:31 UTC",
+    "updated_at": "2026-12-19 05:11 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
   "items": [
+    {
+      "id": "87e55111501f",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-19",
+      "source": "Google News · Cardano",
+      "title_en": "What Would $1,000 in Cardano and Stellar Be Worth if They Returned to Their 2025 Highs? - 24/7 Wall St.",
+      "title_zh": "What Would $1,000 in Cardano and Stellar Be Worth if They Returned to Their 2025 Highs? - 24/7 Wall St.",
+      "summary_en": "What Would $1,000 in Cardano and Stellar Be Worth if They Returned to Their 2025 Highs? &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOUhWSG9RS0g5ZTh3Y1huZmwzTGtLX0dWLVVIXzh1WEhJYUhLSkFPb0Q2cGtLbEVaZ210Zi15OFN1T2ZGQ3hYNWdxLWt4djlDZ2J5WjNQVThyT2tMcEJYdVhMNTBZRmtoUFBqZ2Z3MV9LN2d4OUpqWWpzVWRVYUl5R2dySlJTVDF2VVZHbk1qZHo0SUhDVTh1aV9PWlNlaEEzNlRmWDNRRlR2Y3VTRXhtNURBM0NweGZSQ09ldE9sQUNVWUNmZGxXeWktSGNqS2oxRG1SSmJNVXhqMGM?oc=5"
+    },
+    {
+      "id": "d20ce8866c91",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-19",
+      "source": "Google News · Cardano",
+      "title_en": "Can Dogecoin Reach 10 Cents Before Cardano Reaches 25 Cents? - 24/7 Wall St.",
+      "title_zh": "Can Dogecoin Reach 10 Cents Before Cardano Reaches 25 Cents? - 24/7 Wall St.",
+      "summary_en": "Can Dogecoin Reach 10 Cents Before Cardano Reaches 25 Cents? &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd2RfMDZNRDZ0T09TTktjMzNYc0Q0djhTOXF4VjNRWVFCTE92ai1xQjRJdkRjWlVpMzJmMzJEOUdZbGhwWVBkQXkyT08waEtQbGZ6NUxyQUZKdXYta2JJUkM4Yjl6RlVsQ1Jkckw1QjNLOXlVck1POGM2QnlNQ1lZV3hBMW04cmdGMG11OHpscm02WUpkRkxzTW9nT1pfVVpQWmZmeWNYVUlJNzdnWXA0Vnc4dXFDbTJfWHc?oc=5"
+    },
     {
       "id": "0d3e2cfec7d6",
       "topic": "cardano",
@@ -16,6 +40,42 @@
       "summary_en": "Gemini Predicts Solana, Cardano and Stellar Prices if Bitcoin Hits Its 2022 Low &nbsp;&nbsp; 24/7 Wall St.",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOT2NyVTFDVTExdzVxeG9Cdm81UkdJQTNCdG53OV9TdXZzQnVISEtZamFyZllKdElWUnNPbm51R0gteTRSa1A1c2hQbnlBOTVLbVpOVGRaSnZlUEU2RkVTM2JjTmxzVGVzaXBzS2NDX284Y1lTVHhlQ1I3b2d0OS1IRHFtd2NraDk5WDllNDlIZHJkWWVRbkIydGpOTUREN2wxb0tzdkNjMUh5WDRlRjZ4UHQzam1SdU1fNnVBQVF0RkF1N2tKQjRHNTRyUHZibm5WWWJj?oc=5"
+    },
+    {
+      "id": "f7def084d954",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-18",
+      "source": "Google News · Cardano",
+      "title_en": "Gemini Predicts Solana, Cardano and Stellar Prices if Bitcoin Hits Its 2022 Low - Yahoo Finance",
+      "title_zh": "Gemini Predicts Solana, Cardano and Stellar Prices if Bitcoin Hits Its 2022 Low - Yahoo Finance",
+      "summary_en": "Gemini Predicts Solana, Cardano and Stellar Prices if Bitcoin Hits Its 2022 Low &nbsp;&nbsp; Yahoo Finance",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNURDVVdQdXk5UHVPMW9iYXkzZ2dWV1dLVXhfTjFzejRld0kwWGtuYVdCbUNUUmVsNWtTbTlZSnF5NzFnWmhnakV5N1pSMVdnb1VnbGsxZko0S1VGRHU2YllfcnNpd2J4aWt6cUtvcTJTSy0yZFR5bDhNeEhobmtza19KTWZGb05TM1NDZUJhYzY3S2xNWktYS04zdzY5TXp4cXpqRUVR?oc=5"
+    },
+    {
+      "id": "de78e416f0ee",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-18",
+      "source": "Google News · Cardano",
+      "title_en": "Gemini AI Predicts Cardano Reversal: ADA to $0.85? - Cryptonews",
+      "title_zh": "Gemini AI Predicts Cardano Reversal: ADA to $0.85? - Cryptonews",
+      "summary_en": "Gemini AI Predicts Cardano Reversal: ADA to $0.85? &nbsp;&nbsp; Cryptonews",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mZTFWU0hPREtCZUxYYjZyOWtsZDVfRHhHYmFoUnQ4MWUzU1N6aVQyNHRfRHp0Q2dtX1JURm9NMU9qdjdldlNGdV9rRUhzNGZFTFBqNkFnZWhiWTQyNk16U3hlcTlPVlB3SUVweGJ4UlU0enl4bjFqQUx1VGxuUQ?oc=5"
+    },
+    {
+      "id": "c2d60189ca10",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-18",
+      "source": "Google News · Cardano",
+      "title_en": "How Much Cardano, Solana or Ethereum Would Generate $500 a Month in Staking Rewards? - 24/7 Wall St.",
+      "title_zh": "How Much Cardano, Solana or Ethereum Would Generate $500 a Month in Staking Rewards? - 24/7 Wall St.",
+      "summary_en": "How Much Cardano, Solana or Ethereum Would Generate $500 a Month in Staking Rewards? &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ0UyN2JKaXhmUWZ6aC15dGZOT0RJVEUtMjlpa19haW9wcDV4WmgweU9tSHUySUFVcmZqbzB1M3FBMXhNdmdHSEJ1cTlQTU1lcU5ISHpLbjEycU5YdmI1NHl0dnhKaUQxWGtUNUNicVcySXpmZDVhdVN1ZTh6Rkg4cld4YjJrSDQ3eWlkTVN6T0N2MnB2WlpJb2x3V2FyeF82b2dyd3RDaUpXazA4MlFFLThuUC1hWVhNOVVUYjZjdEJZZXJTdHpVQnIxZnFaQWN0eGxnTl9LNA?oc=5"
     },
     {
       "id": "4a080e9c9370",
@@ -328,6 +388,18 @@
       "summary_en": "Crypto Blockchain Midnight's Secret Post-Quantum Tech Is Being Fast-Tracked | Cardano Feed &nbsp;&nbsp; Howl.Link",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5nTUs2MGtfNm9tbXF0eEJRS2N1NUhaeE8xLU8wZWY2a3ZoeHlZOEg1amdSUlVXQTlyd3lV?oc=5"
+    },
+    {
+      "id": "b5c1c8442eeb",
+      "topic": "midnight",
+      "type": "media",
+      "date": "2026-12-11",
+      "source": "Google News · Midnight",
+      "title_en": "Midnight Price Prediction 2026-2030: NIGHT Forecast - CoinDCX",
+      "title_zh": "Midnight Price Prediction 2026-2030: NIGHT Forecast - CoinDCX",
+      "summary_en": "Midnight Price Prediction 2026-2030: NIGHT Forecast &nbsp;&nbsp; CoinDCX",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zaVlINjJKVEFVcmhQNWtrYndhd2V2RWhsMEVQRGxlcExWS3BhaVFCRUw0bzkwcERSUElOREZQYXhzOXBGU0hha1RjM3g5SzJhTHVleWlqcWp2TzZITnVBYjREVFEzWlM3RnZjM1dkTTJYVHhWYWFV?oc=5"
     },
     {
       "id": "6240a73b222b",
@@ -652,78 +724,6 @@
       "summary_en": "What Could 10,000 Cardano Be Worth by 2031? &nbsp;&nbsp; 24/7 Wall St.",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRmlmNnEtV21udUhfN1pTN05tNXFoOVdpOEpPWXJLZUJiNFhLa0RmWC1oWnlqaVRyRkp0YlltaDY5ci0tTlk3Q1VsQU1TY1JsN01sTlR2MHVkc3QzaDhLLTJ2YlhzNmxtRFFxa1V4TVprUDlTM1lJSjUxc0gzaFhGcWEzaHZ5V1M4UmMtQmU5ZklwTG5iVGRsSnNqSWN4MWFWSlE?oc=5"
-    },
-    {
-      "id": "432dc917276f",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-03",
-      "source": "Google News · Cardano",
-      "title_en": "Claude AI Predicts When Cardano Could Get Back to $1 - 24/7 Wall St.",
-      "title_zh": "Claude AI Predicts When Cardano Could Get Back to $1 - 24/7 Wall St.",
-      "summary_en": "Claude AI Predicts When Cardano Could Get Back to $1 &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX1BxMnl2Y1lJeVhjQnVRQmhfSFF5QllhQzQyb1ZtMW1XY0N1OUFHYWU3cC1iazdWa0g5YWRtZFBEd01lamF6Z0VnSm5TSlh0QVRNRGswYUZRcTFYOWREeG96eXFiTnFuUVEtcHItUTBXSHF4OHpSVGdLUHNTMkhEdzRrOE1FQWxvRHJoUXQzMWFFU2Z3bFI0T0JHT2x5RGMyRXFZLVY1RmpHTy1VbmZZ?oc=5"
-    },
-    {
-      "id": "26971c9dc685",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-03",
-      "source": "Google News · Cardano",
-      "title_en": "What Cardano Would Be Worth at Solana’s Market Cap - 24/7 Wall St.",
-      "title_zh": "What Cardano Would Be Worth at Solana’s Market Cap - 24/7 Wall St.",
-      "summary_en": "What Cardano Would Be Worth at Solana’s Market Cap &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ081clNnaDR5Y2tYQWNYd0RuekRna0RkVHl0Y3dfLVotMGV3TXFYZGI3V2J0bDdKNUVsZFpBQXJnSEZOaGVXQmdTdUhkNkx3WkI3YUY0UzAxNURwakp5aHQtS1hZZXQ2OHNWX2NiWXNidmkxeVB1WmlDX1JpTjlrblJvdHBrVEhZS0I5RXAzaDMyUGIwUHFKUW1oMVZ5ZW5iTDNiZVdTX044RmZY?oc=5"
-    },
-    {
-      "id": "cc0a8e2ab605",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-03",
-      "source": "Google News · Cardano",
-      "title_en": "What Could $250 Each in XRP, Cardano and Stellar Be Worth by 2028? - 24/7 Wall St.",
-      "title_zh": "What Could $250 Each in XRP, Cardano and Stellar Be Worth by 2028? - 24/7 Wall St.",
-      "summary_en": "What Could $250 Each in XRP, Cardano and Stellar Be Worth by 2028? &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa2V6Q3pITzdnaDFuX3dQeTZwN1dNS0FlUDlwc1YyaVlBMjdWLWxJWGhnaXhHX3pQcWJSdk9ONHpJMlY5ejVCY1hPOWhodzQ3dFAwVVA4cHJOV0Q4eHFYYk1ZTl9EU2JRdmFOdHVXZVdvLVA2NTRkenA2eHJSLTRKOEtxRnNwQy1qNS1LWkVQX05ibkh6Q3NRZGFKSTlvd3RJQ3BZV2hoc19YSmVOMEdTbjhJNWg1c3VNdERKVlJkUQ?oc=5"
-    },
-    {
-      "id": "86439ebd1b3b",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-03",
-      "source": "Google News · Cardano",
-      "title_en": "What Could 10,000 Cardano Be Worth by 2031? - 24/7 Wall St.",
-      "title_zh": "What Could 10,000 Cardano Be Worth by 2031? - 24/7 Wall St.",
-      "summary_en": "What Could 10,000 Cardano Be Worth by 2031? &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbzVzaDFNV3VGbllJODBfYVBSSHg3dGRaamgwek11TVFqaHhNLUY4dEp1R2h5MHk5XzgwTGdBSW1zeVZYSE1MTHdQUEdTVDRpbF81Z0ZIa3hRY2hnYk5kaUdCcWlQaUtvWFVrUktMVjNQT2JZWjlPbzNXXzNwQnZlZ1Z1ald6QjlGZTBMZ2EyX2pIVXA5ck9OOUpkeHY1UHBZOWxQOVB1eHlmWEVSUXlxLS1QRkZ3TWRiYjZaeFBVcjRvVGVGc2pyMjkxdkhjajND?oc=5"
-    },
-    {
-      "id": "e35c022f48d8",
-      "topic": "midnight",
-      "type": "media",
-      "date": "2026-12-03",
-      "source": "Google News · Midnight",
-      "title_en": "Midnight Price Today | Live NIGHT Price, Chart & Market Data - Binance",
-      "title_zh": "Midnight Price Today | Live NIGHT Price, Chart & Market Data - Binance",
-      "summary_en": "Midnight Price Today | Live NIGHT Price, Chart & Market Data &nbsp;&nbsp; Binance",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQT0pmWkpMQ3djWm4xbXowWmxwUjdBSklRRXoxV0pWVi1LWDNqaVVKX2U2LU92bHNkNkRKTEJYT2wtd0dPNk44YUVPajdza3Ywa2R0UExhbUxpV0xlcVMyQ3RB?oc=5"
-    },
-    {
-      "id": "8738a76f0f2e",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-02",
-      "source": "Google News · Cardano",
-      "title_en": "What Cardano Could Lose as Blockfrost Shuts Down Its Mainnet API - 24/7 Wall St.",
-      "title_zh": "What Cardano Could Lose as Blockfrost Shuts Down Its Mainnet API - 24/7 Wall St.",
-      "summary_en": "What Cardano Could Lose as Blockfrost Shuts Down Its Mainnet API &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcEZiSzhlQ3VjajJrUi1VUzJrYktqcTRpR0JXRFpubEo5cXJHYnkzaS1WaHY4clFrVmI0S2JfUF9FMGZPYnR3Q1EwdnJCa2hOZ3FQN3BYVlRWZ3FaNmFOVTBaMlhMMDVxNVBEVGJUbnAyb2xrQkpYb1RXMThpSEFUVGdpVDRycnZldnNVTmJxcHFZNGhrOVQ4bE15VUJ0YjZqRTI2MHRibnVsOG1nUDM1QWdSY1FZWG5wMGQ1RDNFLUg?oc=5"
     }
   ]
 }

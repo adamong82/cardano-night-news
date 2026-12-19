@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-19 14:09 UTC",
+    "updated_at": "2026-12-19 19:49 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
@@ -28,6 +28,30 @@
       "summary_en": "Can Dogecoin Reach 10 Cents Before Cardano Reaches 25 Cents? &nbsp;&nbsp; 24/7 Wall St.",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNd2RfMDZNRDZ0T09TTktjMzNYc0Q0djhTOXF4VjNRWVFCTE92ai1xQjRJdkRjWlVpMzJmMzJEOUdZbGhwWVBkQXkyT08waEtQbGZ6NUxyQUZKdXYta2JJUkM4Yjl6RlVsQ1Jkckw1QjNLOXlVck1POGM2QnlNQ1lZV3hBMW04cmdGMG11OHpscm02WUpkRkxzTW9nT1pfVVpQWmZmeWNYVUlJNzdnWXA0Vnc4dXFDbTJfWHc?oc=5"
+    },
+    {
+      "id": "ccf9e7fb65b2",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-19",
+      "source": "Google News · Cardano",
+      "title_en": "Could Cardano (ADA) or Dogecoin (DOGE) Ever Be a Top-10 Cryptocurrency Again? - 24/7 Wall St.",
+      "title_zh": "Could Cardano (ADA) or Dogecoin (DOGE) Ever Be a Top-10 Cryptocurrency Again? - 24/7 Wall St.",
+      "summary_en": "Could Cardano (ADA) or Dogecoin (DOGE) Ever Be a Top-10 Cryptocurrency Again? &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYmQ3Q2xHZlpiVDZJYmNPd2FvQWpXX1lpVXg5MkZISU1fNE9ncXM2NDdfeExMSl9sVU9vUU1jRXBydFNBSEIzZzRnMW5pZVdtNnBGOVIyM09pNUN3b0tDWWIyLU5vc2Y5VHJTUjBfeldoYVhQZW5ic1ZLd3JjNFRLZDZ0YWhSUHg4QmJXZUdUZllQdi1IclBuTHN0V0lodEU4dTZuY01zZ1kwaUhEYlJVZVRiMG1yaDl0ZjV1MURGa1ZIcHlKek1hbVFjNA?oc=5"
+    },
+    {
+      "id": "c620e0e6e17c",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-19",
+      "source": "Google News · Cardano",
+      "title_en": "ChatGPT Predicts Dogecoin, Cardano and Stellar Prices if Bitcoin Hits $58,000 - 24/7 Wall St.",
+      "title_zh": "ChatGPT Predicts Dogecoin, Cardano and Stellar Prices if Bitcoin Hits $58,000 - 24/7 Wall St.",
+      "summary_en": "ChatGPT Predicts Dogecoin, Cardano and Stellar Prices if Bitcoin Hits $58,000 &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWDFOVnFtdjlGekdvQ3dvdFZrMFRQcUR2ZUxTMWYtT3Blb003SUswRjFlRzYyUmEzNmdmdmpPdGJQMm80SksyTXQ1c05zZmlNc0FJQXR3d2tMN2RrRXc3eHhlNzhaNF9MU3c4NDAtM2EtTXlqdmM5dXJsRjZvaGFJWW1qZzdTXzVhTS1iVVpVTHJTOVJEdkJKTDB0SmF0U2xaODJEV0lwMjl4dXNwR1VqcjJsTURjNGxUT0VFcUprZ18wNEZKR29DOHJzZFB2QQ?oc=5"
     },
     {
       "id": "0d3e2cfec7d6",
@@ -700,30 +724,6 @@
       "summary_en": "Cardano Released Cf-Token-Metadata-Registry v2.0.2 &nbsp;&nbsp; TradingView",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTExuYmFYMjdQUTZpbGM5Rk83SHBEOUJsTV9QaWVkb3lEMUZUQlcyVC1SSmZ6aUYxb1dWQlNUbk04REUzaHBMbnZPY2c0b0N6dEVCVlowbFplTzhOWmNwdTdTTlB6ZEtfMzl5aTdWRXQ0MDg5b294MmkwSF9RU0JhUHlMX0dPUE0yR3AxOGk0bVVlNHB2bmFubkllZ19yUllvN2Z6VzJJa2YwRWRS?oc=5"
-    },
-    {
-      "id": "0f65231f8fde",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-04",
-      "source": "Google News · Cardano",
-      "title_en": "What Cardano Would Be Worth at Solana's Market Cap - Webull",
-      "title_zh": "What Cardano Would Be Worth at Solana's Market Cap - Webull",
-      "summary_en": "What Cardano Would Be Worth at Solana's Market Cap &nbsp;&nbsp; Webull",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HZGpMWExXeWN6ZGNEdXJKUW5jckdpX0hfbzUzWmV2WjRORDNnN2xCMHJZS0NvRnlxVWxORTk3RkJvTTlWWUE5dXhOTk1sNVdZV2drbm5ScFA?oc=5"
-    },
-    {
-      "id": "a930cdef4361",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-03",
-      "source": "Google News · Cardano",
-      "title_en": "What Could 10,000 Cardano Be Worth by 2031? - 24/7 Wall St.",
-      "title_zh": "What Could 10,000 Cardano Be Worth by 2031? - 24/7 Wall St.",
-      "summary_en": "What Could 10,000 Cardano Be Worth by 2031? &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRmlmNnEtV21udUhfN1pTN05tNXFoOVdpOEpPWXJLZUJiNFhLa0RmWC1oWnlqaVRyRkp0YlltaDY5ci0tTlk3Q1VsQU1TY1JsN01sTlR2MHVkc3QzaDhLLTJ2YlhzNmxtRFFxa1V4TVprUDlTM1lJSjUxc0gzaFhGcWEzaHZ5V1M4UmMtQmU5ZklwTG5iVGRsSnNqSWN4MWFWSlE?oc=5"
     }
   ]
 }

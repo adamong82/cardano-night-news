@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-22 02:08 UTC",
+    "updated_at": "2026-12-22 11:36 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
@@ -64,6 +64,18 @@
       "summary_en": "Cryptocurrencies Price Prediction: Cardano, PI & Crypto – European Wrap 21 December &nbsp;&nbsp; FXStreet",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRUVIUjlZZkZSQVFLMUQyMUhsVVRxWGJHZ1I0dk1LMGpMRWpqR0w0VVdsX0Nkak5GY1lXZW5obTdGUTBJZW1HR3JsV3BUZl9nQURnMmMxblBSWE9yTkxaU2o5elZkQUp1QzlCM1pDb1J5SDFzcW5EQ3drbFZSamFwRVNxdUlEYzVhYnZxTXUtRVhyeXdyOFpNUmNaZnRjcTRMam9Bdlo3bUtrb2hvS0hFdGZweGE2a3Q3b0VEcjA5MmtqU3J0ZGRzR1I2T3pUTEpmYjVj?oc=5"
+    },
+    {
+      "id": "b72cd97c648b",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-21",
+      "source": "Google News · Cardano",
+      "title_en": "Anthropic’s Claude AI Predicts a Monster Cardano Rally to $4.20: Could ADA Do It? - Cryptonews",
+      "title_zh": "Anthropic’s Claude AI Predicts a Monster Cardano Rally to $4.20: Could ADA Do It? - Cryptonews",
+      "summary_en": "Anthropic’s Claude AI Predicts a Monster Cardano Rally to $4.20: Could ADA Do It? &nbsp;&nbsp; Cryptonews",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iaFJ6WTMxMWhTOVBpS2hjU1E3YldpWVRrS0RyVUJXZlM2WXNqRzV0UEtUQlVRR1pYc013ZHFESDVIS0pFNWhzTU5nWHZWel83RVAyeE1UQmVHRUJmemQ0Q3JqcTlDeXRVUkZ6QlpkLS0yRDMtMFR6RVhR?oc=5"
     },
     {
       "id": "e0d7f1bd14c8",
@@ -712,18 +724,6 @@
       "summary_en": "Alpha Treader(@Square-Creator-d5cfc5b723232)'s insights &nbsp;&nbsp; Binance",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42VTNHUTkxOGpnUmNnVWZacVJHcFZVZzNaY3o1SUVvYkZvMGxzZjlyeXJpVUV1dlNoNWtkY0RNdmxUTWoyd1F5T3l3TjdBSkQtNkZNamJSM2JaVUgxZGZFOGZ1eDY?oc=5"
-    },
-    {
-      "id": "024e22fedb10",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-07",
-      "source": "Google News · Cardano",
-      "title_en": "Chainlink Is Oversold but Cardano Isn’t. What Does That Mean for Their Prices? - 24/7 Wall St.",
-      "title_zh": "Chainlink Is Oversold but Cardano Isn’t. What Does That Mean for Their Prices? - 24/7 Wall St.",
-      "summary_en": "Chainlink Is Oversold but Cardano Isn’t. What Does That Mean for Their Prices? &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPa2hXZzN4a3kyN3RVYWhBdGswUzVvTXBaTWo1QnVSUDhkUS1aUGRReEZVdWtTX0JCVjF4Nzg2WXVCUGdEVjhaeFhlS1MyMFlfc1dwX0hPYXRWd2FVWDdaU3FBR0Y0US04RnVRc05ZUjBxeTAydEV3TTFRMUhacUVGSDhvTVhKM2dzbE9MY3RpbGVvWFg1Ylp3UEVBanlReDhKbGRWTE43dTlOeVdqSFZTUG9YUlI4NDgwQkZOb3B6OEVQcThEN2NPcjM5MUczRTQ?oc=5"
     }
   ]
 }

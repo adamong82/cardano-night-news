@@ -1,10 +1,22 @@
 {
   "meta": {
-    "updated_at": "2026-12-23 00:29 UTC",
+    "updated_at": "2026-12-23 11:28 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
   "items": [
+    {
+      "id": "739354000d2b",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-23",
+      "source": "Google News · Cardano",
+      "title_en": "Cardano targets AI payments with tools for agents to pay in ADA - CryptoRank",
+      "title_zh": "Cardano targets AI payments with tools for agents to pay in ADA - CryptoRank",
+      "summary_en": "Cardano targets AI payments with tools for agents to pay in ADA &nbsp;&nbsp; CryptoRank",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMENWbUpXX3JqVGxFQVFMOEYyM19iNWZabEdwTUlEdklNeGVia0JHaksteGFkbC1yRFZ3am40ZDRZTnlGR2ZIS2s1QmNfOE9JTmI0azhHZ3prQjY4T0psVmJUeDVfZFdPX2pXdGxRLURpdnE5elRCYmF2SDl3RTlBNkNORWprRV92eUE?oc=5"
+    },
     {
       "id": "528a715a96c2",
       "topic": "cardano",
@@ -28,6 +40,18 @@
       "summary_en": "3 Cryptocurrencies That Could Rally 10x Without Reaching Their All-Time Highs &nbsp;&nbsp; 24/7 Wall St.",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUkU5eGNET3h3dXRnUzZicHpES1hHd0ktYUt6VXZiU0ctWlFIclRHQzVBa242Tng1UWtQaUxWaVpVQkhPeVE2UXc0eUdvMVhRWnVHdzVZMkVDNElnX0l5U0Y4ZTJPV01XX3JlVmhyRmgxZEVvbE5lMGJJQkpfVjVlc2FNendGVDNaYk9MOENqRml6NGVFczZvYklDM3g1MjZOMEUzWi1lODFxeUlDV2QyTTU2d1B4MFBZclM1bEVFWWtvU1AzMERPWUdiLUFpQWhOb1E?oc=5"
+    },
+    {
+      "id": "5bb29171e058",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-22",
+      "source": "Google News · Cardano",
+      "title_en": "EMURGO, Yoroi Quit as Cardano DReps, Holding Up ADA Rewards - CoinMarketCap",
+      "title_zh": "EMURGO, Yoroi Quit as Cardano DReps, Holding Up ADA Rewards - CoinMarketCap",
+      "summary_en": "EMURGO, Yoroi Quit as Cardano DReps, Holding Up ADA Rewards &nbsp;&nbsp; CoinMarketCap",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR0dUekZSTVZTcnl4QjdHaVBxWUE0U2l4QlEwZGEta0JkbHAwY1VlZWVDbUpMODVmQkxORjVVSTVEMFhVNjFZRkJOTU9GYzZlTG9xOEp2OEcyOXNyc1Rqb1V6WXRFT010TjFqbTg1SG91NEREYmxhM25USUVMT09EWm01UEZJM0xRM3JnZnJDQVVhWU1Za05UdW5R?oc=5"
     },
     {
       "id": "ca19bbdf9824",
@@ -222,6 +246,18 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOS19OeGI3SGZLbXV6X1lkaTZnc09HclBrdjUxQkZMcUQ0eG5xOFVEdkctS3Z6Mk5STTd3RzdXSDFWajlEcWg0UkptM0xVd1AxN2xwMjNxbmZxbzJiTDg0VVRhRFNYR3JFX01lS0dnY09YVFdFSXZ1QzNLSlNiTFJzUA?oc=5"
     },
     {
+      "id": "076f6cc488fc",
+      "topic": "midnight",
+      "type": "media",
+      "date": "2026-12-19",
+      "source": "Google News · Midnight",
+      "title_en": "Midnight Price Today | NIGHT to ZAR Live Price, Market Cap & Chart - Binance",
+      "title_zh": "Midnight Price Today | NIGHT to ZAR Live Price, Market Cap & Chart - Binance",
+      "summary_en": "Midnight Price Today | NIGHT to ZAR Live Price, Market Cap & Chart &nbsp;&nbsp; Binance",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRd094S25fS2k3UXNQVUQ0dDdCTnMyblhUX1paTF9hcU0wbWxfdzdYdjBGdEVHWWZBckUyVFZIUG1ncEc3d3c3dXZXX0pUVFlXNktldDNrVU9PV3ZfYlM4NlJ3?oc=5"
+    },
+    {
       "id": "0d3e2cfec7d6",
       "topic": "cardano",
       "type": "media",
@@ -400,18 +436,6 @@
       "summary_en": "Trezor Makes a New Move for Cardano (ADA): Staking Infrastructure Is Being Revamped &nbsp;&nbsp; Kriptofoni",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kSDBFSS1tYm80U2VudkZObXcyOWw4SkRPeGktMnFOMS1ocEt1UzFTcDhVNFJaOUlFTW1scGZseVBQS0liR3R0NkpwVGE0ajlMZ2pQTXhhTFNiNW00OE1ZUzJMS0tWY3pDb3RvUERZVWFxTUg4cHdKRVJmdUg?oc=5"
-    },
-    {
-      "id": "076f6cc488fc",
-      "topic": "midnight",
-      "type": "media",
-      "date": "2026-12-15",
-      "source": "Google News · Midnight",
-      "title_en": "Midnight Price Today | NIGHT to ZAR Live Price, Market Cap & Chart - Binance",
-      "title_zh": "Midnight Price Today | NIGHT to ZAR Live Price, Market Cap & Chart - Binance",
-      "summary_en": "Midnight Price Today | NIGHT to ZAR Live Price, Market Cap & Chart &nbsp;&nbsp; Binance",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRd094S25fS2k3UXNQVUQ0dDdCTnMyblhUX1paTF9hcU0wbWxfdzdYdjBGdEVHWWZBckUyVFZIUG1ncEc3d3c3dXZXX0pUVFlXNktldDNrVU9PV3ZfYlM4NlJ3?oc=5"
     },
     {
       "id": "ea11f58531ba",
@@ -700,30 +724,6 @@
       "summary_en": "DeepSeek AI Predicts Cardano ADA Price: $0.30 Target? &nbsp;&nbsp; Cryptonews",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCVFc4U0c4aTJ3NmxNWk1MRU5oSHMzM0tNbm5STzdhZzRFZ0VOVXlFYkNEaWVfd0xVVEVGaTJ0RHB1V3lWMGZ4MVFNNjlMdWlER3VqeE10RGNjTXJKTnpEMHNpUXBvTl9BTlZXT19uRHo0RURfM2hGMFozZmIyTDQ?oc=5"
-    },
-    {
-      "id": "5f2c72b94559",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-08",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano’s ADA Slides to $0.11, Its Lowest Since Late 2020, as Analysts Weigh a Rebound - PrimeXBT",
-      "title_zh": "Cardano’s ADA Slides to $0.11, Its Lowest Since Late 2020, as Analysts Weigh a Rebound - PrimeXBT",
-      "summary_en": "Cardano’s ADA Slides to $0.11, Its Lowest Since Late 2020, as Analysts Weigh a Rebound &nbsp;&nbsp; PrimeXBT",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMlB6NnJrUXV4YnJyZ1h3MjdEay1PcFItcEEzdGhjQzBtOU4tUWtYcC1Qd2V3LUNlaU5RYW1RaVFjS29TN2tYeUhidGhRa2lLYU9vVUJRTTRKbnpMQkZFMVNKTVZPaWd6cThDc0hZVV9uTG5SSkNyUFpfdU90djB4UkZtc3IwWjMxMU5acE9vOEdWemUzN19uT1V5R3g5Si1FUGROTTlwN0pSc00?oc=5"
-    },
-    {
-      "id": "923dbf07f381",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-08",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano Price Forecast: ADA touches $0.13 amid post-quantum update from co-founder Hoskinson - www.tmgm.com",
-      "title_zh": "Cardano Price Forecast: ADA touches $0.13 amid post-quantum update from co-founder Hoskinson - www.tmgm.com",
-      "summary_en": "Cardano Price Forecast: ADA touches $0.13 amid post-quantum update from co-founder Hoskinson &nbsp;&nbsp; www.tmgm.com",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObHlZTzRFdk1XN2Y0eFE2aUxQZU54UnlINERpb0R2Vjc5bE1MaHYxbVlCd1Z6TFA4dXBEOFdiWU82c2lRWjU2YTRLaXJCQWN3RjlkTG9mVVQ4amJtZGZFNldVVlRNaEpSNVE1X2NjaWRScjM1SmhCV25UVnBKMlFyRmVBd0Z2VWt3RHZnTEFwLVRwekQxOXQyWnh6d1dOVHp1TkthSDA5a2lNS0tUNkRHUjhpNGJUcTRJdGo0YWE3T1hZdlg2Z0xGempLMHBIOGFMblV6UHpSdHJnazg2aFJjcmk3MV96NGdHNWVB?oc=5"
     }
   ]
 }

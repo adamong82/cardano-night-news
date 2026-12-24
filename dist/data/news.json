@@ -1,10 +1,34 @@
 {
   "meta": {
-    "updated_at": "2026-12-24 00:20 UTC",
+    "updated_at": "2026-12-24 11:28 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
   "items": [
+    {
+      "id": "5f73798619b7",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-24",
+      "source": "Google News · Cardano",
+      "title_en": "Prediction: What Could 500 Chainlink or 30,000 Cardano Be Worth in 2030? - 24/7 Wall St.",
+      "title_zh": "Prediction: What Could 500 Chainlink or 30,000 Cardano Be Worth in 2030? - 24/7 Wall St.",
+      "summary_en": "Prediction: What Could 500 Chainlink or 30,000 Cardano Be Worth in 2030? &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQjBBMW5PZXhMTnJZYXExZnF2QlhQNmltdXVnVlJoM1JIR3RQUEp1ZkpqVmJSSlJHS1pfY3FJbXRwcGhtOC11bUJaQ1hrVnowZ3hSd1JlUHZoaHdiTjUyWVAxVGZnYUEwX19KOUFxQzdCUFJjd0dNcXNuOTBZV1BGVGIzcUNGaUowT2dDODBJU3lzT2lkQ0dPS1FmN3FDQnpkZmNuWkp6ek1ldUZseXJVQ1dHRTV4Z3BVYk9QTFNCZ0lJQmpIZVZV?oc=5"
+    },
+    {
+      "id": "a253661168ac",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-24",
+      "source": "Google News · Cardano",
+      "title_en": "What Could 10,000 Cardano Be Worth in the Next Bull Market? - 24/7 Wall St.",
+      "title_zh": "What Could 10,000 Cardano Be Worth in the Next Bull Market? - 24/7 Wall St.",
+      "summary_en": "What Could 10,000 Cardano Be Worth in the Next Bull Market? &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2RsTlliOU5QemNNNTFldUVZX3Q4ZmxIV2t3V1BXcklKcEVMaHAxTmpLWXZ0bzl0UUpaNkZMeE9iaEh0ZFZXRHU0aG5saHdScWd2YlN4R0NzVlBoMVkwZ1doUWg4THZPZU1rdTF4bGhEUnJwaGJ6ODVkMEJ5TmVMWm1IMEw4alhEbGt2c1dMUUVDa1dKMXFiYkRXVENha3VxalFQakxMMjNTZnZoS1VPSnNWVzdUaVE?oc=5"
+    },
     {
       "id": "739354000d2b",
       "topic": "cardano",
@@ -76,6 +100,30 @@
       "summary_en": "EMURGO, Yoroi Quit as Cardano DReps, Holding Up ADA Rewards &nbsp;&nbsp; CoinMarketCap",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR0dUekZSTVZTcnl4QjdHaVBxWUE0U2l4QlEwZGEta0JkbHAwY1VlZWVDbUpMODVmQkxORjVVSTVEMFhVNjFZRkJOTU9GYzZlTG9xOEp2OEcyOXNyc1Rqb1V6WXRFT010TjFqbTg1SG91NEREYmxhM25USUVMT09EWm01UEZJM0xRM3JnZnJDQVVhWU1Za05UdW5R?oc=5"
+    },
+    {
+      "id": "e6169a35e3dc",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-22",
+      "source": "Google News · Cardano",
+      "title_en": "Stellar or Cardano: Which Crypto Is More Undervalued Right Now? - Webull",
+      "title_zh": "Stellar or Cardano: Which Crypto Is More Undervalued Right Now? - Webull",
+      "summary_en": "Stellar or Cardano: Which Crypto Is More Undervalued Right Now? &nbsp;&nbsp; Webull",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CWXJreEYtQlZJTXlUdU9wTDNicXQ4eFJ5TU0yc2VubnRJelFBdURjTGlaWXlpN1c4WGRsMEdGSVQ4Y1J2Wk1ZZmlYcGFzMlE3Z01HUFhLRmg?oc=5"
+    },
+    {
+      "id": "b8c45ce74f0c",
+      "topic": "midnight",
+      "type": "media",
+      "date": "2026-12-22",
+      "source": "Google News · Midnight",
+      "title_en": "Midnight (midnight.vip) Price (NIGHT/USD) Today | Live Price, Market Cap & Chart - Binance",
+      "title_zh": "Midnight (midnight.vip) Price (NIGHT/USD) Today | Live Price, Market Cap & Chart - Binance",
+      "summary_en": "Midnight (midnight.vip) Price (NIGHT/USD) Today | Live Price, Market Cap & Chart &nbsp;&nbsp; Binance",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LM3VnQ1Uwb1hiQ3ROZ1ItTGZzM2ZGZm5KSzdBMFZIWi1JNHJ3QWxkYUdDbHBZNFZHQTdHaVBJUW5oS3RFeXd4aXRGVS1jSjUtSFJaYjg2Wjk?oc=5"
     },
     {
       "id": "ca19bbdf9824",
@@ -676,54 +724,6 @@
       "summary_en": "Cardano’s Intersect Reports Security Breach and Member Data Leak &nbsp;&nbsp; TradingView",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYWdIYllSWlpUY3RtZWMzMGowOTZCYXJCY3I0bzJZR2l6a1FwRDJIcDFrMXpaWEdtNzNwMGZRV1NzR2dSZ3pEcGVxRGN4ZTlRVkk3NmNQMEY0dVFLYWdwdzZfUlJhR2FQc3RNNEtSZ1VHRndwOHR4eUtuMnBGdDh5T0NUZk94bDh1ZTVIbEg3NER2Z3BpTG9NT3Rxb0FwdjU0TGtxc1ZFcWVRaVRHc2x4THFCcEVEaHRnRGN4akJvMA?oc=5"
-    },
-    {
-      "id": "210b0702c466",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-10",
-      "source": "Google News · Cardano",
-      "title_en": "1 ADA to USDT - Cardano to Tether Live Exchange Rate - Bleap",
-      "title_zh": "1 ADA to USDT - Cardano to Tether Live Exchange Rate - Bleap",
-      "summary_en": "1 ADA to USDT - Cardano to Tether Live Exchange Rate &nbsp;&nbsp; Bleap",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DclExLV9OLUJsT1BhVi1CVElIMDI5VnBjeGdoSWdaR01QamlLb1YwbEJLa0dudzFPWGdacFVrbnducFBFNFhJTFQ3SmZaSW1FcXl3V1BzS3BmWG8?oc=5"
-    },
-    {
-      "id": "5edce66e8e46",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-10",
-      "source": "Google News · Cardano",
-      "title_en": "Why Has Stellar Held Up Better Than Cardano During the Latest Bear Market? - 24/7 Wall St.",
-      "title_zh": "Why Has Stellar Held Up Better Than Cardano During the Latest Bear Market? - 24/7 Wall St.",
-      "summary_en": "Why Has Stellar Held Up Better Than Cardano During the Latest Bear Market? &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNenBoZ2VJek1sOE5odnRvanVBYm1mM2Y5WTQydGw2THI3LWdEWXF1clJKTU9GbS1ad3RJVWhUdTdfSFUtS21DbzRBOEhibTE5bnBLOTJZd3RWdVdGOTVoVXpTdURSQlVfY0J2TjlUOTN4SE5JeTRIUWJyNFpwVVVZUy1NQzZsRmk0cExkUnp0aTF6c1pkazdQM1c5eURNZS1ieFo3QmZGLWhYSGxTLVNES2dXVTc0WW5ZTGxZNmZLdk1BazYydUVJd25RcHc?oc=5"
-    },
-    {
-      "id": "3654c20a5588",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-10",
-      "source": "Google News · Cardano",
-      "title_en": "XRP Once Lost More Than 95% of Its Value. Could Cardano Recover Like XRP Did? - 24/7 Wall St.",
-      "title_zh": "XRP Once Lost More Than 95% of Its Value. Could Cardano Recover Like XRP Did? - 24/7 Wall St.",
-      "summary_en": "XRP Once Lost More Than 95% of Its Value. Could Cardano Recover Like XRP Did? &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRGJuQmsxQWVxOFZwaXh2N2dMWThGTC1kc3JRQlI2aFhUbk5SelQyNVFOMkd5MGVvWGxfNktYOG1aa1B5QmJHQ0ZBRVFyaTRaTDJWWVJEeExZVzZITTA3aUtIUzExVTJyOUtickxDcTh4cndaX1ktUkVBMS1NNjZLRjREVUxrZ1NMaVBTSk90Rm1XaFhUcW1IT2J0dTV3Z0N5b1luSjNIMTljeGM4R25wcHlZUEIzbzN5ZmNkT2lxWG5mYkg3MDdFUkd1ZXNzQQ?oc=5"
-    },
-    {
-      "id": "9a79f25cab7e",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-09",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano's New Standard Lets Issuers Freeze and Seize Tokens: Is Your ADA Safe? - BeInCrypto",
-      "title_zh": "Cardano's New Standard Lets Issuers Freeze and Seize Tokens: Is Your ADA Safe? - BeInCrypto",
-      "summary_en": "Cardano's New Standard Lets Issuers Freeze and Seize Tokens: Is Your ADA Safe? &nbsp;&nbsp; BeInCrypto",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ma0hkdGlfcmE5SmNBYm9BZEVpbTVfNHI1WU95VHNvRndCcktHQXBXUXl6b1YxUXdWNVhsUXRFN1BkREdSMVFoY2hXbzlIcEZfYzVqeVJ6ZjFFZEQ3UFFqbE9fRGNXdGhrVTlMcU5HTkZqa2pZ?oc=5"
     }
   ]
 }

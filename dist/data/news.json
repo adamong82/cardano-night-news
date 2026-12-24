@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-24 11:28 UTC",
+    "updated_at": "2026-12-24 18:44 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
@@ -28,6 +28,18 @@
       "summary_en": "What Could 10,000 Cardano Be Worth in the Next Bull Market? &nbsp;&nbsp; 24/7 Wall St.",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2RsTlliOU5QemNNNTFldUVZX3Q4ZmxIV2t3V1BXcklKcEVMaHAxTmpLWXZ0bzl0UUpaNkZMeE9iaEh0ZFZXRHU0aG5saHdScWd2YlN4R0NzVlBoMVkwZ1doUWg4THZPZU1rdTF4bGhEUnJwaGJ6ODVkMEJ5TmVMWm1IMEw4alhEbGt2c1dMUUVDa1dKMXFiYkRXVENha3VxalFQakxMMjNTZnZoS1VPSnNWVzdUaVE?oc=5"
+    },
+    {
+      "id": "8f9319b81c12",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-24",
+      "source": "Google News · Cardano",
+      "title_en": "How Much Could Staking Cardano Have Offset ADA’s Losses in 2026? - 24/7 Wall St.",
+      "title_zh": "How Much Could Staking Cardano Have Offset ADA’s Losses in 2026? - 24/7 Wall St.",
+      "summary_en": "How Much Could Staking Cardano Have Offset ADA’s Losses in 2026? &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVkVVbWdZdm1HTThRekxpZkFwa0h2b2c5Y3R5R1JfNy1DQ0lwcWFRZmZOaUNuWjJWZW50djQtenBoWG1BU2RjUGwyVUxrRW9EOGJ1R3l6NUZKMTE5VHJhTkV2YnM3NHZ6OW1HLTRweUtweVhwb0lkY1A0Wm41UlA2eFNkMXgtc1MyZGNjejlHSndSMVMwVElyUkl6UXVCQWkxUkpBZTc0RnAwWWNqdVVJME9nT3dROU1maGFZZVdB?oc=5"
     },
     {
       "id": "739354000d2b",
@@ -64,6 +76,18 @@
       "summary_en": "'We Got GPT to Run on Ada': Cardano (ADA) Founder’s ‘GPT-Ada’ Joke Backfires With Crypto Holders &nbsp;&nbsp; Cryptonews.net",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QV0thcjFPY0pqOElHbEpnTEpqN1NObDQxSGwyck51WGVQVF8wajJ4NUlMajB1UFA2M09WN2UyMXJUVHd4ckhBSkVCTTRRZG9BdFA0MUpHUjYwUQ?oc=5"
+    },
+    {
+      "id": "f29121925874",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-23",
+      "source": "Google News · Cardano",
+      "title_en": "Charles Hoskinson Declares ‘GPT Is Finally Running on ADA’ as Cardano Scores Unexpected AI Spotlight - CryptoRank",
+      "title_zh": "Charles Hoskinson Declares ‘GPT Is Finally Running on ADA’ as Cardano Scores Unexpected AI Spotlight - CryptoRank",
+      "summary_en": "Charles Hoskinson Declares ‘GPT Is Finally Running on ADA’ as Cardano Scores Unexpected AI Spotlight &nbsp;&nbsp; CryptoRank",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQm0telc2aEJabDEzZU5TZ0tIZGc0U0I2bEZrNXo4QnBTTmVIb0RST0kyZ3VWZ1B4U2hHM0diRG83ZEcwcHNPRzF4NmhQLTJiblFjWVc5N09DX29wcVYzdjN0QnZVSUpCTTRZQUFuV3FsUXdDd1E3Tm95UXV2ZFE2bXZCOTQ2RWt5ZkRF?oc=5"
     },
     {
       "id": "528a715a96c2",
@@ -700,30 +724,6 @@
       "summary_en": "Midnight Price Prediction 2026-2030: NIGHT Forecast &nbsp;&nbsp; CoinDCX",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zaVlINjJKVEFVcmhQNWtrYndhd2V2RWhsMEVQRGxlcExWS3BhaVFCRUw0bzkwcERSUElOREZQYXhzOXBGU0hha1RjM3g5SzJhTHVleWlqcWp2TzZITnVBYjREVFEzWlM3RnZjM1dkTTJYVHhWYWFV?oc=5"
-    },
-    {
-      "id": "6240a73b222b",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-10",
-      "source": "Google News · Cardano",
-      "title_en": "Can Cardano or Stellar Still Reach $1 After the Crypto Market Crash? - 24/7 Wall St.",
-      "title_zh": "Can Cardano or Stellar Still Reach $1 After the Crypto Market Crash? - 24/7 Wall St.",
-      "summary_en": "Can Cardano or Stellar Still Reach $1 After the Crypto Market Crash? &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUXJEQU9ObFgySUtDMnJEZWhON1A3YS1naFlzVEs1TE1LWi1SOGtVQjdKYkJTTzZzOHRrdzc0WDJYZ0RDeDV3c3o2UWNBMFBkWDd5VlZmQl9nbHpUYWFZbThGZEpDNG1QZEJsM0pDckx2bXFOam5tcFRMcmk2RmVSMURZcm9XdW1lT1FXWW5tWm91OE52bC1STVJ3cVpLQ3p5MUdkdGFMNGozZ3pXQXdlMlhrYW4tX1o4Q1pTTUh1enotQ1E?oc=5"
-    },
-    {
-      "id": "c38c297f286a",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-10",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano’s Intersect Reports Security Breach and Member Data Leak - TradingView",
-      "title_zh": "Cardano’s Intersect Reports Security Breach and Member Data Leak - TradingView",
-      "summary_en": "Cardano’s Intersect Reports Security Breach and Member Data Leak &nbsp;&nbsp; TradingView",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYWdIYllSWlpUY3RtZWMzMGowOTZCYXJCY3I0bzJZR2l6a1FwRDJIcDFrMXpaWEdtNzNwMGZRV1NzR2dSZ3pEcGVxRGN4ZTlRVkk3NmNQMEY0dVFLYWdwdzZfUlJhR2FQc3RNNEtSZ1VHRndwOHR4eUtuMnBGdDh5T0NUZk94bDh1ZTVIbEg3NER2Z3BpTG9NT3Rxb0FwdjU0TGtxc1ZFcWVRaVRHc2x4THFCcEVEaHRnRGN4akJvMA?oc=5"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-25 15:43 UTC",
+    "updated_at": "2026-12-25 21:19 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
@@ -52,6 +52,42 @@
       "summary_en": "1 ADA to OKB - Cardano to OKB Live Exchange Rate &nbsp;&nbsp; Bleap",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwaUp2NTllX1dEZ19LS2pJN29lZXdwRXY3cDlGTzBnOVJVNUpBYlZqQ0xjaUVjSndUYnd5VF81eUdwdTRuRHJad3o0S0MwUFdwMlprNGwyQ3Jldw?oc=5"
+    },
+    {
+      "id": "7321285a4789",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-25",
+      "source": "Google News · Cardano",
+      "title_en": "1 ADA to HYPE - Cardano to Hyperliquid Live Exchange Rate - Bleap",
+      "title_zh": "1 ADA to HYPE - Cardano to Hyperliquid Live Exchange Rate - Bleap",
+      "summary_en": "1 ADA to HYPE - Cardano to Hyperliquid Live Exchange Rate &nbsp;&nbsp; Bleap",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYMGtLazR2djg1cG9PR1M5UzdSNUZDamxQZy1vQ1NqSGZmOFVhaC1HZ3VmWTlEd1padDdRUHNwOEpkOC1idzQ3YnZVbm9VUDZDanNaNkc0ZlBUR3M?oc=5"
+    },
+    {
+      "id": "7d60d5f155d0",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-25",
+      "source": "Google News · Cardano",
+      "title_en": "1 ADA to M - Cardano to MemeCore Live Exchange Rate - Bleap",
+      "title_zh": "1 ADA to M - Cardano to MemeCore Live Exchange Rate - Bleap",
+      "summary_en": "1 ADA to M - Cardano to MemeCore Live Exchange Rate &nbsp;&nbsp; Bleap",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PelZYWDJuZkU5OE1mOHE3WnR3N0ZLSl9Xbmt2TUxxLVhFekR5bFg3emg3bEFMbzdta0haWVVINEhNQk8tMDNRaFVrdzR4WWVXblp1SGgySQ?oc=5"
+    },
+    {
+      "id": "3619902563e6",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-25",
+      "source": "Google News · Cardano",
+      "title_en": "1 ADA to PIEVERSE - Cardano to Pieverse Token Live Exchange Rate - Bleap",
+      "title_zh": "1 ADA to PIEVERSE - Cardano to Pieverse Token Live Exchange Rate - Bleap",
+      "summary_en": "1 ADA to PIEVERSE - Cardano to Pieverse Token Live Exchange Rate &nbsp;&nbsp; Bleap",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QUG5lVDJuZXA3a0k4Q0xxZmZsUlFrWENOZ3hLeDdTR1pWUnl0RnFhbURFdGFGMmJ4cDZGLVozYzZpQWdaX0hpd2hRYXYtUG9RN0JLczgzYkJUaDJVaWZ1dw?oc=5"
     },
     {
       "id": "5f73798619b7",
@@ -688,42 +724,6 @@
       "summary_en": "Where Could XRP, Solana, Cardano and Stellar End 2026? &nbsp;&nbsp; 24/7 Wall St.",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQjd1M1Izbk11dkxTY0lnQXVzTHNIYkg5YUNXdXc3RXBkTksxbUhZU2FzbUkwdURvUlFLcHpLV0F3bnFyaWs3dDJTaE5PS2NmM19oOGo5N0owemY3MV81a1VjV0pBMkJ5UmNHSU5uMUZaMHdCbUJzRUZkLTB0R2JoX1hvVXNtT0dzVDhmdUM0S1d6T2RnbWFYT1VCTTN2Wk5SdFJpU2FZWWpydjM1WEE0?oc=5"
-    },
-    {
-      "id": "462a93407343",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-13",
-      "source": "Google News · Cardano",
-      "title_en": "Why Is Cardano Worth Billions With Just $37 Million in DeFi? - The Globe and Mail",
-      "title_zh": "Why Is Cardano Worth Billions With Just $37 Million in DeFi? - The Globe and Mail",
-      "summary_en": "Why Is Cardano Worth Billions With Just $37 Million in DeFi? &nbsp;&nbsp; The Globe and Mail",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUF8xbXVNRW1kclRaQzFyQjlldURTX0VhZEZHcWdVbTJPMTBkWjR6eEVBc1VQRnB2ZGdLQkZuM0ZucXgzNTVMVXBfQ1pmN0kxSUhLOENZNHAyUnNGeTM4SjE4TDFwWFZHNmF5c3VPNUlETk50djctb2N0OW1kYkZ1OEFRd1hlRDRORXB0ZGpSeUxOSjE2U1ZYZ2NjSmt1RndSLUFBVzZWREp1QU9hYUdGNGdkR2d6OHJQLVRfZXE3RUQtS2puVnozZzRxUkF4d1R2RHJSZGVuTHJoVVk?oc=5"
-    },
-    {
-      "id": "1910da6e43a3",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-13",
-      "source": "Google News · Cardano",
-      "title_en": "Why Is Cardano Worth Billions With Just $37 Million in DeFi? - 24/7 Wall St.",
-      "title_zh": "Why Is Cardano Worth Billions With Just $37 Million in DeFi? - 24/7 Wall St.",
-      "summary_en": "Why Is Cardano Worth Billions With Just $37 Million in DeFi? &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQd0c0cFJHSGtqVUxXd1Jic2NHbERNanRfQ2MybGJibGZ5RmRhc1lBVzZZR2x0YzQxanNhOXZvY1pVUUQxLVRaLVBGS1NCU3dWMmJkb0E1YVBsUHctbmtrRTBHSzFhekJKRVJlM2JlYVJuREpqdHUwR1NZNE5fdmx6MWVnZE5SelhTeUFFWEhDcDlFOXZsbWpwTElvVTBnRU1QbXNTMzFvZEJISGR5VFVtYmFkWG5Ha2R6akRzX3RjLVNnZWZhRTdJZVNLbmE5Y29NejFETmNDRUVJb1kzYTIyZmdTUHZ5dkU?oc=5"
-    },
-    {
-      "id": "4c0d79df5f86",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-12",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano and Avalanche Are Down Over 90% From Their Highs: Which Has a Better Chance of Recovering in 2027? - 24/7 Wall St.",
-      "title_zh": "Cardano and Avalanche Are Down Over 90% From Their Highs: Which Has a Better Chance of Recovering in 2027? - 24/7 Wall St.",
-      "summary_en": "Cardano and Avalanche Are Down Over 90% From Their Highs: Which Has a Better Chance of Recovering in 2027? &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOb293X1VWODUwZ2picG5JallsMklRZEhhQ2xFZ3N4dDlIVDBlNEU1V3V1dHJFUWJzTnNhODJVcHBsZldNTWdDWkdpOUswT3hrRDdzYW4tdy0yTDYzYzZMSl8tck45QW14M3BfTGFkcjN6eV9HZFhtR1JHYlh5SlNESlpLNUdoWExqQnJfandiYmpvaHI5aTR3cEJENVZTQmVDOFFKclVmTHdkVGd1STFRbEt6YW5FYm51UmhuWHl1M3dxaVlLQmd2S0hfbGo2VWFDUmtrelBlWm9qMXJ0MGY1akxaSmpjcUIta3FHZVQwa2xOem1O?oc=5"
     }
   ]
 }

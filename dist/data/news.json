@@ -1,10 +1,58 @@
 {
   "meta": {
-    "updated_at": "2026-12-25 06:10 UTC",
+    "updated_at": "2026-12-25 15:43 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
   "items": [
+    {
+      "id": "b955750d6289",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-25",
+      "source": "Google News · Cardano",
+      "title_en": "Cardano asks ADA voters to update its constitution ahead of a major upgrade - CoinDesk",
+      "title_zh": "Cardano asks ADA voters to update its constitution ahead of a major upgrade - CoinDesk",
+      "summary_en": "Cardano asks ADA voters to update its constitution ahead of a major upgrade &nbsp;&nbsp; CoinDesk",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLXk4bFRQVHdJa09iT3pwWERaRGJrR2I5WGhkckxfdml6RmtIZ19FaEtIQ2M4T290ZFBvdkpSeFQ2ekJKR3Y1eVpCVTdpVld5UkxrMWVITXBmVHAzR0c1Y29ocFpnMXBHYmRtUWRhV1pfeU1tNGQxbEF1VGZlcHNuR2FjSE8zODE3bzA3eDBGcFlsdm10aUVBTzJpakVEU3Zmd0xhTnZGLXVGejVCTS1IVE4tSzNKb3BnR2c?oc=5"
+    },
+    {
+      "id": "842ff9b1f953",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-25",
+      "source": "Google News · Cardano",
+      "title_en": "1 ADA to NEAR - Cardano to NEAR Live Exchange Rate - Bleap",
+      "title_zh": "1 ADA to NEAR - Cardano to NEAR Live Exchange Rate - Bleap",
+      "summary_en": "1 ADA to NEAR - Cardano to NEAR Live Exchange Rate &nbsp;&nbsp; Bleap",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GWmh2OUJ2OTVxOWRqMG5Cb0ZQOWc2OWlOWkdTdWJUcWphQXlTZ1ROdVpMdV9JYVFOYkFJTXdmTDdONWRZdFJfUm02V1E0bno2VTFqNlZUOFpPMUE?oc=5"
+    },
+    {
+      "id": "f01c6aa7d90c",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-25",
+      "source": "Google News · Cardano",
+      "title_en": "1 ADA to U - Cardano to United Stables Live Exchange Rate - Bleap",
+      "title_zh": "1 ADA to U - Cardano to United Stables Live Exchange Rate - Bleap",
+      "summary_en": "1 ADA to U - Cardano to United Stables Live Exchange Rate &nbsp;&nbsp; Bleap",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hVkxpdmRwNWllbl9GdHBHbkRSZ1lVS3luM2xfM041bnRYaklJX0doQXlkTnBhNkd1ZjRzZFZFcHJfODNGeGQ5eDFwa1EyRVZIaXI3U1pZYw?oc=5"
+    },
+    {
+      "id": "0b7a19e0add6",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-25",
+      "source": "Google News · Cardano",
+      "title_en": "1 ADA to OKB - Cardano to OKB Live Exchange Rate - Bleap",
+      "title_zh": "1 ADA to OKB - Cardano to OKB Live Exchange Rate - Bleap",
+      "summary_en": "1 ADA to OKB - Cardano to OKB Live Exchange Rate &nbsp;&nbsp; Bleap",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwaUp2NTllX1dEZ19LS2pJN29lZXdwRXY3cDlGTzBnOVJVNUpBYlZqQ0xjaUVjSndUYnd5VF81eUdwdTRuRHJad3o0S0MwUFdwMlprNGwyQ3Jldw?oc=5"
+    },
     {
       "id": "5f73798619b7",
       "topic": "cardano",
@@ -676,54 +724,6 @@
       "summary_en": "Cardano and Avalanche Are Down Over 90% From Their Highs: Which Has a Better Chance of Recovering in 2027? &nbsp;&nbsp; 24/7 Wall St.",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOb293X1VWODUwZ2picG5JallsMklRZEhhQ2xFZ3N4dDlIVDBlNEU1V3V1dHJFUWJzTnNhODJVcHBsZldNTWdDWkdpOUswT3hrRDdzYW4tdy0yTDYzYzZMSl8tck45QW14M3BfTGFkcjN6eV9HZFhtR1JHYlh5SlNESlpLNUdoWExqQnJfandiYmpvaHI5aTR3cEJENVZTQmVDOFFKclVmTHdkVGd1STFRbEt6YW5FYm51UmhuWHl1M3dxaVlLQmd2S0hfbGo2VWFDUmtrelBlWm9qMXJ0MGY1akxaSmpjcUIta3FHZVQwa2xOem1O?oc=5"
-    },
-    {
-      "id": "a0702832288e",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-12",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano Ownership Disclosure: Hoskinson Pledges IOG Details - Bitcoin Foundation",
-      "title_zh": "Cardano Ownership Disclosure: Hoskinson Pledges IOG Details - Bitcoin Foundation",
-      "summary_en": "Cardano Ownership Disclosure: Hoskinson Pledges IOG Details &nbsp;&nbsp; Bitcoin Foundation",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT2NFT1dWQXlfM3YwYXhtczhDRGFwTnBJZ19SQlBkTHNoNi1QLUlsc2wxMXlUSVZCdEJFM0VZSlU0N0NlYVVLNDZITzdEbmNGTVhwMmJNM1NCSkdxX1lfcVNGMnB3czl5VGVSYzM4ZjhxOGRBdHBQZVNwUFAtSmNXNEZpTW9ZVWRRTEJlLXZfeGlSR2xpSUJLcnhqNm9lY0tJZ2lScHhOSDFTYkZvNnZsS0JBSmtLQQ?oc=5"
-    },
-    {
-      "id": "e9a3a9ada0bf",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-11",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano to Close 2027 Net Change Limit Vote on January 9 - TradingView",
-      "title_zh": "Cardano to Close 2027 Net Change Limit Vote on January 9 - TradingView",
-      "summary_en": "Cardano to Close 2027 Net Change Limit Vote on January 9 &nbsp;&nbsp; TradingView",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVUVWNEZCRVdsSk1CUmplMU1ZLWd4NTVDQlp2WnBZcU9TTjFuZm5hV3F5OWt2enFKam5uYzlHMllBQXNESXJMTHVkSEZlTXBOZUZ5X2FpbGVoU1NMMzY1b2NBckdMOS1lWTdnRWJZSGc1MGd0NXplQ2JsVjE0X0FpTDBPMHdiaTBrMDVyLTVkdVJkUWpjN2tSc2xFaWRCNU5sczNaRUdKZG5PLW1wUnhGc3IzNEI?oc=5"
-    },
-    {
-      "id": "94ea0e445c52",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-11",
-      "source": "Google News · Cardano",
-      "title_en": "Could Releasing 520 Million ADA From Cardano’s Treasury Hurt Its Price? - 24/7 Wall St.",
-      "title_zh": "Could Releasing 520 Million ADA From Cardano’s Treasury Hurt Its Price? - 24/7 Wall St.",
-      "summary_en": "Could Releasing 520 Million ADA From Cardano’s Treasury Hurt Its Price? &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNekRhNHVGUGhCQXRWNk41N2V3dTNPdHVKdC1iUmNmOEhPTEhqOFpYanZTWHZLRjc4M0Y3S0xRQ0JjR2RYTzVoWkUwaE1WQ05DMVg2N29jSlpuQXRpakotZGpzY2FoR3pYOXdLMHdUNWpZQ2xDMkF3elVuSWo5NmFBQ2kwQkhIc2ZaSVEyVk13UFI1eG16LVpuMURBcFN0NFN3ZWEzRVFuZi01QjJSZnJwTUhiXy1KSS1Xem0xalFDMU1xRjI4ZThV?oc=5"
-    },
-    {
-      "id": "11cad22d41dd",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-11",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano’s ADA Gets Futures Listings on Robinhood and Revolut X - PrimeXBT",
-      "title_zh": "Cardano’s ADA Gets Futures Listings on Robinhood and Revolut X - PrimeXBT",
-      "summary_en": "Cardano’s ADA Gets Futures Listings on Robinhood and Revolut X &nbsp;&nbsp; PrimeXBT",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX0xvcGtTQjdMN1Q5NUJMM0ZLOHl6RTNReHNkcC1jMlR2YklhM2RfYndkeEgxSGtKZ192VjRRUUs1X0RDcnpyckJFSEhEbi15UDhFNV9iZ1NqWDh1ZG1fQkx1U1dyYk9Ob2h6X0RtQXR2ZGZjTmM3X1Q3RHgySFg5Z3kxakhIU0RZWTNZeENYQmZ5Zw?oc=5"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-26 14:54 UTC",
+    "updated_at": "2026-12-26 20:07 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
@@ -16,6 +16,18 @@
       "summary_en": "1 ADA to USDC - Cardano to USD Coin Live Exchange Rate &nbsp;&nbsp; Bleap",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaSmM0SVdSS0FKSV9OZ1NiYmEwUXlERnBnUjV4OW1QNEsyRkowc2p6bnJqa2l6T0YzNFI5bUNvYlpGbFNDdTlmVkE3VHpnNXc3M1VZZjcyd19xdkE?oc=5"
+    },
+    {
+      "id": "39ff43220572",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-26",
+      "source": "Google News · Cardano",
+      "title_en": "Cardano Price Prediction for January 2027 - 24/7 Wall St.",
+      "title_zh": "Cardano Price Prediction for January 2027 - 24/7 Wall St.",
+      "summary_en": "Cardano Price Prediction for January 2027 &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLW5EWGVkMVUxMlJYSV9pWnJNSm5yZ3NWaDdWT000TF9nWElIWnVuQndDM2xJU3BtUW5wTzY3MUtKU0g1TDUwaHV1dkwzY0Nia1FpQmxrX1dBbnJZQ05UdjNpTFJ5WEprSy1jUUVBaUc0NExqY3ZxYy1aZHVYMmp4OWNEdmFxZ28yMk1VbElPb2FrZjlQOEs4WVRJVVV5NzE0UHc?oc=5"
     },
     {
       "id": "b955750d6289",
@@ -712,18 +724,6 @@
       "summary_en": "Can This Cryptocurrency Hit a Price of $1 in 2027? The Answer Might Shock You. &nbsp;&nbsp; The Globe and Mail",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPNk0yVVoxMkVzU0xMNjZ6RVR3blppWExOQ2xpRzkxb3FybEtaamJfNFBwN2xNQ0F2MkFMZnhGR1ZrMWVCS3VsSnVZbHB2SncyMXRsTVYwem50TFVEX0VJbVU5ckNibXJ3SER3QUpuaWNkRHhtYVQyUTcxT3BfckpVenRNZ3g5dWtZcHl3bkpESHBPY194OUFQVnJRa2tLSzhVMFJ2djRtTXpfRnZDcXNINWpGeTVOekV0WGdGQnU0ZG9uUllrZTktWUlyTkJzQ2IwS25zWnpobHFLQmRtUzlLYjVWR0ZzY2ZPTU95OFNsREtYVXFq?oc=5"
-    },
-    {
-      "id": "eb7ec8445d7a",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-14",
-      "source": "Google News · Cardano",
-      "title_en": "Can This Cryptocurrency Hit a Price of $1 in 2027? The Answer Might Shock You. - Nasdaq",
-      "title_zh": "Can This Cryptocurrency Hit a Price of $1 in 2027? The Answer Might Shock You. - Nasdaq",
-      "summary_en": "Can This Cryptocurrency Hit a Price of $1 in 2027? The Answer Might Shock You. &nbsp;&nbsp; Nasdaq",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcDFXbnNLVHJHNVAzaHJwZWhxZ0tBRFl2MFZPcHloTUhpY3JYWk9jSTNQT2NKQURYUWY5bGh1Y1JWSjZka3JtZ3A0aDVPcXVyM1ByV19uTTBOUEw4QlZWS2dMOTNRdUZCN3dQYXNvblZzbHRZMzZVWEhoVUt4XzJBeVA5MktXS0l4Y1FtT0NwNEdhczN1?oc=5"
     }
   ]
 }

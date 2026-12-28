@@ -1,10 +1,22 @@
 {
   "meta": {
-    "updated_at": "2026-12-28 06:30 UTC",
+    "updated_at": "2026-12-28 19:00 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
   "items": [
+    {
+      "id": "fcf68e6704d5",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-28",
+      "source": "Google News · Cardano",
+      "title_en": "Cardano Activates Dijkstra Hard Fork on Preview Testnet - TradingView",
+      "title_zh": "Cardano Activates Dijkstra Hard Fork on Preview Testnet - TradingView",
+      "summary_en": "Cardano Activates Dijkstra Hard Fork on Preview Testnet &nbsp;&nbsp; TradingView",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMHlQZmlGbFl0aG5DNXRTc2JFSXF3WGZGR0IwRkhZbDkxV2w5bkxzdk9EZHlNbTF6cmhMQ0lIdFdqbHdiajZkZ1dwVldwOWpPRlc5bkhWdUxDZEREcU9lc0FvMU9iajI2cUFvbl9Gc0szc3dXRlVULWlNemkxOEthYU1nR2JlUU9OdnlRNDBNM3dNTXQ2VWlzMnBGckpEMnVpMGpnMHdGYmI4QUJGWWFiVlRBOA?oc=5"
+    },
     {
       "id": "6ab868e0dbcb",
       "topic": "cardano",
@@ -712,18 +724,6 @@
       "summary_en": "Why Binance Hackers Couldn’t Steal Cardano’s ADA: Charles Hoskinson Weighs In After $6.3 Billion Exploit &nbsp;&nbsp; CryptoRank",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTFNrbWtJVzNRblFSOV92dWdnWWE3TDdZekRENUV5cUVyWThEQ09zd1VqTVJlekVLbEZXdFo3LTZzVG0zdjI4MExMbzdGcF8wX0xnYjFwSnFqbmhxbmpybndneXg3ZVFUMUhZRnZqdFVQZ0VHWTcwa0ZSd01VNmtoUXBnSVZiYWpwR2lsX2VNOG9SSVF6RFhJ?oc=5"
-    },
-    {
-      "id": "51c5bb9148b7",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-15",
-      "source": "Google News · Cardano",
-      "title_en": "Could Cardano Staking Rewards Make Up for ADA’s 2026 Losses? - 24/7 Wall St.",
-      "title_zh": "Could Cardano Staking Rewards Make Up for ADA’s 2026 Losses? - 24/7 Wall St.",
-      "summary_en": "Could Cardano Staking Rewards Make Up for ADA’s 2026 Losses? &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbUx5TGJqSXJGcWl3a2xqQ251bnRjU1AwOFpkeS12U0dubkFqYnhkaU9neDJ5ejdJY3Jkdm5YYjRvYXRUSUo5Q2Z6QUxuUUpqUER4bDFIY0NJMzV0SFc2aVpCcmlaajdXOEhwSE53NkVELUE5al8wdmFsUUoybDZqNnZWcWRkb3BudndabTk5eEU5blg5S3M3bU1qcTJLS2F5NnA0TXFPZi1TbWY2RkxvOU1PX2ZuWnNF?oc=5"
     }
   ]
 }

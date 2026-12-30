@@ -1,10 +1,46 @@
 {
   "meta": {
-    "updated_at": "2026-12-30 16:45 UTC",
+    "updated_at": "2026-12-30 22:04 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
   "items": [
+    {
+      "id": "b76356fd9337",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-30",
+      "source": "Google News · Cardano",
+      "title_en": "We Asked Gemini AI Whether Cardano Could Catch Up With Solana Without Matching Its Trading Volume - 24/7 Wall St.",
+      "title_zh": "We Asked Gemini AI Whether Cardano Could Catch Up With Solana Without Matching Its Trading Volume - 24/7 Wall St.",
+      "summary_en": "We Asked Gemini AI Whether Cardano Could Catch Up With Solana Without Matching Its Trading Volume &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRUJnSi1SNGtaVlpfVkJUTHlmSWZhbUJsbkVZbDEzVVhRQVRmc243R1B4RmZXUXNzakRXTHFNUDY1N0N5anptcEJDUEdJZGlseXVnQkRxN1A1SjJWMDlRZFBFUlNPMUhzYjl6bnViUFVFODJJZDdkSDhUdlFkdHNLOW12bDhMdUo4T1R3Z1ZuVVNRUERUcFB3Tm84RjVzT0h1eWJETmczaVA3NmNGajVSLW5EeVlkRlZaV0k4N203VXR5WVNtYU5MSE1LRFg1aFM0Z0pwT1R5SXBUSlhIM09FcnJ6SGZEbGtKaWVtMA?oc=5"
+    },
+    {
+      "id": "633dad8d5a0b",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-30",
+      "source": "Google News · Cardano",
+      "title_en": "Sui at $2 or Cardano at 50 Cents: Which Is More Realistic? - 24/7 Wall St.",
+      "title_zh": "Sui at $2 or Cardano at 50 Cents: Which Is More Realistic? - 24/7 Wall St.",
+      "summary_en": "Sui at $2 or Cardano at 50 Cents: Which Is More Realistic? &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcmpZRGpvNDlIYUtTTENwcy01enljMjZ5U04zaDNYNFJwOU5kN043eHhOdzBzbmZkMERxY0lNTlZuUkw0b2FWY19zci1tcEVGZGJjWTc3XzdMS0ZlLXc0a3BuMEpua1F4d05hVjJiZW91aVdJTVZ0aERtV28xUEsyRDcxTXhoTENWOFk0ZTVNaExPaHJXUFRNWWJNT2h2RTRlS3hxWFRrdW1Db191OExYbXdlQS0?oc=5"
+    },
+    {
+      "id": "a8704a84fa26",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-30",
+      "source": "Google News · Cardano",
+      "title_en": "We Asked Claude AI Whether Hedera Could Become More Valuable Than Cardano - 24/7 Wall St.",
+      "title_zh": "We Asked Claude AI Whether Hedera Could Become More Valuable Than Cardano - 24/7 Wall St.",
+      "summary_en": "We Asked Claude AI Whether Hedera Could Become More Valuable Than Cardano &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON20tOUlROGhhbmczcTRFNVdiZkh5dlZ1NTltdlVxdm9NbWVDdERQckpJQ25vNzVyd1R5UTZaNks4ZE9YU0pOWUM4VUZJWjhrZlBPSVJMdmdoYl9sMlBERGFpdzdFR05jZVB5NHUyNVRCcUFUSGZIdmZUSnFuRG5sV3BhUHg0Nmx4YnQ1TzNMM2RhX1RXcHFFTVRoSGVnc1FTczdtUGFZY0M4N2dYS1hsTWp1ZGpqZThlNC1JQUVPZkp0SFg0VnRvX1NhekU?oc=5"
+    },
     {
       "id": "e3a0597b5adf",
       "topic": "cardano",
@@ -688,42 +724,6 @@
       "summary_en": "Gemini AI Predicts Cardano Reversal: ADA to $0.85? &nbsp;&nbsp; Cryptonews",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mZTFWU0hPREtCZUxYYjZyOWtsZDVfRHhHYmFoUnQ4MWUzU1N6aVQyNHRfRHp0Q2dtX1JURm9NMU9qdjdldlNGdV9rRUhzNGZFTFBqNkFnZWhiWTQyNk16U3hlcTlPVlB3SUVweGJ4UlU0enl4bjFqQUx1VGxuUQ?oc=5"
-    },
-    {
-      "id": "c2d60189ca10",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-18",
-      "source": "Google News · Cardano",
-      "title_en": "How Much Cardano, Solana or Ethereum Would Generate $500 a Month in Staking Rewards? - 24/7 Wall St.",
-      "title_zh": "How Much Cardano, Solana or Ethereum Would Generate $500 a Month in Staking Rewards? - 24/7 Wall St.",
-      "summary_en": "How Much Cardano, Solana or Ethereum Would Generate $500 a Month in Staking Rewards? &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ0UyN2JKaXhmUWZ6aC15dGZOT0RJVEUtMjlpa19haW9wcDV4WmgweU9tSHUySUFVcmZqbzB1M3FBMXhNdmdHSEJ1cTlQTU1lcU5ISHpLbjEycU5YdmI1NHl0dnhKaUQxWGtUNUNicVcySXpmZDVhdVN1ZTh6Rkg4cld4YjJrSDQ3eWlkTVN6T0N2MnB2WlpJb2x3V2FyeF82b2dyd3RDaUpXazA4MlFFLThuUC1hWVhNOVVUYjZjdEJZZXJTdHpVQnIxZnFaQWN0eGxnTl9LNA?oc=5"
-    },
-    {
-      "id": "4a080e9c9370",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-17",
-      "source": "Google News · Cardano",
-      "title_en": "Cardano Price Prediction: Can ADA Recover to 50 Cents in 2027? - 24/7 Wall St.",
-      "title_zh": "Cardano Price Prediction: Can ADA Recover to 50 Cents in 2027? - 24/7 Wall St.",
-      "summary_en": "Cardano Price Prediction: Can ADA Recover to 50 Cents in 2027? &nbsp;&nbsp; 24/7 Wall St.",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQelR3My1IRnV2bm9pdmNTRERtUmlTMWVQcVFqaTJyVzNEYlN5M2U3YmZPLUVHRHJGODBkRnc3aVpYNWZpYmpXWWEyVng3NkQtYnpNeGZldmV6VDd1MnF5TlNfUnpGS1pmZWpFRktwaFZvQTJHMkgxSU9sb1RaVUM2bzFiT0U1VGFyR3NfSUc5R0t5SXhuRV9nT1BNNlU5dXB5NTRVUGhkSnVTYkxEU3lvVFdjN2FRc2tZS3dZ?oc=5"
-    },
-    {
-      "id": "fe52bd9bb8fa",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-17",
-      "source": "Google News · Cardano",
-      "title_en": "100 ADA to USDT - Cardano to Tether Live Exchange Rate - Bleap",
-      "title_zh": "100 ADA to USDT - Cardano to Tether Live Exchange Rate - Bleap",
-      "summary_en": "100 ADA to USDT - Cardano to Tether Live Exchange Rate &nbsp;&nbsp; Bleap",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Uc2JRbzFPSk45VzRDYVpWQktyTHpobk04OWZ0LUtTMjhNbW5iVjZSMVRVZFRQamduLWdkaDNWMElaUDNQWk1SdkZ0c3RpdHJXWGhJRXlEeVhJaXZPUTRsLVNoM2dXc3BRN0E?oc=5"
     }
   ]
 }

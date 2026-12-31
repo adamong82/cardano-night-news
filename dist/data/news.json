@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-30 22:04 UTC",
+    "updated_at": "2026-12-31 06:19 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
@@ -40,6 +40,18 @@
       "summary_en": "We Asked Claude AI Whether Hedera Could Become More Valuable Than Cardano &nbsp;&nbsp; 24/7 Wall St.",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON20tOUlROGhhbmczcTRFNVdiZkh5dlZ1NTltdlVxdm9NbWVDdERQckpJQ25vNzVyd1R5UTZaNks4ZE9YU0pOWUM4VUZJWjhrZlBPSVJMdmdoYl9sMlBERGFpdzdFR05jZVB5NHUyNVRCcUFUSGZIdmZUSnFuRG5sV3BhUHg0Nmx4YnQ1TzNMM2RhX1RXcHFFTVRoSGVnc1FTczdtUGFZY0M4N2dYS1hsTWp1ZGpqZThlNC1JQUVPZkp0SFg0VnRvX1NhekU?oc=5"
+    },
+    {
+      "id": "adb4b1aaa9e6",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-30",
+      "source": "Google News · Cardano",
+      "title_en": "How Much Staking Yield Does Cardano Need to Outpace Its Supply Growth? - 24/7 Wall St.",
+      "title_zh": "How Much Staking Yield Does Cardano Need to Outpace Its Supply Growth? - 24/7 Wall St.",
+      "summary_en": "How Much Staking Yield Does Cardano Need to Outpace Its Supply Growth? &nbsp;&nbsp; 24/7 Wall St.",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUWRYWUlIY0U1MzBMRGNzV1VxdVBsNDFmalFheUtuaEJkQk1fRzZWbGlScWp0aTR3MGt6akZlVUVQM1lzWEV0c3B3YmpITDE0dGU3Z3d3VHZaakhPV1E4cTFjX3lMSUFZRTN0dUcxX05rMThNYkprRk8ybnFRWFl2Tkw3Q09HTFpVRGE1cTZSd2lJQUNGaTZPTGxOVlkycGdkdk5GanVFalRzY3oycHc1M1V4NTVJaENIN3JLZ243NFpGTGptVXpr?oc=5"
     },
     {
       "id": "e3a0597b5adf",
@@ -712,18 +724,6 @@
       "summary_en": "Gemini Predicts Solana, Cardano and Stellar Prices if Bitcoin Hits Its 2022 Low &nbsp;&nbsp; Yahoo Finance",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNURDVVdQdXk5UHVPMW9iYXkzZ2dWV1dLVXhfTjFzejRld0kwWGtuYVdCbUNUUmVsNWtTbTlZSnF5NzFnWmhnakV5N1pSMVdnb1VnbGsxZko0S1VGRHU2YllfcnNpd2J4aWt6cUtvcTJTSy0yZFR5bDhNeEhobmtza19KTWZGb05TM1NDZUJhYzY3S2xNWktYS04zdzY5TXp4cXpqRUVR?oc=5"
-    },
-    {
-      "id": "de78e416f0ee",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-18",
-      "source": "Google News · Cardano",
-      "title_en": "Gemini AI Predicts Cardano Reversal: ADA to $0.85? - Cryptonews",
-      "title_zh": "Gemini AI Predicts Cardano Reversal: ADA to $0.85? - Cryptonews",
-      "summary_en": "Gemini AI Predicts Cardano Reversal: ADA to $0.85? &nbsp;&nbsp; Cryptonews",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mZTFWU0hPREtCZUxYYjZyOWtsZDVfRHhHYmFoUnQ4MWUzU1N6aVQyNHRfRHp0Q2dtX1JURm9NMU9qdjdldlNGdV9rRUhzNGZFTFBqNkFnZWhiWTQyNk16U3hlcTlPVlB3SUVweGJ4UlU0enl4bjFqQUx1VGxuUQ?oc=5"
     }
   ]
 }

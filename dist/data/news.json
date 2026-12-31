@@ -1,10 +1,22 @@
 {
   "meta": {
-    "updated_at": "2026-12-31 06:19 UTC",
+    "updated_at": "2026-12-31 16:24 UTC",
     "method": "RSS + Midnight-bound keyword filter + URL/title SHA-1 dedupe",
     "note": "价格与观点类内容仅作报道，不等于事实确认或投资建议"
   },
   "items": [
+    {
+      "id": "95b484aa257b",
+      "topic": "cardano",
+      "type": "media",
+      "date": "2026-12-31",
+      "source": "Google News · Cardano",
+      "title_en": "Can Cardano price reclaim $0.25 in 2027 as Dijkstra and Leios take shape? - Crypto News",
+      "title_zh": "Can Cardano price reclaim $0.25 in 2027 as Dijkstra and Leios take shape? - Crypto News",
+      "summary_en": "Can Cardano price reclaim $0.25 in 2027 as Dijkstra and Leios take shape? &nbsp;&nbsp; Crypto News",
+      "summary_zh": "原文摘要（中文待人工复核）",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DS2ZTci1PZFlDbmRPRWdsaF83NnRUSF8ydG5Del9wMzlqODhoSkdzTlV6TUE2VUV2OW4walE2cGhGaVFGeUpZSlJ6QnJUNnJNdnozOHpqWEVvUlY1VjRwQ0lUcXU?oc=5"
+    },
     {
       "id": "b76356fd9337",
       "topic": "cardano",
@@ -712,18 +724,6 @@
       "summary_en": "Gemini Predicts Solana, Cardano and Stellar Prices if Bitcoin Hits Its 2022 Low &nbsp;&nbsp; 24/7 Wall St.",
       "summary_zh": "原文摘要（中文待人工复核）",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOT2NyVTFDVTExdzVxeG9Cdm81UkdJQTNCdG53OV9TdXZzQnVISEtZamFyZllKdElWUnNPbm51R0gteTRSa1A1c2hQbnlBOTVLbVpOVGRaSnZlUEU2RkVTM2JjTmxzVGVzaXBzS2NDX284Y1lTVHhlQ1I3b2d0OS1IRHFtd2NraDk5WDllNDlIZHJkWWVRbkIydGpOTUREN2wxb0tzdkNjMUh5WDRlRjZ4UHQzam1SdU1fNnVBQVF0RkF1N2tKQjRHNTRyUHZibm5WWWJj?oc=5"
-    },
-    {
-      "id": "f7def084d954",
-      "topic": "cardano",
-      "type": "media",
-      "date": "2026-12-18",
-      "source": "Google News · Cardano",
-      "title_en": "Gemini Predicts Solana, Cardano and Stellar Prices if Bitcoin Hits Its 2022 Low - Yahoo Finance",
-      "title_zh": "Gemini Predicts Solana, Cardano and Stellar Prices if Bitcoin Hits Its 2022 Low - Yahoo Finance",
-      "summary_en": "Gemini Predicts Solana, Cardano and Stellar Prices if Bitcoin Hits Its 2022 Low &nbsp;&nbsp; Yahoo Finance",
-      "summary_zh": "原文摘要（中文待人工复核）",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNURDVVdQdXk5UHVPMW9iYXkzZ2dWV1dLVXhfTjFzejRld0kwWGtuYVdCbUNUUmVsNWtTbTlZSnF5NzFnWmhnakV5N1pSMVdnb1VnbGsxZko0S1VGRHU2YllfcnNpd2J4aWt6cUtvcTJTSy0yZFR5bDhNeEhobmtza19KTWZGb05TM1NDZUJhYzY3S2xNWktYS04zdzY5TXp4cXpqRUVR?oc=5"
     }
   ]
 }
